@@ -31,6 +31,14 @@ Prebuilt single-plugin zips and a full-set zip are attached to the [en-port-0.4.
 
 Plugin folders: `plugins/lele-rounds`, `lele-factions`, `lele-relics`, `lele-operators`, `lele-damage`, `lele-lucky`, `lele-recruits`, `lele-targeted`. Each has its own README, manifest (bilingual name/description, English primary) and lock file; the operator and faction packs also carry an English `i18n/en.json` data overlay for their skill/trait texts. The room host stages selections in the waiting-room plugin panel and applies them once; every player downloads and validates the same content set, re-readies, and the set locks at match start and survives reconnects.
 
+## More Factions in-game
+
+Rhine Lab research/devices and Kazdel souls, with English operator and skill text (Operator Loadout screenshots from a modded match):
+
+| Rhine Lab | Kazdel |
+|---|---|
+| ![Rhine Lab roster](docs/shots/more-factions-rhine-roster.png)<br>![Muyn, Rhine Lab](docs/shots/more-factions-rhine-detail.png) | ![Kazdel roster](docs/shots/more-factions-kazdel-roster.png)<br>![Logos, Kazdel](docs/shots/more-factions-kazdel-detail.png) |
+
 ## Sources, licence, credits
 
 Game base: [sganggs/Stronghold-Protocol](https://github.com/sganggs/Stronghold-Protocol), English fork by YuriRestia. Exact source repos, authors, full pinned commits and port boundaries: [notices/SOURCES.md](notices/SOURCES.md). Code is GPL-3.0-or-later; keep `LICENSE`, `NOTICE.md`, `THIRD-PARTY-NOTICES.md` and `notices/*`. Arknights characters, art, audio and official data belong to their respective rights holders; the code licence does not extend to assets.
