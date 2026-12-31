@@ -1,7 +1,7 @@
 {
   "upstream": "https://github.com/YuriRestia/Stronghold-Protocol-EN-translation.git",
   "revision": "bef2ec041ff0951428676cbd6f0f369b20e986b2",
-  "modpack_source_revision": "5fddda68c609ad33010b251346efa48ae565ccbe",
+  "modpack_source_revision": "3f5c6606ad1677955f8b479408e6f70206669ae2",
   "mods": {
     "rhine": "https://github.com/YUYUYUYUYUYUYUTOUA/Stronghold-Protocol-Rhine/tree/19f8f2d853144c94cd71554c0989d7550ad9de65",
     "relics": "https://github.com/UNDFFIO/Stronghold-Protocol-dlc/tree/7edfb9662f26a7b8e829f378a069a847b341a583",

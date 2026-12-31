@@ -5,7 +5,7 @@ This branch ports the Lele host patch and its eight plugins from upstream 0.4.2 
 ## Baseline and patch
 
 - Host baseline: EN fork commit `bef2ec041ff0951428676cbd6f0f369b20e986b2` (upstream 0.4.2 merge + staging merge + M1 merge-defect fixes + post-merge CSS/lobby fixes).
-- `patches/modpack-code.patch` is regenerated against that baseline (host code only; plugin folders live in `plugins/lele-*` as upstream). Apply it on a clean checkout of the pinned revision, seed `economy.leleHost` in `data/config.json` (see `scripts/finalize-plugin-host.mjs`), then copy the plugin folders into `plugins/`.
+- `patches/modpack-code.patch` is regenerated against that baseline (host code only; plugin folders live in `plugins/lele-*` as upstream), including the EN fork's `dff583094` loadout/briefing/bond display fixes (modpack source `3f5c6606ad1677955f8b479408e6f70206669ae2`). Apply it on a clean checkout of the pinned revision, seed `economy.leleHost` in `data/config.json` (see `scripts/finalize-plugin-host.mjs`), then copy the plugin folders into `plugins/`.
 - The host API contract is unchanged: `LELE_HOST_API = 1`, `economy.leleHost.packages.<feature>` payloads merged by `applyLelePackages` in `shared/lelePlugins.js`, feature flags propagated by `leleFlags`.
 
 ## What was ported, feature by feature
