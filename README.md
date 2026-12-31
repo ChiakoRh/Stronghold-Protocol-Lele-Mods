@@ -1,5 +1,13 @@
 # Stronghold Protocol Lele-Mods — EN port
 
+## More Factions in-game
+
+Rhine Lab research/devices and Kazdel souls, with English operator and skill text (Operator Loadout screenshots from a modded match):
+
+| Rhine Lab | Kazdel |
+|---|---|
+| ![Rhine Lab roster](docs/shots/more-factions-rhine-roster.png)<br>![Muyn, Rhine Lab](docs/shots/more-factions-rhine-detail.png) | ![Kazdel roster](docs/shots/more-factions-kazdel-roster.png)<br>![Logos, Kazdel](docs/shots/more-factions-kazdel-detail.png) |
+
 English port of [llleeeqi/Stronghold-Protocol-Lele-Mods](https://github.com/llleeeqi/Stronghold-Protocol-Lele-Mods) for the English fork [YuriRestia/Stronghold-Protocol-EN-translation](https://github.com/YuriRestia/Stronghold-Protocol-EN-translation) at version **0.4.2-1** (baseline `bef2ec041ff0951428676cbd6f0f369b20e986b2`). Eight independent gameplay plugins plus a shared host adaptation, all **off by default**, selected per room in the upstream plugin panel. Port notes, deviations and verification: [docs/EN-PORT.md](docs/EN-PORT.md).
 
 **This branch needs the host patch in `patches/modpack-code.patch`.** The 8 plugins cannot be installed on a vanilla host: a few flows (research panel, souls, collectible choice/revival, cross-field enemy transfer) have no complete upstream plugin API yet, so the shared host patch stays. Plugins fail loudly with `PLUGIN_PATCH_PATH` when the host adaptation is missing, rather than starting a broken game. See [docs/PLUGINS.md](docs/PLUGINS.md) (Chinese source docs) and [docs/EN-PORT.md](docs/EN-PORT.md).
@@ -30,14 +38,6 @@ Prebuilt single-plugin zips and a full-set zip are attached to the [en-port-0.4.
 | Targeted Draft | Promotion reward slot 1 weighted x2.6 toward your main Alliance; class-change items weighted the same from round 6 | [Strinova-xinghui](https://github.com/Strinova-xinghui/Stronghold-Protocol) |
 
 Plugin folders: `plugins/lele-rounds`, `lele-factions`, `lele-relics`, `lele-operators`, `lele-damage`, `lele-lucky`, `lele-recruits`, `lele-targeted`. Each has its own README, manifest (bilingual name/description, English primary) and lock file; the operator and faction packs also carry an English `i18n/en.json` data overlay for their skill/trait texts. The room host stages selections in the waiting-room plugin panel and applies them once; every player downloads and validates the same content set, re-readies, and the set locks at match start and survives reconnects.
-
-## More Factions in-game
-
-Rhine Lab research/devices and Kazdel souls, with English operator and skill text (Operator Loadout screenshots from a modded match):
-
-| Rhine Lab | Kazdel |
-|---|---|
-| ![Rhine Lab roster](docs/shots/more-factions-rhine-roster.png)<br>![Muyn, Rhine Lab](docs/shots/more-factions-rhine-detail.png) | ![Kazdel roster](docs/shots/more-factions-kazdel-roster.png)<br>![Logos, Kazdel](docs/shots/more-factions-kazdel-detail.png) |
 
 ## Sources, licence, credits
 
