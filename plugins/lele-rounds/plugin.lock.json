@@ -9,12 +9,12 @@
       "bytes": 747
     },
     "data/feature.json": {
-      "sha256": "72fe188d81b767a8d2fba06b0fd3a852dd23f92c822faaa4c5b764397aa3aae2",
-      "bytes": 104111
+      "sha256": "db5b5dd7e21fdd809d858fd113e5248021556be68e9763e4233b94f3d9eb6dab",
+      "bytes": 104067
     },
     "plugin.json": {
-      "sha256": "69f56f62b34f39ce5f357be44cc4265277439d76791f74144bec146d7878c1a2",
-      "bytes": 802
+      "sha256": "45ae46b5a71df53d6e76493dda80f5d38b5616d85bb3bbb5911eb48e3ffa4afa",
+      "bytes": 1169
     }
   },
   "spine": {}

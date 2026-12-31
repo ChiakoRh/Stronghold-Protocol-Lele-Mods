@@ -1,3 +1,5 @@
+> **EN port notice (0.4.2-1):** This branch targets the YuriRestia English fork at `d60bd126e` (version 0.4.2-1), not vanilla upstream 0.4.2. Plugin manifests, UI/server strings and operator data texts are translated to English. See [EN-PORT.md](EN-PORT.md) for baseline, deviations and verification. The Chinese text below is the original upstream documentation.
+
 # 0.4.2：八个功能，八个插件
 
 继续使用同一个仓库，插件源码在 `plugins/lele-*/`。每个插件有独立清单、版本、数据、来源说明与上游工具生成的锁文件，可分别打包、安装、选择和移除。八项玩法仅声明支持第二期下半。规程默认版本和其他历史版本仍可直接开原版房。所有玩法默认关闭；房主在等待室插件面板选择，勾选仅暂存，完成后点击“加载所选插件”统一应用；关闭面板也会提交待选配置。显示“正在启动插件…”，随后用上游流程下载校验，应用请求单独等待最多60秒，失败在面板持续显示原因并保留选择以便重试，不会悄悄使用旧配置开局。其他玩家下载并校验同一内容，重新准备后开局；开局后锁定。

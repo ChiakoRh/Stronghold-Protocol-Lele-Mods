@@ -1,13 +1,13 @@
-# 定向甄选
+# Targeted Draft
 
-晋升奖励第一位向主要盟约加权2.6倍，后两位随机；第6回合起转职装备同样加权。
+Promotion rewards: first slot weighted x2.6 toward your main Alliance, the other two random; class-change items weighted the same way from round 6.
 
-独立选择，默认关闭。放入本仓库构建的0.4.2宿主 plugins/lele-targeted/，由房主在官方插件面板选择。
+Individually selectable, off by default. Put it in `plugins/lele-targeted/` of a host built from this repo's 0.4.2 adaptation and select it in the official room plugin panel.
 
-需要 Lele 宿主适配 API 1，尚非纯原版即装即用插件。没有该适配时，官方检查器会以 PLUGIN_PATCH_PATH 拒绝启用。共享引擎在宿主适配层，功能数据随本插件锁定；不要把插件文件覆盖到游戏源码。
+Requires the Lele host adaptation API 1; not a vanilla drop-in plugin. Without it, the official checker refuses to enable it with `PLUGIN_PATCH_PATH`. The shared engine lives in the host adaptation layer and feature data locks with this plugin; never overwrite game source with plugin files.
 
-## 来源与署名
+## Source and credits
 
 - https://github.com/Strinova-xinghui/Stronghold-Protocol/tree/e9bc8c578e1beef7bc7e3deaa226f73f10dd66ba
 
-感谢 @Strinova-xinghui，本仓库负责兼容整合。完整引用提交与移植边界见仓库 notices/SOURCES.md。
+Thanks to @Strinova-xinghui; this repo handles compatibility integration. Full pinned commits and port boundaries: see `notices/SOURCES.md` in the repository root.

@@ -1,0 +1,505 @@
+{
+ "version": 1,
+ "lang": "en",
+ "files": {
+  "chess": {
+   "chess_char_5_makoto_a": {
+    "name": "Makoto Yuki",
+    "subProfessionName": "Puppetmaster",
+    "trait": {
+     "desc": "When taking fatal damage, does not retreat; switches to fighting as a <Stand-in> (Stand-in block count 0). After 20s, swaps back to the body.",
+     "descRaw": "When taking fatal damage, does not retreat; switches to fighting as a <Stand-in> (Stand-in block count 0). After 20s, swaps back to the body."
+    },
+    "skill": {
+     "name": "Blade That Opens Tomorrow",
+     "desc": "Passive: in <Stand-in> state, initially summons Thanatos; attack speed +30; attacks deal weakness damage equal to 170% ATK to up to 3 enemies. While Thanatos is present, casting a skill or taking fatal damage summons Orpheus instead: block count +2, allies in range gain 30% physical and Arts evasion and are healed every second for 25% of Makoto's ATK (up to 3 allies), until <Stand-in> state ends.\nActive: immediately switch to fighting as the <Stand-in>.",
+     "descRaw": "Passive: in <Stand-in> state, initially summons Thanatos; attack speed +30; attacks deal weakness damage equal to 170% ATK to up to 3 enemies. While Thanatos is present, casting a skill or taking fatal damage summons Orpheus instead: block count +2, allies in range gain 30% physical and Arts evasion and are healed every second for 25% of Makoto's ATK (up to 3 allies), until <Stand-in> state ends.\nActive: immediately switch to fighting as the <Stand-in>."
+    },
+    "talents": [
+     {
+      "name": "Unbound Force",
+      "desc": "When Makoto switches to <Stand-in> state, stalls enemies in a radius around her for 8s; in <Stand-in> state she summons a Persona to fight: attack interval increased, ATK +80%, HP +35%, combat ability varies by chosen skill.",
+      "descRaw": "When Makoto switches to <Stand-in> state, stalls enemies in a radius around her for 8s; in <Stand-in> state she summons a Persona to fight: attack interval increased, ATK +80%, HP +35%, combat ability varies by chosen skill."
+     },
+     {
+      "name": "S.E.E.S. Captain",
+      "desc": "When Makoto's <Stand-in> state ends, leads the S.E.E.S. squad in a general attack, dealing true damage equal to 430% of Makoto's ATK to all enemies in an area around each S.E.E.S. member (stackable).",
+      "descRaw": "When Makoto's <Stand-in> state ends, leads the S.E.E.S. squad in a general attack, dealing true damage equal to 430% of Makoto's ATK to all enemies in an area around each S.E.E.S. member (stackable)."
+     }
+    ],
+    "module": {
+     "name": "Voices of Each Other"
+    },
+    "skills": [
+     {
+      "name": "Orpheus' Lyre",
+      "desc": "Passive: in <Stand-in> state, summons Orpheus; attacks deal Arts damage equal to 150% ATK, but heal allies in range below 50% HP for 40% of Makoto's ATK instead.\nActive: immediately switch to fighting as the <Stand-in>.",
+      "descRaw": "Passive: in <Stand-in> state, summons Orpheus; attacks deal Arts damage equal to 150% ATK, but heal allies in range below 50% HP for 40% of Makoto's ATK instead.\nActive: immediately switch to fighting as the <Stand-in>."
+     },
+     {
+      "name": "Thanatos' Shackles",
+      "desc": "Passive: in <Stand-in> state, summons Thanatos; attacks deal Arts damage equal to 160% ATK to up to 3 enemies with a 35% chance to fear them for 1.5s; feared enemies in range whose HP is below 230% of Makoto's ATK collapse immediately.\nActive: immediately switch to fighting as the <Stand-in>.",
+      "descRaw": "Passive: in <Stand-in> state, summons Thanatos; attacks deal Arts damage equal to 160% ATK to up to 3 enemies with a 35% chance to fear them for 1.5s; feared enemies in range whose HP is below 230% of Makoto's ATK collapse immediately.\nActive: immediately switch to fighting as the <Stand-in>."
+     },
+     {
+      "name": "Blade That Opens Tomorrow",
+      "desc": "Passive: in <Stand-in> state, initially summons Thanatos; attack speed +30; attacks deal weakness damage equal to 170% ATK to up to 3 enemies. While Thanatos is present, casting a skill or taking fatal damage summons Orpheus instead: block count +2, allies in range gain 30% physical and Arts evasion and are healed every second for 25% of Makoto's ATK (up to 3 allies), until <Stand-in> state ends.\nActive: immediately switch to fighting as the <Stand-in>.",
+      "descRaw": "Passive: in <Stand-in> state, initially summons Thanatos; attack speed +30; attacks deal weakness damage equal to 170% ATK to up to 3 enemies. While Thanatos is present, casting a skill or taking fatal damage summons Orpheus instead: block count +2, allies in range gain 30% physical and Arts evasion and are healed every second for 25% of Makoto's ATK (up to 3 allies), until <Stand-in> state ends.\nActive: immediately switch to fighting as the <Stand-in>."
+     }
+    ]
+   },
+   "chess_char_5_makoto_b": {
+    "name": "Makoto Yuki",
+    "subProfessionName": "Puppetmaster",
+    "trait": {
+     "desc": "When taking fatal damage, does not retreat; switches to fighting as a <Stand-in> (Stand-in block count 0, but HP increased). After 20s, swaps back to the body.",
+     "descRaw": "When taking fatal damage, does not retreat; switches to fighting as a <Stand-in> (Stand-in block count 0, but HP increased). After 20s, swaps back to the body."
+    },
+    "skill": {
+     "name": "Blade That Opens Tomorrow",
+     "desc": "Passive: in <Stand-in> state, initially summons Thanatos; attack speed +45; attacks deal weakness damage equal to 200% ATK to up to 4 enemies. While Thanatos is present, casting a skill or taking fatal damage summons Orpheus instead: block count +2, allies in range gain 35% physical and Arts evasion and are healed every second for 30% of Makoto's ATK (up to 4 allies), until <Stand-in> state ends.\nActive: immediately switch to fighting as the <Stand-in>.",
+     "descRaw": "Passive: in <Stand-in> state, initially summons Thanatos; attack speed +45; attacks deal weakness damage equal to 200% ATK to up to 4 enemies. While Thanatos is present, casting a skill or taking fatal damage summons Orpheus instead: block count +2, allies in range gain 35% physical and Arts evasion and are healed every second for 30% of Makoto's ATK (up to 4 allies), until <Stand-in> state ends.\nActive: immediately switch to fighting as the <Stand-in>."
+    },
+    "talents": [
+     {
+      "name": "Unbound Force",
+      "desc": "When Makoto switches to <Stand-in> state, stalls enemies in a radius around her for 10s; in <Stand-in> state she summons a Persona to fight: attack interval increased, ATK +95%, HP +40%, combat ability varies by chosen skill.",
+      "descRaw": "When Makoto switches to <Stand-in> state, stalls enemies in a radius around her for 10s; in <Stand-in> state she summons a Persona to fight: attack interval increased, ATK +95%, HP +40%, combat ability varies by chosen skill."
+     },
+     {
+      "name": "S.E.E.S. Captain",
+      "desc": "When Makoto's <Stand-in> state ends, leads the S.E.E.S. squad in a general attack, dealing true damage equal to 430% of Makoto's ATK to all enemies in an area around each S.E.E.S. member (stackable).",
+      "descRaw": "When Makoto's <Stand-in> state ends, leads the S.E.E.S. squad in a general attack, dealing true damage equal to 430% of Makoto's ATK to all enemies in an area around each S.E.E.S. member (stackable)."
+     }
+    ],
+    "module": {
+     "name": "Voices of Each Other"
+    },
+    "skills": [
+     {
+      "name": "Orpheus' Lyre",
+      "desc": "Passive: in <Stand-in> state, summons Orpheus; attacks deal Arts damage equal to 210% ATK, but heal allies in range below 50% HP for 50% of Makoto's ATK instead.\nActive: immediately switch to fighting as the <Stand-in>.",
+      "descRaw": "Passive: in <Stand-in> state, summons Orpheus; attacks deal Arts damage equal to 210% ATK, but heal allies in range below 50% HP for 50% of Makoto's ATK instead.\nActive: immediately switch to fighting as the <Stand-in>."
+     },
+     {
+      "name": "Thanatos' Shackles",
+      "desc": "Passive: in <Stand-in> state, summons Thanatos; attacks deal Arts damage equal to 220% ATK to up to 4 enemies with a 35% chance to fear them for 1.5s; feared enemies in range whose HP is below 250% of Makoto's ATK collapse immediately.\nActive: immediately switch to fighting as the <Stand-in>.",
+      "descRaw": "Passive: in <Stand-in> state, summons Thanatos; attacks deal Arts damage equal to 220% ATK to up to 4 enemies with a 35% chance to fear them for 1.5s; feared enemies in range whose HP is below 250% of Makoto's ATK collapse immediately.\nActive: immediately switch to fighting as the <Stand-in>."
+     },
+     {
+      "name": "Blade That Opens Tomorrow",
+      "desc": "Passive: in <Stand-in> state, initially summons Thanatos; attack speed +45; attacks deal weakness damage equal to 200% ATK to up to 4 enemies. While Thanatos is present, casting a skill or taking fatal damage summons Orpheus instead: block count +2, allies in range gain 35% physical and Arts evasion and are healed every second for 30% of Makoto's ATK (up to 4 allies), until <Stand-in> state ends.\nActive: immediately switch to fighting as the <Stand-in>.",
+      "descRaw": "Passive: in <Stand-in> state, initially summons Thanatos; attack speed +45; attacks deal weakness damage equal to 200% ATK to up to 4 enemies. While Thanatos is present, casting a skill or taking fatal damage summons Orpheus instead: block count +2, allies in range gain 35% physical and Arts evasion and are healed every second for 30% of Makoto's ATK (up to 4 allies), until <Stand-in> state ends.\nActive: immediately switch to fighting as the <Stand-in>."
+     }
+    ],
+    "traitBase": {
+     "desc": "When taking fatal damage, does not retreat; switches to fighting as a <Stand-in> (Stand-in block count 0). After 20s, swaps back to the body.",
+     "descRaw": "When taking fatal damage, does not retreat; switches to fighting as a <Stand-in> (Stand-in block count 0). After 20s, swaps back to the body."
+    },
+    "talentsBase": [
+     {
+      "name": "Unbound Force",
+      "desc": "When Makoto switches to <Stand-in> state, stalls enemies in a radius around her for 8s; in <Stand-in> state she summons a Persona to fight: attack interval increased, ATK +80%, HP +35%, combat ability varies by chosen skill.",
+      "descRaw": "When Makoto switches to <Stand-in> state, stalls enemies in a radius around her for 8s; in <Stand-in> state she summons a Persona to fight: attack interval increased, ATK +80%, HP +35%, combat ability varies by chosen skill."
+     },
+     {
+      "name": "S.E.E.S. Captain",
+      "desc": "When Makoto's <Stand-in> state ends, leads the S.E.E.S. squad in a general attack, dealing true damage equal to 430% of Makoto's ATK to all enemies in an area around each S.E.E.S. member (stackable).",
+      "descRaw": "When Makoto's <Stand-in> state ends, leads the S.E.E.S. squad in a general attack, dealing true damage equal to 430% of Makoto's ATK to all enemies in an area around each S.E.E.S. member (stackable)."
+     }
+    ],
+    "modules": [
+     {
+      "name": "Voices of Each Other",
+      "traitOverride": {
+       "desc": "When taking fatal damage, does not retreat; switches to fighting as a <Stand-in> (Stand-in block count 0, but HP increased). After 20s, swaps back to the body.",
+       "descRaw": "When taking fatal damage, does not retreat; switches to fighting as a <Stand-in> (Stand-in block count 0, but HP increased). After 20s, swaps back to the body."
+      },
+      "talentChanges": [
+       {
+        "name": "Unbound Force",
+        "desc": "When Makoto switches to <Stand-in> state, stalls enemies in a radius around her for 10s; in <Stand-in> state she summons a Persona to fight: attack interval increased, ATK +95%, HP +40%, combat ability varies by chosen skill.",
+        "descRaw": "When Makoto switches to <Stand-in> state, stalls enemies in a radius around her for 10s; in <Stand-in> state she summons a Persona to fight: attack interval increased, ATK +95%, HP +40%, combat ability varies by chosen skill."
+       }
+      ]
+     }
+    ]
+   },
+   "chess_char_5_narant_a": {
+    "name": "Narantuya",
+    "subProfessionName": "Loopshooter",
+    "trait": {
+     "desc": "Can only attack while holding a boomerang projectile (projectiles take time to return).",
+     "descRaw": "Can only attack while holding a boomerang projectile (projectiles take time to return)."
+    },
+    "skill": {
+     "name": "Devour the Sun",
+     "desc": "Each attack launches 3 boomerangs (each deals physical damage equal to 145% ATK); when all return, Narantuya deals physical damage equal to 130% ATK once to up to 3 enemies within 8 tiles and stalls them for 1s.",
+     "descRaw": "Each attack launches 3 boomerangs (each deals physical damage equal to 145% ATK); when all return, Narantuya deals physical damage equal to 130% ATK once to up to 3 enemies within 8 tiles and stalls them for 1s."
+    },
+    "talents": [
+     {
+      "name": "\"I See, I Take\"",
+      "desc": "While on the field, each attack steals 25 ATK (max 250) and 20 DEF (max 200) from the enemy hit.",
+      "descRaw": "While on the field, each attack steals 25 ATK (max 250) and 20 DEF (max 200) from the enemy hit."
+     },
+     {
+      "name": "Graceful Phantom",
+      "desc": "Gains 35% physical and Arts evasion; enemies within 8 tiles have -20% physical and Arts accuracy.",
+      "descRaw": "Gains 35% physical and Arts evasion; enemies within 8 tiles have -20% physical and Arts accuracy."
+     }
+    ],
+    "module": {
+     "name": "\"Blow Away the Wild Sands\""
+    },
+    "skills": [
+     {
+      "name": "Spinning Blade",
+      "desc": "Can switch between this state and the initial state:\nAttack range -1; boomerangs deal physical damage equal to 140% ATK and can bounce between enemies repeatedly (up to 3 bounces).",
+      "descRaw": "Can switch between this state and the initial state:\nAttack range -1; boomerangs deal physical damage equal to 140% ATK and can bounce between enemies repeatedly (up to 3 bounces)."
+     },
+     {
+      "name": "Nightmare",
+      "desc": "Each attack deals physical damage equal to 210% ATK and stalls the target for 1s; after hitting, the projectile briefly lunges forward then returns, dealing physical damage equal to 155% ATK once to every enemy it passes on the way back.",
+      "descRaw": "Each attack deals physical damage equal to 210% ATK and stalls the target for 1s; after hitting, the projectile briefly lunges forward then returns, dealing physical damage equal to 155% ATK once to every enemy it passes on the way back."
+     },
+     {
+      "name": "Devour the Sun",
+      "desc": "Each attack launches 3 boomerangs (each deals physical damage equal to 145% ATK); when all return, Narantuya deals physical damage equal to 130% ATK once to up to 3 enemies within 8 tiles and stalls them for 1s.",
+      "descRaw": "Each attack launches 3 boomerangs (each deals physical damage equal to 145% ATK); when all return, Narantuya deals physical damage equal to 130% ATK once to up to 3 enemies within 8 tiles and stalls them for 1s."
+     }
+    ]
+   },
+   "chess_char_5_narant_b": {
+    "name": "Narantuya",
+    "subProfessionName": "Loopshooter",
+    "trait": {
+     "desc": "Can only attack while holding a boomerang projectile (projectiles take time to return).",
+     "descRaw": "Can only attack while holding a boomerang projectile (projectiles take time to return).",
+     "moduleDesc": "ATK rises to 110% when attacking enemies within 8 tiles.",
+     "moduleDescRaw": "ATK rises to 110% when attacking enemies within 8 tiles."
+    },
+    "skill": {
+     "name": "Devour the Sun",
+     "desc": "Each attack launches 3 boomerangs (each deals physical damage equal to 160% ATK); when all return, Narantuya deals physical damage equal to 140% ATK once to up to 3 enemies within 8 tiles and stalls them for 1s.",
+     "descRaw": "Each attack launches 3 boomerangs (each deals physical damage equal to 160% ATK); when all return, Narantuya deals physical damage equal to 140% ATK once to up to 3 enemies within 8 tiles and stalls them for 1s."
+    },
+    "talents": [
+     {
+      "name": "\"I See, I Take\"",
+      "desc": "While on the field, each attack steals 25 ATK (max 300) and 20 DEF (max 240) from the enemy hit; stealing triggers twice against enemies within 8 tiles.",
+      "descRaw": "While on the field, each attack steals 25 ATK (max 300) and 20 DEF (max 240) from the enemy hit; stealing triggers twice against enemies within 8 tiles."
+     },
+     {
+      "name": "Graceful Phantom",
+      "desc": "Gains 35% physical and Arts evasion; enemies within 8 tiles have -20% physical and Arts accuracy.",
+      "descRaw": "Gains 35% physical and Arts evasion; enemies within 8 tiles have -20% physical and Arts accuracy."
+     }
+    ],
+    "module": {
+     "name": "\"Blow Away the Wild Sands\""
+    },
+    "skills": [
+     {
+      "name": "Spinning Blade",
+      "desc": "Can switch between this state and the initial state:\nAttack range -1; boomerangs deal physical damage equal to 160% ATK and can bounce between enemies repeatedly (up to 3 bounces).",
+      "descRaw": "Can switch between this state and the initial state:\nAttack range -1; boomerangs deal physical damage equal to 160% ATK and can bounce between enemies repeatedly (up to 3 bounces)."
+     },
+     {
+      "name": "Nightmare",
+      "desc": "Each attack deals physical damage equal to 225% ATK and stalls the target for 1s; after hitting, the projectile briefly lunges forward then returns, dealing physical damage equal to 170% ATK once to every enemy it passes on the way back.",
+      "descRaw": "Each attack deals physical damage equal to 225% ATK and stalls the target for 1s; after hitting, the projectile briefly lunges forward then returns, dealing physical damage equal to 170% ATK once to every enemy it passes on the way back."
+     },
+     {
+      "name": "Devour the Sun",
+      "desc": "Each attack launches 3 boomerangs (each deals physical damage equal to 160% ATK); when all return, Narantuya deals physical damage equal to 140% ATK once to up to 3 enemies within 8 tiles and stalls them for 1s.",
+      "descRaw": "Each attack launches 3 boomerangs (each deals physical damage equal to 160% ATK); when all return, Narantuya deals physical damage equal to 140% ATK once to up to 3 enemies within 8 tiles and stalls them for 1s."
+     }
+    ],
+    "traitBase": {
+     "desc": "Can only attack while holding a boomerang projectile (projectiles take time to return).",
+     "descRaw": "Can only attack while holding a boomerang projectile (projectiles take time to return)."
+    },
+    "talentsBase": [
+     {
+      "name": "\"I See, I Take\"",
+      "desc": "While on the field, each attack steals 25 ATK (max 250) and 20 DEF (max 200) from the enemy hit.",
+      "descRaw": "While on the field, each attack steals 25 ATK (max 250) and 20 DEF (max 200) from the enemy hit."
+     },
+     {
+      "name": "Graceful Phantom",
+      "desc": "Gains 35% physical and Arts evasion; enemies within 8 tiles have -20% physical and Arts accuracy.",
+      "descRaw": "Gains 35% physical and Arts evasion; enemies within 8 tiles have -20% physical and Arts accuracy."
+     }
+    ],
+    "modules": [
+     {
+      "name": "\"Blow Away the Wild Sands\"",
+      "traitOverride": {
+       "desc": "Can only attack while holding a boomerang projectile (projectiles take time to return).",
+       "descRaw": "Can only attack while holding a boomerang projectile (projectiles take time to return).",
+       "moduleDesc": "ATK rises to 110% when attacking enemies within 8 tiles.",
+       "moduleDescRaw": "ATK rises to 110% when attacking enemies within 8 tiles."
+      },
+      "talentChanges": [
+       null,
+       {
+        "name": "\"I See, I Take\"",
+        "desc": "While on the field, each attack steals 25 ATK (max 300) and 20 DEF (max 240) from the enemy hit; stealing triggers twice against enemies within 8 tiles.",
+        "descRaw": "While on the field, each attack steals 25 ATK (max 300) and 20 DEF (max 240) from the enemy hit; stealing triggers twice against enemies within 8 tiles."
+       }
+      ]
+     },
+     {
+      "name": "\"To Our Boss\"",
+      "traitOverride": {
+       "desc": "Can only attack while holding a boomerang projectile (projectiles take time to return).",
+       "descRaw": "Can only attack while holding a boomerang projectile (projectiles take time to return).",
+       "moduleDesc": "Gain 1 SP every 5 boomerang returns.",
+       "moduleDescRaw": "Gain 1 SP every 5 boomerang returns."
+      },
+      "talentChanges": [
+       {
+        "name": "Graceful Phantom",
+        "desc": "Gains 35% physical and Arts evasion; enemies within 8 tiles have -30% physical and Arts accuracy; ATK +15% while no damage taken for 6s.",
+        "descRaw": "Gains 35% physical and Arts evasion; enemies within 8 tiles have -30% physical and Arts accuracy; ATK +15% while no damage taken for 6s."
+       }
+      ]
+     }
+    ]
+   },
+   "chess_char_6_aglna2_a": {
+    "name": "Angelina Yu",
+    "subProfessionName": "Sky Patrol",
+    "trait": {
+     "desc": "After taking off, can block 2 flying enemies.",
+     "descRaw": "After taking off, can block 2 flying enemies."
+    },
+    "skill": {
+     "name": "Lime's Reverie",
+     "desc": "Immediately take off: ATK +20%, gains 55% aerial protection, attack range expanded, and the surrounding 8 tiles count as extra attack range. Attacks deal physical damage equal to 275% ATK to 3 enemies plus 1 extra flying enemy; flying enemies in range move 40% slower; if an unblocked blockable flying enemy is in the original skill range and she herself is not blocking, moves to that enemy's tile.\n30 ammo; skill ends when spent (can be stopped any time).",
+     "descRaw": "Immediately take off: ATK +20%, gains 55% aerial protection, attack range expanded, and the surrounding 8 tiles count as extra attack range. Attacks deal physical damage equal to 275% ATK to 3 enemies plus 1 extra flying enemy; flying enemies in range move 40% slower; if an unblocked blockable flying enemy is in the original skill range and she herself is not blocking, moves to that enemy's tile.\n30 ammo; skill ends when spent (can be stopped any time)."
+    },
+    "talents": [
+     {
+      "name": "Drifting Above the Earth",
+      "desc": "Angelina Yu's attacks deal extra Arts damage equal to 25% ATK, or 35% ATK against lighter enemies (weight ≤3); while airborne, enemies in her attack range become weightless.",
+      "descRaw": "Angelina Yu's attacks deal extra Arts damage equal to 25% ATK, or 35% ATK against lighter enemies (weight ≤3); while airborne, enemies in her attack range become weightless."
+     },
+     {
+      "name": "Dance Between Sky and Earth",
+      "desc": "While on the field, airborne allies gain +13% ATK and regenerate 8% max HP per second while blocking.",
+      "descRaw": "While on the field, airborne allies gain +13% ATK and regenerate 8% max HP per second while blocking."
+     }
+    ],
+    "skills": [
+     {
+      "name": "Express Delivery",
+      "desc": "Immediately takes off on deployment: attack range expanded, ATK +75%, attacks 2 targets at once.",
+      "descRaw": "Immediately takes off on deployment: attack range expanded, ATK +75%, attacks 2 targets at once."
+     },
+     {
+      "name": "Gravity Custom",
+      "desc": "Expanded range and glides forward taking off, levitating ground enemies passed in range for 10s and grounding flying enemies for 20s; then attack interval shortened, ATK +105%, attacks become Arts damage against 4 targets.",
+      "descRaw": "Expanded range and glides forward taking off, levitating ground enemies passed in range for 10s and grounding flying enemies for 20s; then attack interval shortened, ATK +105%, attacks become Arts damage against 4 targets."
+     },
+     {
+      "name": "Lime's Reverie",
+      "desc": "Immediately take off: ATK +20%, gains 55% aerial protection, attack range expanded, and the surrounding 8 tiles count as extra attack range. Attacks deal physical damage equal to 275% ATK to 3 enemies plus 1 extra flying enemy; flying enemies in range move 40% slower; if an unblocked blockable flying enemy is in the original skill range and she herself is not blocking, moves to that enemy's tile.\n30 ammo; skill ends when spent (can be stopped any time).",
+      "descRaw": "Immediately take off: ATK +20%, gains 55% aerial protection, attack range expanded, and the surrounding 8 tiles count as extra attack range. Attacks deal physical damage equal to 275% ATK to 3 enemies plus 1 extra flying enemy; flying enemies in range move 40% slower; if an unblocked blockable flying enemy is in the original skill range and she herself is not blocking, moves to that enemy's tile.\n30 ammo; skill ends when spent (can be stopped any time)."
+     }
+    ]
+   },
+   "chess_char_6_aglna2_b": {
+    "name": "Angelina Yu",
+    "subProfessionName": "Sky Patrol",
+    "trait": {
+     "desc": "After taking off, can block 2 flying enemies.",
+     "descRaw": "After taking off, can block 2 flying enemies."
+    },
+    "skill": {
+     "name": "Lime's Reverie",
+     "desc": "Immediately take off: ATK +30%, gains 60% aerial protection, attack range expanded, and the surrounding 8 tiles count as extra attack range. Attacks deal physical damage equal to 305% ATK to 3 enemies plus 1 extra flying enemy; flying enemies in range move 40% slower; if an unblocked blockable flying enemy is in the original skill range and she herself is not blocking, moves to that enemy's tile.\n31 ammo; skill ends when spent (can be stopped any time).",
+     "descRaw": "Immediately take off: ATK +30%, gains 60% aerial protection, attack range expanded, and the surrounding 8 tiles count as extra attack range. Attacks deal physical damage equal to 305% ATK to 3 enemies plus 1 extra flying enemy; flying enemies in range move 40% slower; if an unblocked blockable flying enemy is in the original skill range and she herself is not blocking, moves to that enemy's tile.\n31 ammo; skill ends when spent (can be stopped any time)."
+    },
+    "talents": [
+     {
+      "name": "Drifting Above the Earth",
+      "desc": "Angelina Yu's attacks deal extra Arts damage equal to 25% ATK, or 35% ATK against lighter enemies (weight ≤3); while airborne, enemies in her attack range become weightless.",
+      "descRaw": "Angelina Yu's attacks deal extra Arts damage equal to 25% ATK, or 35% ATK against lighter enemies (weight ≤3); while airborne, enemies in her attack range become weightless."
+     },
+     {
+      "name": "Dance Between Sky and Earth",
+      "desc": "While on the field, airborne allies gain +13% ATK and regenerate 8% max HP per second while blocking.",
+      "descRaw": "While on the field, airborne allies gain +13% ATK and regenerate 8% max HP per second while blocking."
+     }
+    ],
+    "skills": [
+     {
+      "name": "Express Delivery",
+      "desc": "Immediately takes off on deployment: attack range expanded, ATK +100%, attacks 2 targets at once.",
+      "descRaw": "Immediately takes off on deployment: attack range expanded, ATK +100%, attacks 2 targets at once."
+     },
+     {
+      "name": "Gravity Custom",
+      "desc": "Expanded range and glides forward taking off, levitating ground enemies passed in range for 12s and grounding flying enemies for 22s; then attack interval greatly shortened, ATK +135%, attacks become Arts damage against 5 targets.",
+      "descRaw": "Expanded range and glides forward taking off, levitating ground enemies passed in range for 12s and grounding flying enemies for 22s; then attack interval greatly shortened, ATK +135%, attacks become Arts damage against 5 targets."
+     },
+     {
+      "name": "Lime's Reverie",
+      "desc": "Immediately take off: ATK +30%, gains 60% aerial protection, attack range expanded, and the surrounding 8 tiles count as extra attack range. Attacks deal physical damage equal to 305% ATK to 3 enemies plus 1 extra flying enemy; flying enemies in range move 40% slower; if an unblocked blockable flying enemy is in the original skill range and she herself is not blocking, moves to that enemy's tile.\n31 ammo; skill ends when spent (can be stopped any time).",
+      "descRaw": "Immediately take off: ATK +30%, gains 60% aerial protection, attack range expanded, and the surrounding 8 tiles count as extra attack range. Attacks deal physical damage equal to 305% ATK to 3 enemies plus 1 extra flying enemy; flying enemies in range move 40% slower; if an unblocked blockable flying enemy is in the original skill range and she herself is not blocking, moves to that enemy's tile.\n31 ammo; skill ends when spent (can be stopped any time)."
+     }
+    ]
+   },
+   "chess_char_6_oblvns_a": {
+    "name": "Sakiko Toyokawa",
+    "subProfessionName": "Lord",
+    "trait": {
+     "desc": "Can attack at range, but ATK drops to 80% then.",
+     "descRaw": "Can attack at range, but ATK drops to 80% then."
+    },
+    "skill": {
+     "name": "Echo of the Waning Moon",
+     "desc": "Attack range expanded; attacks play piano and organ tones together, each sounding 2 notes dealing physical and Arts damage equal to 155% ATK, tracking the enemies with the highest Arts resistance and DEF respectively.\nDuring Fever, Ave Mujica members do not retreat on fatal damage, and leave when Fever ends.",
+     "descRaw": "Attack range expanded; attacks play piano and organ tones together, each sounding 2 notes dealing physical and Arts damage equal to 155% ATK, tracking the enemies with the highest Arts resistance and DEF respectively.\nDuring Fever, Ave Mujica members do not retreat on fatal damage, and leave when Fever ends."
+    },
+    "talents": [
+     {
+      "name": "Ode Notes",
+      "desc": "Sakiko attacks continuously, her attacks playing notes that track enemies; notes fade after leaving attack range for a while. For each note present, Ave Mujica members ignore 3% enemy DEF and 2% Arts resistance (up to 10 stacks).",
+      "descRaw": "Sakiko attacks continuously, her attacks playing notes that track enemies; notes fade after leaving attack range for a while. For each note present, Ave Mujica members ignore 3% enemy DEF and 2% Arts resistance (up to 10 stacks)."
+     },
+     {
+      "name": "Fear Not Oblivion",
+      "desc": "Damaging enemies grants Fever +3; if another Ave Mujica member's attack range overlaps her original range, it counts as an extension of hers; operators in her attack range gain +12 attack speed.",
+      "descRaw": "Damaging enemies grants Fever +3; if another Ave Mujica member's attack range overlaps her original range, it counts as an extension of hers; operators in her attack range gain +12 attack speed."
+     }
+    ],
+    "module": {
+     "name": "Silent Promise"
+    },
+    "skills": [
+     {
+      "name": "Awakening of the New Moon",
+      "desc": "Plays 8 notes. Each note's Arts damage falls from 65% of ATK down to 4%.\n2 charges; auto-casts once at max stacks.",
+      "descRaw": "Plays 8 notes. Each note's Arts damage falls from 65% of ATK down to 4%.\n2 charges; auto-casts once at max stacks."
+     },
+     {
+      "name": "Ball of the Full Moon",
+      "desc": "Switch between piano (initial) and organ tones:\nPiano: ATK +60%, notes fly faster and pierce through enemies dealing physical damage on hit.\nOrgan: attack speed +80, notes deal Arts damage and fly slower.\nDuring Fever, becomes a double strike of the current tone.",
+      "descRaw": "Switch between piano (initial) and organ tones:\nPiano: ATK +60%, notes fly faster and pierce through enemies dealing physical damage on hit.\nOrgan: attack speed +80, notes deal Arts damage and fly slower.\nDuring Fever, becomes a double strike of the current tone."
+     },
+     {
+      "name": "Echo of the Waning Moon",
+      "desc": "Attack range expanded; attacks play piano and organ tones together, each sounding 2 notes dealing physical and Arts damage equal to 155% ATK, tracking the enemies with the highest Arts resistance and DEF respectively.\nDuring Fever, Ave Mujica members do not retreat on fatal damage, and leave when Fever ends.",
+      "descRaw": "Attack range expanded; attacks play piano and organ tones together, each sounding 2 notes dealing physical and Arts damage equal to 155% ATK, tracking the enemies with the highest Arts resistance and DEF respectively.\nDuring Fever, Ave Mujica members do not retreat on fatal damage, and leave when Fever ends."
+     }
+    ]
+   },
+   "chess_char_6_oblvns_b": {
+    "name": "Sakiko Toyokawa",
+    "subProfessionName": "Lord",
+    "trait": {
+     "desc": "Can attack at range, but ATK drops to 80% then.",
+     "descRaw": "Can attack at range, but ATK drops to 80% then.",
+     "moduleDesc": "Attack speed +12 while 2+ enemies are in attack range.",
+     "moduleDescRaw": "Attack speed +12 while 2+ enemies are in attack range."
+    },
+    "skill": {
+     "name": "Echo of the Waning Moon",
+     "desc": "Attack range expanded; attacks play piano and organ tones together, each sounding 2 notes dealing physical and Arts damage equal to 180% ATK, tracking the enemies with the highest Arts resistance and DEF respectively.\nDuring Fever, Ave Mujica members do not retreat on fatal damage, and leave when Fever ends.",
+     "descRaw": "Attack range expanded; attacks play piano and organ tones together, each sounding 2 notes dealing physical and Arts damage equal to 180% ATK, tracking the enemies with the highest Arts resistance and DEF respectively.\nDuring Fever, Ave Mujica members do not retreat on fatal damage, and leave when Fever ends."
+    },
+    "talents": [
+     {
+      "name": "Ode Notes",
+      "desc": "Sakiko attacks continuously, her attacks playing notes that track enemies; notes fade after leaving attack range for a while. For each note present, Ave Mujica members ignore 5% enemy DEF and 2.5% Arts resistance (up to 12 stacks); ranged attacks no longer reduce ATK during the skill.",
+      "descRaw": "Sakiko attacks continuously, her attacks playing notes that track enemies; notes fade after leaving attack range for a while. For each note present, Ave Mujica members ignore 5% enemy DEF and 2.5% Arts resistance (up to 12 stacks); ranged attacks no longer reduce ATK during the skill."
+     },
+     {
+      "name": "Fear Not Oblivion",
+      "desc": "Damaging enemies grants Fever +3; if another Ave Mujica member's attack range overlaps her original range, it counts as an extension of hers; operators in her attack range gain +12 attack speed.",
+      "descRaw": "Damaging enemies grants Fever +3; if another Ave Mujica member's attack range overlaps her original range, it counts as an extension of hers; operators in her attack range gain +12 attack speed."
+     }
+    ],
+    "module": {
+     "name": "Silent Promise"
+    },
+    "skills": [
+     {
+      "name": "Awakening of the New Moon",
+      "desc": "Plays 8 notes. Each note's Arts damage falls from 80% of ATK down to 4%.\n2 charges; auto-casts once at max stacks.",
+      "descRaw": "Plays 8 notes. Each note's Arts damage falls from 80% of ATK down to 4%.\n2 charges; auto-casts once at max stacks."
+     },
+     {
+      "name": "Ball of the Full Moon",
+      "desc": "Switch between piano (initial) and organ tones:\nPiano: ATK +75%, notes fly faster and pierce through enemies dealing physical damage on hit.\nOrgan: attack speed +110, notes deal Arts damage and fly slower.\nDuring Fever, becomes a double strike of the current tone.",
+      "descRaw": "Switch between piano (initial) and organ tones:\nPiano: ATK +75%, notes fly faster and pierce through enemies dealing physical damage on hit.\nOrgan: attack speed +110, notes deal Arts damage and fly slower.\nDuring Fever, becomes a double strike of the current tone."
+     },
+     {
+      "name": "Echo of the Waning Moon",
+      "desc": "Attack range expanded; attacks play piano and organ tones together, each sounding 2 notes dealing physical and Arts damage equal to 180% ATK, tracking the enemies with the highest Arts resistance and DEF respectively.\nDuring Fever, Ave Mujica members do not retreat on fatal damage, and leave when Fever ends.",
+      "descRaw": "Attack range expanded; attacks play piano and organ tones together, each sounding 2 notes dealing physical and Arts damage equal to 180% ATK, tracking the enemies with the highest Arts resistance and DEF respectively.\nDuring Fever, Ave Mujica members do not retreat on fatal damage, and leave when Fever ends."
+     }
+    ],
+    "traitBase": {
+     "desc": "Can attack at range, but ATK drops to 80% then.",
+     "descRaw": "Can attack at range, but ATK drops to 80% then."
+    },
+    "talentsBase": [
+     {
+      "name": "Ode Notes",
+      "desc": "Sakiko attacks continuously, her attacks playing notes that track enemies; notes fade after leaving attack range for a while. For each note present, Ave Mujica members ignore 3% enemy DEF and 2% Arts resistance (up to 10 stacks).",
+      "descRaw": "Sakiko attacks continuously, her attacks playing notes that track enemies; notes fade after leaving attack range for a while. For each note present, Ave Mujica members ignore 3% enemy DEF and 2% Arts resistance (up to 10 stacks)."
+     },
+     {
+      "name": "Fear Not Oblivion",
+      "desc": "Damaging enemies grants Fever +3; if another Ave Mujica member's attack range overlaps her original range, it counts as an extension of hers; operators in her attack range gain +12 attack speed.",
+      "descRaw": "Damaging enemies grants Fever +3; if another Ave Mujica member's attack range overlaps her original range, it counts as an extension of hers; operators in her attack range gain +12 attack speed."
+     }
+    ],
+    "modules": [
+     {
+      "name": "Silent Promise",
+      "traitOverride": {
+       "desc": "Can attack at range, but ATK drops to 80% then.",
+       "descRaw": "Can attack at range, but ATK drops to 80% then.",
+       "moduleDesc": "Attack speed +12 while 2+ enemies are in attack range.",
+       "moduleDescRaw": "Attack speed +12 while 2+ enemies are in attack range."
+      },
+      "talentChanges": [
+       {
+        "name": "Ode Notes",
+        "desc": "Sakiko attacks continuously, her attacks playing notes that track enemies; notes fade after leaving attack range for a while. For each note present, Ave Mujica members ignore 5% enemy DEF and 2.5% Arts resistance (up to 12 stacks); ranged attacks no longer reduce ATK during the skill.",
+        "descRaw": "Sakiko attacks continuously, her attacks playing notes that track enemies; notes fade after leaving attack range for a while. For each note present, Ave Mujica members ignore 5% enemy DEF and 2.5% Arts resistance (up to 12 stacks); ranged attacks no longer reduce ATK during the skill."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "garrisons": {
+   "garrison_makoto_a": {
+    "desc": "In battle, when knocked down or swapping with the Stand-in, +3 stacks to activated [Laterano] and +3 stacks to [Unyielding].",
+    "descRaw": "In battle, when knocked down or swapping with the Stand-in, +3 stacks to activated [Laterano] and +3 stacks to [Unyielding].",
+    "eventTypeDesc": "Stacks continuously"
+   },
+   "garrison_makoto_b": {
+    "desc": "In battle, when knocked down or swapping with the Stand-in, +6 stacks to activated [Laterano] and +6 stacks to [Unyielding].",
+    "descRaw": "In battle, when knocked down or swapping with the Stand-in, +6 stacks to activated [Laterano] and +6 stacks to [Unyielding].",
+    "eventTypeDesc": "Stacks continuously"
+   },
+   "garrison_narant_a": {
+    "desc": "[Sargon] every 8 stacks: this operator ATK +1%.",
+    "descRaw": "[Sargon] every 8 stacks: this operator ATK +1%.",
+    "eventTypeDesc": "Combat Capability"
+   },
+   "garrison_narant_b": {
+    "desc": "[Sargon] every 8 stacks: this operator ATK +2%.",
+    "descRaw": "[Sargon] every 8 stacks: this operator ATK +2%.",
+    "eventTypeDesc": "Combat Capability"
+   }
+  }
+ }
+}

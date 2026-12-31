@@ -1,0 +1,2352 @@
+{
+ "version": 1,
+ "lang": "en",
+ "files": {
+  "chess": {
+   "chess_rhine_mayer_a": {
+    "name": "Mayer",
+    "subProfessionName": "Summoner",
+    "trait": {
+     "desc": "Deals Arts damage.\nCan use summons to assist in battle.",
+     "descRaw": "Deals Arts damage.\nCan use summons to assist in battle."
+    },
+    "skill": {
+     "name": "Confusing Device",
+     "desc": "All Robo-Otters gain 18% physical and Arts evasion.",
+     "descRaw": "All Robo-Otters gain 18% physical and Arts evasion."
+    },
+    "skills": [
+     {
+      "name": "Confusing Device",
+      "desc": "All Robo-Otters gain 18% physical and Arts evasion.",
+      "descRaw": "All Robo-Otters gain 18% physical and Arts evasion."
+     },
+     {
+      "name": "Explosive Retrieval",
+      "desc": "Immediately detonates all deployed Robo-Otters, dealing Arts damage equal to 380% of Mayer's ATK to surrounding enemies and stunning all hit for 1s.\nDetonated Robo-Otters are retrieved.",
+      "descRaw": "Immediately detonates all deployed Robo-Otters, dealing Arts damage equal to 380% of Mayer's ATK to surrounding enemies and stunning all hit for 1s.\nDetonated Robo-Otters are retrieved."
+     }
+    ],
+    "talents": [
+     {
+      "name": "Robo-Otter",
+      "desc": "Can use 1 Robo-Otter summon. Enemies blocked by a Robo-Otter lose 25 attack speed. Robo-Otters cannot receive operator healing (including Saria and healing summons), but can be healed by the Ecology Sustainer.",
+      "descRaw": "Can use 1 Robo-Otter summon. Enemies blocked by a Robo-Otter lose 25 attack speed. Robo-Otters cannot receive operator healing (including Saria and healing summons), but can be healed by the Ecology Sustainer."
+     }
+    ]
+   },
+   "chess_rhine_mayer_b": {
+    "name": "Mayer",
+    "subProfessionName": "Summoner",
+    "trait": {
+     "desc": "Deals Arts damage.\nCan use summons to assist in battle.",
+     "descRaw": "Deals Arts damage.\nCan use summons to assist in battle.",
+     "moduleDesc": "First summon deployment costs no deployment slot (not refunded when the last summon on field retreats or is knocked down).",
+     "moduleDescRaw": "First summon deployment costs no deployment slot (not refunded when the last summon on field retreats or is knocked down)."
+    },
+    "skill": {
+     "name": "Confusing Device",
+     "desc": "All Robo-Otters gain 25% physical and Arts evasion.",
+     "descRaw": "All Robo-Otters gain 25% physical and Arts evasion."
+    },
+    "skills": [
+     {
+      "name": "Confusing Device",
+      "desc": "All Robo-Otters gain 25% physical and Arts evasion.",
+      "descRaw": "All Robo-Otters gain 25% physical and Arts evasion."
+     },
+     {
+      "name": "Explosive Retrieval",
+      "desc": "Immediately detonates all deployed Robo-Otters, dealing Arts damage equal to 450% of Mayer's ATK to surrounding enemies and stunning all hit for 1s.\nDetonated Robo-Otters are retrieved.",
+      "descRaw": "Immediately detonates all deployed Robo-Otters, dealing Arts damage equal to 450% of Mayer's ATK to surrounding enemies and stunning all hit for 1s.\nDetonated Robo-Otters are retrieved."
+     }
+    ],
+    "talents": [
+     {
+      "name": "Robo-Otter",
+      "desc": "Can use 2 Robo-Otter summons. Enemies blocked by a Robo-Otter lose 25 attack speed. Robo-Otters cannot receive operator healing (including Saria and healing summons), but can be healed by the Ecology Sustainer.",
+      "descRaw": "Can use 2 Robo-Otter summons. Enemies blocked by a Robo-Otter lose 25 attack speed. Robo-Otters cannot receive operator healing (including Saria and healing summons), but can be healed by the Ecology Sustainer."
+     }
+    ],
+    "module": {
+     "name": "Mibo Control Terminal XP"
+    },
+    "traitBase": {
+     "desc": "Deals Arts damage.\nCan use summons to assist in battle.",
+     "descRaw": "Deals Arts damage.\nCan use summons to assist in battle."
+    },
+    "talentsBase": [
+     {
+      "name": "Robo-Otter",
+      "desc": "Can use 2 Robo-Otter summons. Enemies blocked by a Robo-Otter lose 25 attack speed. Robo-Otters cannot receive operator healing (including Saria and healing summons), but can be healed by the Ecology Sustainer.",
+      "descRaw": "Can use 2 Robo-Otter summons. Enemies blocked by a Robo-Otter lose 25 attack speed. Robo-Otters cannot receive operator healing (including Saria and healing summons), but can be healed by the Ecology Sustainer."
+     }
+    ],
+    "modules": [
+     {
+      "name": "Mibo Control Terminal XP",
+      "traitOverride": {
+       "desc": "Deals Arts damage.\nCan use summons to assist in battle.",
+       "descRaw": "Deals Arts damage.\nCan use summons to assist in battle.",
+       "moduleDesc": "First summon deployment costs no deployment slot (not refunded when the last summon on field retreats or is knocked down).",
+       "moduleDescRaw": "First summon deployment costs no deployment slot (not refunded when the last summon on field retreats or is knocked down)."
+      },
+      "scopeNote": "First summon takes no deployment slot; garrison summons already take no population, so this effect is nullified. XP"
+     }
+    ]
+   },
+   "chess_rhine_wuhoo_a": {
+    "name": "Whistle",
+    "subProfessionName": "Chain Medic",
+    "trait": {
+     "desc": "Restores ally HP, bouncing between 3 allies; each bounce heals 25% less.",
+     "descRaw": "Restores ally HP, bouncing between 3 allies; each bounce heals 25% less."
+    },
+    "skill": {
+     "name": "\"Hide and Seek!\"",
+     "desc": "Lose 15% current HP; immediately heals once, and the target receives buff healing of 20% ATK per second; all healed targets gain Camouflage for 10s.",
+     "descRaw": "Lose 15% current HP; immediately heals once, and the target receives buff healing of 20% ATK per second; all healed targets gain Camouflage for 10s."
+    },
+    "skills": [
+     {
+      "name": "Fire Tongs Secret",
+      "desc": "Attack speed +40, +1 healing bounce each time.",
+      "descRaw": "Attack speed +40, +1 healing bounce each time."
+     },
+     {
+      "name": "\"Hide and Seek!\"",
+      "desc": "Lose 15% current HP; immediately heals once, and the target receives buff healing of 20% ATK per second; all healed targets gain Camouflage for 10s.",
+      "descRaw": "Lose 15% current HP; immediately heals once, and the target receives buff healing of 20% ATK per second; all healed targets gain Camouflage for 10s."
+     }
+    ],
+    "talents": [
+     {
+      "name": "Seasoned Healer",
+      "desc": "When receiving her own bouncing heal, healing rises to 125% (+5%), plus one extra non-diminishing bounce.",
+      "descRaw": "When receiving her own bouncing heal, healing rises to 125% (+5%), plus one extra non-diminishing bounce.",
+      "potBelow": {
+       "desc": "When receiving her own bouncing heal, healing rises to 120%, plus one extra non-diminishing bounce.",
+       "descRaw": "When receiving her own bouncing heal, healing rises to 120%, plus one extra non-diminishing bounce."
+      }
+     }
+    ]
+   },
+   "chess_rhine_wuhoo_b": {
+    "name": "Whistle",
+    "subProfessionName": "Chain Medic",
+    "trait": {
+     "desc": "Restores ally HP, bouncing between 3 allies; each bounce heals 15% less.",
+     "descRaw": "Restores ally HP, bouncing between 3 allies; each bounce heals 15% less."
+    },
+    "skill": {
+     "name": "\"Hide and Seek!\"",
+     "desc": "Lose 15% current HP; immediately heals once, and the target receives buff healing of 26% ATK per second; all healed targets gain Camouflage for 12s.",
+     "descRaw": "Lose 15% current HP; immediately heals once, and the target receives buff healing of 26% ATK per second; all healed targets gain Camouflage for 12s."
+    },
+    "skills": [
+     {
+      "name": "Fire Tongs Secret",
+      "desc": "Attack speed +55, +1 healing bounce each time.",
+      "descRaw": "Attack speed +55, +1 healing bounce each time."
+     },
+     {
+      "name": "\"Hide and Seek!\"",
+      "desc": "Lose 15% current HP; immediately heals once, and the target receives buff healing of 26% ATK per second; all healed targets gain Camouflage for 12s.",
+      "descRaw": "Lose 15% current HP; immediately heals once, and the target receives buff healing of 26% ATK per second; all healed targets gain Camouflage for 12s."
+     }
+    ],
+    "talents": [
+     {
+      "name": "Seasoned Healer",
+      "desc": "When receiving her own bouncing heal, healing rises to 125% (+5%), plus one extra non-diminishing bounce.",
+      "descRaw": "When receiving her own bouncing heal, healing rises to 125% (+5%), plus one extra non-diminishing bounce.",
+      "potBelow": {
+       "desc": "When receiving her own bouncing heal, healing rises to 120%, plus one extra non-diminishing bounce.",
+       "descRaw": "When receiving her own bouncing heal, healing rises to 120%, plus one extra non-diminishing bounce."
+      }
+     }
+    ],
+    "module": {
+     "name": "\"Bedtime Story\""
+    },
+    "traitBase": {
+     "desc": "Restores ally HP, bouncing between 3 allies; each bounce heals 25% less.",
+     "descRaw": "Restores ally HP, bouncing between 3 allies; each bounce heals 25% less."
+    },
+    "talentsBase": [
+     {
+      "name": "Seasoned Healer",
+      "desc": "When receiving her own bouncing heal, healing rises to 125% (+5%), plus one extra non-diminishing bounce.",
+      "descRaw": "When receiving her own bouncing heal, healing rises to 125% (+5%), plus one extra non-diminishing bounce.",
+      "potBelow": {
+       "desc": "When receiving her own bouncing heal, healing rises to 120%, plus one extra non-diminishing bounce.",
+       "descRaw": "When receiving her own bouncing heal, healing rises to 120%, plus one extra non-diminishing bounce."
+      }
+     }
+    ],
+    "modules": [
+     {
+      "name": "\"Bedtime Story\"",
+      "traitOverride": {
+       "desc": "Restores ally HP, bouncing between 3 allies; each bounce heals 15% less.",
+       "descRaw": "Restores ally HP, bouncing between 3 allies; each bounce heals 15% less."
+      }
+     }
+    ]
+   },
+   "chess_rhine_eunectes_a": {
+    "name": "Eunectes",
+    "subProfessionName": "Decider",
+    "trait": {
+     "desc": "Only regains SP while blocking enemies.",
+     "descRaw": "Only regains SP while blocking enemies."
+    },
+    "skill": {
+     "name": "Iron Will",
+     "desc": "ATK +140%, DEF +90%, block count +2, regenerate 3% HP per second.\nSelf-stuns 5s after skill ends.",
+     "descRaw": "ATK +140%, DEF +90%, block count +2, regenerate 3% HP per second.\nSelf-stuns 5s after skill ends."
+    },
+    "skills": [
+     {
+      "name": "Light Battle Axe",
+      "desc": "ATK +14%, DEF +14%.",
+      "descRaw": "ATK +14%, DEF +14%."
+     },
+     {
+      "name": "Intimidating Chop",
+      "desc": "Attack interval slightly increased, ATK +100%; during the skill, continuously stuns all blocked enemies.",
+      "descRaw": "Attack interval slightly increased, ATK +100%; during the skill, continuously stuns all blocked enemies."
+     },
+     {
+      "name": "Iron Will",
+      "desc": "ATK +140%, DEF +90%, block count +2, regenerate 3% HP per second.\nSelf-stuns 5s after skill ends.",
+      "descRaw": "ATK +140%, DEF +90%, block count +2, regenerate 3% HP per second.\nSelf-stuns 5s after skill ends."
+     }
+    ],
+    "talents": [
+     {
+      "name": "Foremost Valor",
+      "desc": "Above half HP: attacks deal 117% (+2%) damage; at or below half HP: gain 22% (+2%) Shelter.",
+      "descRaw": "Above half HP: attacks deal 117% (+2%) damage; at or below half HP: gain 22% (+2%) Shelter.",
+      "potBelow": {
+       "desc": "Above half HP: attacks deal 115% damage; at or below half HP: gain 20% Shelter.",
+       "descRaw": "Above half HP: attacks deal 115% damage; at or below half HP: gain 20% Shelter."
+      }
+     },
+     {
+      "name": "Fighting On, Growing Bolder",
+      "desc": "SP recovery +0.2/s while blocking enemies.",
+      "descRaw": "SP recovery +0.2/s while blocking enemies."
+     }
+    ]
+   },
+   "chess_rhine_eunectes_b": {
+    "name": "Eunectes",
+    "subProfessionName": "Decider",
+    "trait": {
+     "desc": "Slowly regains SP; only while blocking enemies does SP recovery return to normal.",
+     "descRaw": "Slowly regains SP; only while blocking enemies does SP recovery return to normal."
+    },
+    "skill": {
+     "name": "Iron Will",
+     "desc": "ATK +170%, DEF +120%, block count +2, regenerate 3% HP per second.\nSelf-stuns 5s after skill ends.",
+     "descRaw": "ATK +170%, DEF +120%, block count +2, regenerate 3% HP per second.\nSelf-stuns 5s after skill ends."
+    },
+    "skills": [
+     {
+      "name": "Light Battle Axe",
+      "desc": "ATK +18%, DEF +18%.",
+      "descRaw": "ATK +18%, DEF +18%."
+     },
+     {
+      "name": "Intimidating Chop",
+      "desc": "Attack interval slightly increased, ATK +130%; during the skill, continuously stuns all blocked enemies.",
+      "descRaw": "Attack interval slightly increased, ATK +130%; during the skill, continuously stuns all blocked enemies."
+     },
+     {
+      "name": "Iron Will",
+      "desc": "ATK +170%, DEF +120%, block count +2, regenerate 3% HP per second.\nSelf-stuns 5s after skill ends.",
+      "descRaw": "ATK +170%, DEF +120%, block count +2, regenerate 3% HP per second.\nSelf-stuns 5s after skill ends."
+     }
+    ],
+    "talents": [
+     {
+      "name": "Foremost Valor",
+      "desc": "Above half HP: attacks deal 117% (+2%) damage; at or below half HP: gain 22% (+2%) Shelter.",
+      "descRaw": "Above half HP: attacks deal 117% (+2%) damage; at or below half HP: gain 22% (+2%) Shelter.",
+      "potBelow": {
+       "desc": "Above half HP: attacks deal 115% damage; at or below half HP: gain 20% Shelter.",
+       "descRaw": "Above half HP: attacks deal 115% damage; at or below half HP: gain 20% Shelter."
+      }
+     },
+     {
+      "name": "Fighting On, Growing Bolder",
+      "desc": "SP recovery +0.2/s while blocking enemies.",
+      "descRaw": "SP recovery +0.2/s while blocking enemies."
+     }
+    ],
+    "module": {
+     "name": "Zumama's Toolbox"
+    },
+    "traitBase": {
+     "desc": "Only regains SP while blocking enemies.",
+     "descRaw": "Only regains SP while blocking enemies."
+    },
+    "talentsBase": [
+     {
+      "name": "Foremost Valor",
+      "desc": "Above half HP: attacks deal 117% (+2%) damage; at or below half HP: gain 22% (+2%) Shelter.",
+      "descRaw": "Above half HP: attacks deal 117% (+2%) damage; at or below half HP: gain 22% (+2%) Shelter.",
+      "potBelow": {
+       "desc": "Above half HP: attacks deal 115% damage; at or below half HP: gain 20% Shelter.",
+       "descRaw": "Above half HP: attacks deal 115% damage; at or below half HP: gain 20% Shelter."
+      }
+     },
+     {
+      "name": "Fighting On, Growing Bolder",
+      "desc": "SP recovery +0.2/s while blocking enemies.",
+      "descRaw": "SP recovery +0.2/s while blocking enemies."
+     }
+    ],
+    "modules": [
+     {
+      "name": "Zumama's Toolbox",
+      "traitOverride": {
+       "desc": "Slowly regains SP; only while blocking enemies does SP recovery return to normal.",
+       "descRaw": "Slowly regains SP; only while blocking enemies does SP recovery return to normal."
+      }
+     },
+     {
+      "name": "\"Little Ugly Thing\"",
+      "traitOverride": {
+       "desc": "Cannot regain SP while not blocking; while blocking, SP recovery returns and ATK +15%, DEF +15%.",
+       "descRaw": "Cannot regain SP while not blocking; while blocking, SP recovery returns and ATK +15%, DEF +15%."
+      }
+     }
+    ]
+   },
+   "chess_rhine_ifrit_a": {
+    "name": "Ifrit",
+    "subProfessionName": "Blast Caster",
+    "trait": {
+     "desc": "Deals long-range area Arts damage.",
+     "descRaw": "Deals long-range area Arts damage."
+    },
+    "skill": {
+     "name": "Flame Burst",
+     "desc": "Next attack deals Arts damage equal to 160% ATK; hit targets lose 100 DEF for 3s and take burning damage over time.\n2 charges.",
+     "descRaw": "Next attack deals Arts damage equal to 160% ATK; hit targets lose 100 DEF for 3s and take burning damage over time.\n2 charges."
+    },
+    "skills": [
+     {
+      "name": "Mania",
+      "desc": "ATK +10%, attack speed +58.",
+      "descRaw": "ATK +10%, attack speed +58."
+     },
+     {
+      "name": "Flame Burst",
+      "desc": "Next attack deals Arts damage equal to 160% ATK; hit targets lose 100 DEF for 3s and take burning damage over time.\n2 charges.",
+      "descRaw": "Next attack deals Arts damage equal to 160% ATK; hit targets lose 100 DEF for 3s and take burning damage over time.\n2 charges."
+     },
+     {
+      "name": "Scorched Earth",
+      "desc": "Deals Arts damage equal to 90% ATK per second to ground enemies in attack range; hit targets lose 7 Arts resistance.\nSelf loses 2% max HP per second.",
+      "descRaw": "Deals Arts damage equal to 90% ATK per second to ground enemies in attack range; hit targets lose 7 Arts resistance.\nSelf loses 2% max HP per second."
+     }
+    ],
+    "talents": [
+     {
+      "name": "Mental Dissolution",
+      "desc": "Enemy Arts resistance in attack range -44% (+4%).",
+      "descRaw": "Enemy Arts resistance in attack range -44% (+4%).",
+      "potBelow": {
+       "desc": "Enemy Arts resistance in attack range -40%.",
+       "descRaw": "Enemy Arts resistance in attack range -40%."
+      }
+     },
+     {
+      "name": "Rhine Circuit",
+      "desc": "Regains 2 extra SP every 5.5 (-0.5)s.",
+      "descRaw": "Regains 2 extra SP every 5.5 (-0.5)s.",
+      "potBelow": {
+       "desc": "Regains 2 extra SP every 6s.",
+       "descRaw": "Regains 2 extra SP every 6s."
+      }
+     }
+    ]
+   },
+   "chess_rhine_ifrit_b": {
+    "name": "Ifrit",
+    "subProfessionName": "Blast Caster",
+    "trait": {
+     "desc": "Deals long-range area Arts damage, higher the farther the target, up to 110%.",
+     "descRaw": "Deals long-range area Arts damage, higher the farther the target, up to 110%."
+    },
+    "skill": {
+     "name": "Flame Burst",
+     "desc": "Next attack deals Arts damage equal to 190% ATK; hit targets lose 200 DEF for 3s and take burning damage over time.\n3 charges.",
+     "descRaw": "Next attack deals Arts damage equal to 190% ATK; hit targets lose 200 DEF for 3s and take burning damage over time.\n3 charges."
+    },
+    "skills": [
+     {
+      "name": "Mania",
+      "desc": "ATK +20%, attack speed +67.",
+      "descRaw": "ATK +20%, attack speed +67."
+     },
+     {
+      "name": "Flame Burst",
+      "desc": "Next attack deals Arts damage equal to 190% ATK; hit targets lose 200 DEF for 3s and take burning damage over time.\n3 charges.",
+      "descRaw": "Next attack deals Arts damage equal to 190% ATK; hit targets lose 200 DEF for 3s and take burning damage over time.\n3 charges."
+     },
+     {
+      "name": "Scorched Earth",
+      "desc": "Deals Arts damage equal to 110% ATK per second to ground enemies in attack range; hit targets lose 10 Arts resistance.\nSelf loses 2% max HP per second.",
+      "descRaw": "Deals Arts damage equal to 110% ATK per second to ground enemies in attack range; hit targets lose 10 Arts resistance.\nSelf loses 2% max HP per second."
+     }
+    ],
+    "talents": [
+     {
+      "name": "Mental Dissolution",
+      "desc": "Enemy Arts resistance in attack range -44% (+4%).",
+      "descRaw": "Enemy Arts resistance in attack range -44% (+4%).",
+      "potBelow": {
+       "desc": "Enemy Arts resistance in attack range -40%.",
+       "descRaw": "Enemy Arts resistance in attack range -40%."
+      }
+     },
+     {
+      "name": "Rhine Circuit",
+      "desc": "Regains 2 extra SP every 5.5 (-0.5)s.",
+      "descRaw": "Regains 2 extra SP every 5.5 (-0.5)s.",
+      "potBelow": {
+       "desc": "Regains 2 extra SP every 6s.",
+       "descRaw": "Regains 2 extra SP every 6s."
+      }
+     }
+    ],
+    "module": {
+     "name": "\"Co-Melting\""
+    },
+    "traitBase": {
+     "desc": "Deals long-range area Arts damage.",
+     "descRaw": "Deals long-range area Arts damage."
+    },
+    "talentsBase": [
+     {
+      "name": "Mental Dissolution",
+      "desc": "Enemy Arts resistance in attack range -44% (+4%).",
+      "descRaw": "Enemy Arts resistance in attack range -44% (+4%).",
+      "potBelow": {
+       "desc": "Enemy Arts resistance in attack range -40%.",
+       "descRaw": "Enemy Arts resistance in attack range -40%."
+      }
+     },
+     {
+      "name": "Rhine Circuit",
+      "desc": "Regains 2 extra SP every 5.5 (-0.5)s.",
+      "descRaw": "Regains 2 extra SP every 5.5 (-0.5)s.",
+      "potBelow": {
+       "desc": "Regains 2 extra SP every 6s.",
+       "descRaw": "Regains 2 extra SP every 6s."
+      }
+     }
+    ],
+    "modules": [
+     {
+      "name": "\"Co-Melting\"",
+      "traitOverride": {
+       "desc": "Deals long-range area Arts damage, higher the farther the target, up to 110%.",
+       "descRaw": "Deals long-range area Arts damage, higher the farther the target, up to 110%."
+      }
+     },
+     {
+      "name": "\"Thermoform Memory\"",
+      "traitOverride": {
+       "desc": "Deals long-range area Arts damage.",
+       "descRaw": "Deals long-range area Arts damage.",
+       "moduleDesc": "Arts damage dealt comes with burning damage equal to 8% of the damage.",
+       "moduleDescRaw": "Arts damage dealt comes with burning damage equal to 8% of the damage."
+      }
+     }
+    ]
+   },
+   "chess_rhine_astgenne_a": {
+    "name": "Astgenne",
+    "subProfessionName": "Chain Caster",
+    "trait": {
+     "desc": "Deals Arts damage, bouncing between 3 enemies; each bounce deals 15% less damage and briefly stalls. (Upgraded at Elite 2)",
+     "descRaw": "Deals Arts damage, bouncing between 3 enemies; each bounce deals 15% less damage and briefly stalls. (Upgraded at Elite 2)"
+    },
+    "skill": {
+     "name": "Dual-End Conduction",
+     "desc": "Next attack: ATK rises to 107%, attacks 2 targets at once, each bouncing between up to 4 enemies.\n1 charge.",
+     "descRaw": "Next attack: ATK rises to 107%, attacks 2 targets at once, each bouncing between up to 4 enemies.\n1 charge."
+    },
+    "skills": [
+     {
+      "name": "Dual-End Conduction",
+      "desc": "Next attack: ATK rises to 107%, attacks 2 targets at once, each bouncing between up to 4 enemies.\n1 charge.",
+      "descRaw": "Next attack: ATK rises to 107%, attacks 2 targets at once, each bouncing between up to 4 enemies.\n1 charge."
+     },
+     {
+      "name": "Starbeam Convergence",
+      "desc": "Attack range expanded, ATK +18%, attacks 2 targets at once.",
+      "descRaw": "Attack range expanded, ATK +18%, attacks 2 targets at once."
+     }
+    ],
+    "talents": [
+     {
+      "name": "Research Zeal",
+      "desc": "Attack speed +3 per 15s on field, up to 5 stacks.",
+      "descRaw": "Attack speed +3 per 15s on field, up to 5 stacks."
+     }
+    ]
+   },
+   "chess_rhine_astgenne_b": {
+    "name": "Astgenne",
+    "subProfessionName": "Chain Caster",
+    "trait": {
+     "desc": "Deals Arts damage, bouncing between 4 enemies; bounces no longer diminish damage and briefly stall.",
+     "descRaw": "Deals Arts damage, bouncing between 4 enemies; bounces no longer diminish damage and briefly stall."
+    },
+    "skill": {
+     "name": "Dual-End Conduction",
+     "desc": "Next attack: ATK rises to 110%, attacks 2 targets at once, each bouncing between up to 4 enemies.\n2 charges.",
+     "descRaw": "Next attack: ATK rises to 110%, attacks 2 targets at once, each bouncing between up to 4 enemies.\n2 charges."
+    },
+    "skills": [
+     {
+      "name": "Dual-End Conduction",
+      "desc": "Next attack: ATK rises to 110%, attacks 2 targets at once, each bouncing between up to 4 enemies.\n2 charges.",
+      "descRaw": "Next attack: ATK rises to 110%, attacks 2 targets at once, each bouncing between up to 4 enemies.\n2 charges."
+     },
+     {
+      "name": "Starbeam Convergence",
+      "desc": "Attack range expanded, ATK +25%, attacks 2 targets at once.",
+      "descRaw": "Attack range expanded, ATK +25%, attacks 2 targets at once."
+     }
+    ],
+    "talents": [
+     {
+      "name": "Research Zeal",
+      "desc": "Attack speed +4 per 15s on field, up to 5 stacks.",
+      "descRaw": "Attack speed +4 per 15s on field, up to 5 stacks."
+     }
+    ],
+    "module": {
+     "name": "Unassembled Clock"
+    },
+    "traitBase": {
+     "desc": "Deals Arts damage, bouncing between 4 enemies; each bounce deals 15% less damage and briefly stalls.",
+     "descRaw": "Deals Arts damage, bouncing between 4 enemies; each bounce deals 15% less damage and briefly stalls."
+    },
+    "talentsBase": [
+     {
+      "name": "Research Zeal",
+      "desc": "Attack speed +4 per 15s on field, up to 5 stacks.",
+      "descRaw": "Attack speed +4 per 15s on field, up to 5 stacks."
+     }
+    ],
+    "modules": [
+     {
+      "name": "Unassembled Clock",
+      "traitOverride": {
+       "desc": "Deals Arts damage, bouncing between 4 enemies; bounces no longer diminish damage and briefly stall.",
+       "descRaw": "Deals Arts damage, bouncing between 4 enemies; bounces no longer diminish damage and briefly stall."
+      }
+     }
+    ]
+   },
+   "chess_rhine_dorothy_a": {
+    "name": "Dorothy",
+    "subProfessionName": "Trapper",
+    "trait": {
+     "desc": "Can use traps to assist in battle, but traps cannot be placed on tiles already occupied by enemies.",
+     "descRaw": "Can use traps to assist in battle, but traps cannot be placed on tiles already occupied by enemies."
+    },
+    "skill": {
+     "name": "High-Speed Resonance Troubleshooting",
+     "desc": "Passive: when a trap triggers, deals Arts damage equal to 250% ATK to all targets in range, stalls them 3s, and delays other resonance devices in range.\nActive: immediately gain a trap.",
+     "descRaw": "Passive: when a trap triggers, deals Arts damage equal to 250% ATK to all targets in range, stalls them 3s, and delays other resonance devices in range.\nActive: immediately gain a trap."
+    },
+    "skills": [
+     {
+      "name": "Hazard Target Clearance",
+      "desc": "Passive: when a trap triggers, deals physical damage equal to 330% ATK to the target and -25% DEF for 5s.\nActive: immediately gain a trap.",
+      "descRaw": "Passive: when a trap triggers, deals physical damage equal to 330% ATK to the target and -25% DEF for 5s.\nActive: immediately gain a trap."
+     },
+     {
+      "name": "Quicksand Zone Generation",
+      "desc": "Passive: when a trap triggers, deals physical damage equal to 230% ATK to surrounding targets and binds them 2s; if the trap hits only 1 enemy, binds 3.5s.\nActive: immediately gain a trap.",
+      "descRaw": "Passive: when a trap triggers, deals physical damage equal to 230% ATK to surrounding targets and binds them 2s; if the trap hits only 1 enemy, binds 3.5s.\nActive: immediately gain a trap."
+     },
+     {
+      "name": "High-Speed Resonance Troubleshooting",
+      "desc": "Passive: when a trap triggers, deals Arts damage equal to 250% ATK to all targets in range, stalls them 3s, and delays other resonance devices in range.\nActive: immediately gain a trap.",
+      "descRaw": "Passive: when a trap triggers, deals Arts damage equal to 250% ATK to all targets in range, stalls them 3s, and delays other resonance devices in range.\nActive: immediately gain a trap."
+     }
+    ],
+    "talents": [
+     {
+      "name": "Resonance Device",
+      "desc": "Can use 4 resonance devices (hold up to 4, deploy up to 4 at once); the first enemy stepping on one triggers it; on deployment immediately summons 2 resonance devices in attack range.",
+      "descRaw": "Can use 4 resonance devices (hold up to 4, deploy up to 4 at once); the first enemy stepping on one triggers it; on deployment immediately summons 2 resonance devices in attack range."
+     },
+     {
+      "name": "Dreamer",
+      "desc": "After a trap triggers, Dorothy gains 2% ATK, up to 12 (+2) stacks.",
+      "descRaw": "After a trap triggers, Dorothy gains 2% ATK, up to 12 (+2) stacks.",
+      "potBelow": {
+       "desc": "After a trap triggers, Dorothy gains 2% ATK, up to 10 stacks.",
+       "descRaw": "After a trap triggers, Dorothy gains 2% ATK, up to 10 stacks."
+      }
+     }
+    ]
+   },
+   "chess_rhine_dorothy_b": {
+    "name": "Dorothy",
+    "subProfessionName": "Trapper",
+    "trait": {
+     "desc": "Can use traps to assist in battle, but traps cannot be placed on tiles already occupied by enemies.",
+     "descRaw": "Can use traps to assist in battle, but traps cannot be placed on tiles already occupied by enemies.",
+     "moduleDesc": "20% chance to deploy a trap dealing double damage.",
+     "moduleDescRaw": "20% chance to deploy a trap dealing double damage."
+    },
+    "skill": {
+     "name": "High-Speed Resonance Troubleshooting",
+     "desc": "Passive: when a trap triggers, deals Arts damage equal to 280% ATK to all targets in range, stalls them 3.5s, and delays other resonance devices in range.\nActive: immediately gain a trap.",
+     "descRaw": "Passive: when a trap triggers, deals Arts damage equal to 280% ATK to all targets in range, stalls them 3.5s, and delays other resonance devices in range.\nActive: immediately gain a trap."
+    },
+    "skills": [
+     {
+      "name": "Hazard Target Clearance",
+      "desc": "Passive: when a trap triggers, deals physical damage equal to 370% ATK to the target and -30% DEF for 5s.\nActive: immediately gain a trap.",
+      "descRaw": "Passive: when a trap triggers, deals physical damage equal to 370% ATK to the target and -30% DEF for 5s.\nActive: immediately gain a trap."
+     },
+     {
+      "name": "Quicksand Zone Generation",
+      "desc": "Passive: when a trap triggers, deals physical damage equal to 260% ATK to surrounding targets and binds them 2.5s; if the trap hits only 1 enemy, binds 5s.\nActive: immediately gain a trap.",
+      "descRaw": "Passive: when a trap triggers, deals physical damage equal to 260% ATK to surrounding targets and binds them 2.5s; if the trap hits only 1 enemy, binds 5s.\nActive: immediately gain a trap."
+     },
+     {
+      "name": "High-Speed Resonance Troubleshooting",
+      "desc": "Passive: when a trap triggers, deals Arts damage equal to 280% ATK to all targets in range, stalls them 3.5s, and delays other resonance devices in range.\nActive: immediately gain a trap.",
+      "descRaw": "Passive: when a trap triggers, deals Arts damage equal to 280% ATK to all targets in range, stalls them 3.5s, and delays other resonance devices in range.\nActive: immediately gain a trap."
+     }
+    ],
+    "talents": [
+     {
+      "name": "Resonance Device",
+      "desc": "Can use 5 resonance devices (hold up to 5, deploy up to 5 at once); the first enemy stepping on one triggers it; on deployment immediately summons 2 resonance devices in attack range.",
+      "descRaw": "Can use 5 resonance devices (hold up to 5, deploy up to 5 at once); the first enemy stepping on one triggers it; on deployment immediately summons 2 resonance devices in attack range."
+     },
+     {
+      "name": "Dreamer",
+      "desc": "After a trap triggers, Dorothy gains 2% ATK, up to 12 (+2) stacks.",
+      "descRaw": "After a trap triggers, Dorothy gains 2% ATK, up to 12 (+2) stacks.",
+      "potBelow": {
+       "desc": "After a trap triggers, Dorothy gains 2% ATK, up to 10 stacks.",
+       "descRaw": "After a trap triggers, Dorothy gains 2% ATK, up to 10 stacks."
+      }
+     }
+    ],
+    "module": {
+     "name": "Fairy Tale Book"
+    },
+    "traitBase": {
+     "desc": "Can use traps to assist in battle, but traps cannot be placed on tiles already occupied by enemies.",
+     "descRaw": "Can use traps to assist in battle, but traps cannot be placed on tiles already occupied by enemies."
+    },
+    "talentsBase": [
+     {
+      "name": "Resonance Device",
+      "desc": "Can use 5 resonance devices (hold up to 5, deploy up to 5 at once); the first enemy stepping on one triggers it; on deployment immediately summons 2 resonance devices in attack range.",
+      "descRaw": "Can use 5 resonance devices (hold up to 5, deploy up to 5 at once); the first enemy stepping on one triggers it; on deployment immediately summons 2 resonance devices in attack range."
+     },
+     {
+      "name": "Dreamer",
+      "desc": "After a trap triggers, Dorothy gains 2% ATK, up to 12 (+2) stacks.",
+      "descRaw": "After a trap triggers, Dorothy gains 2% ATK, up to 12 (+2) stacks.",
+      "potBelow": {
+       "desc": "After a trap triggers, Dorothy gains 2% ATK, up to 10 stacks.",
+       "descRaw": "After a trap triggers, Dorothy gains 2% ATK, up to 10 stacks."
+      }
+     }
+    ],
+    "modules": [
+     {
+      "name": "Fairy Tale Book",
+      "traitOverride": {
+       "desc": "Can use traps to assist in battle, but traps cannot be placed on tiles already occupied by enemies.",
+       "descRaw": "Can use traps to assist in battle, but traps cannot be placed on tiles already occupied by enemies.",
+       "moduleDesc": "20% chance to deploy a trap dealing double damage.",
+       "moduleDescRaw": "20% chance to deploy a trap dealing double damage."
+      }
+     }
+    ]
+   },
+   "chess_kazdel_odd_a": {
+    "name": "Aosta",
+    "subProfessionName": "Earthshaker",
+    "trait": {
+     "desc": "Attacks splash other enemies around the target for physical damage equal to 50% ATK.",
+     "descRaw": "Attacks splash other enemies around the target for physical damage equal to 50% ATK."
+    },
+    "skill": {
+     "name": "Forge Hammer Power",
+     "desc": "ATK +40%, DEF +40%; splash attacks levitate units of weight ≤3 for 0.5s.",
+     "descRaw": "ATK +40%, DEF +40%; splash attacks levitate units of weight ≤3 for 0.5s."
+    },
+    "skills": [
+     {
+      "name": "Spark Splash",
+      "desc": "Next attack ATK rises to 160% and splash range expands.",
+      "descRaw": "Next attack ATK rises to 160% and splash range expands."
+     },
+     {
+      "name": "Forge Hammer Power",
+      "desc": "ATK +40%, DEF +40%; splash attacks levitate units of weight ≤3 for 0.5s.",
+      "descRaw": "ATK +40%, DEF +40%; splash attacks levitate units of weight ≤3 for 0.5s."
+     }
+    ],
+    "talents": [
+     {
+      "name": "Falling Hammer",
+      "desc": "After dealing physical damage 45 times total, ATK +12% (+3%).",
+      "descRaw": "After dealing physical damage 45 times total, ATK +12% (+3%).",
+      "potBelow": {
+       "desc": "After dealing physical damage 45 times total, ATK +9%.",
+       "descRaw": "After dealing physical damage 45 times total, ATK +9%."
+      }
+     }
+    ]
+   },
+   "chess_kazdel_odd_b": {
+    "name": "Aosta",
+    "subProfessionName": "Earthshaker",
+    "trait": {
+     "desc": "Attacks splash other enemies around the target for physical damage equal to 50% ATK.",
+     "descRaw": "Attacks splash other enemies around the target for physical damage equal to 50% ATK.",
+     "moduleDesc": "While 3+ enemies are in splash range, this attack's ATK rises to 115%.",
+     "moduleDescRaw": "While 3+ enemies are in splash range, this attack's ATK rises to 115%."
+    },
+    "skill": {
+     "name": "Forge Hammer Power",
+     "desc": "ATK +70%, DEF +70%; splash attacks levitate units of weight ≤3 for 0.5s.",
+     "descRaw": "ATK +70%, DEF +70%; splash attacks levitate units of weight ≤3 for 0.5s."
+    },
+    "skills": [
+     {
+      "name": "Spark Splash",
+      "desc": "Next attack ATK rises to 180% and splash range expands.",
+      "descRaw": "Next attack ATK rises to 180% and splash range expands."
+     },
+     {
+      "name": "Forge Hammer Power",
+      "desc": "ATK +70%, DEF +70%; splash attacks levitate units of weight ≤3 for 0.5s.",
+      "descRaw": "ATK +70%, DEF +70%; splash attacks levitate units of weight ≤3 for 0.5s."
+     }
+    ],
+    "talents": [
+     {
+      "name": "Falling Hammer",
+      "desc": "After dealing physical damage 30 times total, ATK +18% (+3%).",
+      "descRaw": "After dealing physical damage 30 times total, ATK +18% (+3%).",
+      "potBelow": {
+       "desc": "After dealing physical damage 30 times total, ATK +15%.",
+       "descRaw": "After dealing physical damage 30 times total, ATK +15%."
+      }
+     }
+    ],
+    "module": {
+     "name": "Old Backpack"
+    },
+    "traitBase": {
+     "desc": "Attacks splash other enemies around the target for physical damage equal to 50% ATK.",
+     "descRaw": "Attacks splash other enemies around the target for physical damage equal to 50% ATK."
+    },
+    "talentsBase": [
+     {
+      "name": "Falling Hammer",
+      "desc": "After dealing physical damage 30 times total, ATK +18% (+3%).",
+      "descRaw": "After dealing physical damage 30 times total, ATK +18% (+3%).",
+      "potBelow": {
+       "desc": "After dealing physical damage 30 times total, ATK +15%.",
+       "descRaw": "After dealing physical damage 30 times total, ATK +15%."
+      }
+     }
+    ],
+    "modules": [
+     {
+      "name": "Old Backpack",
+      "traitOverride": {
+       "desc": "Attacks splash other enemies around the target for physical damage equal to 50% ATK.",
+       "descRaw": "Attacks splash other enemies around the target for physical damage equal to 50% ATK.",
+       "moduleDesc": "While 3+ enemies are in splash range, this attack's ATK rises to 115%.",
+       "moduleDescRaw": "While 3+ enemies are in splash range, this attack's ATK rises to 115%."
+      }
+     }
+    ]
+   },
+   "chess_kazdel_meteorite_a": {
+    "name": "Meteorite",
+    "subProfessionName": "Gunner",
+    "trait": {
+     "desc": "Deals area physical damage.",
+     "descRaw": "Deals area physical damage."
+    },
+    "skill": {
+     "name": "High-Explosive Warhead",
+     "desc": "Immediately fires an incendiary shell, dealing physical damage equal to 210% ATK to all enemies in the target area; all hit lose 170 DEF for 10s.",
+     "descRaw": "Immediately fires an incendiary shell, dealing physical damage equal to 210% ATK to all enemies in the target area; all hit lose 170 DEF for 10s."
+    },
+    "skills": [
+     {
+      "name": "Scatter Warhead",
+      "desc": "Next attack's blast range expands, dealing physical damage equal to 150% ATK.",
+      "descRaw": "Next attack's blast range expands, dealing physical damage equal to 150% ATK."
+     },
+     {
+      "name": "High-Explosive Warhead",
+      "desc": "Immediately fires an incendiary shell, dealing physical damage equal to 210% ATK to all enemies in the target area; all hit lose 170 DEF for 10s.",
+      "descRaw": "Immediately fires an incendiary shell, dealing physical damage equal to 210% ATK to all enemies in the target area; all hit lose 170 DEF for 10s."
+     }
+    ],
+    "talents": [
+     {
+      "name": "Blast Attachment Retrofit",
+      "desc": "On normal attacks and skill activation, 15% chance this attack's ATK +60%.",
+      "descRaw": "On normal attacks and skill activation, 15% chance this attack's ATK +60%."
+     }
+    ]
+   },
+   "chess_kazdel_meteorite_b": {
+    "name": "Meteorite",
+    "subProfessionName": "Gunner",
+    "trait": {
+     "desc": "Deals area physical damage.",
+     "descRaw": "Deals area physical damage.",
+     "moduleDesc": "Attacks ignore 100 enemy DEF.",
+     "moduleDescRaw": "Attacks ignore 100 enemy DEF."
+    },
+    "skill": {
+     "name": "High-Explosive Warhead",
+     "desc": "Immediately fires an incendiary shell, dealing physical damage equal to 240% ATK to all enemies in the target area; all hit lose 210 DEF for 10s.",
+     "descRaw": "Immediately fires an incendiary shell, dealing physical damage equal to 240% ATK to all enemies in the target area; all hit lose 210 DEF for 10s."
+    },
+    "skills": [
+     {
+      "name": "Scatter Warhead",
+      "desc": "Next attack's blast range expands, dealing physical damage equal to 170% ATK.",
+      "descRaw": "Next attack's blast range expands, dealing physical damage equal to 170% ATK."
+     },
+     {
+      "name": "High-Explosive Warhead",
+      "desc": "Immediately fires an incendiary shell, dealing physical damage equal to 240% ATK to all enemies in the target area; all hit lose 210 DEF for 10s.",
+      "descRaw": "Immediately fires an incendiary shell, dealing physical damage equal to 240% ATK to all enemies in the target area; all hit lose 210 DEF for 10s."
+     }
+    ],
+    "talents": [
+     {
+      "name": "Blast Attachment Retrofit",
+      "desc": "On normal attacks and skill activation, 30% chance this attack's ATK +60%.",
+      "descRaw": "On normal attacks and skill activation, 30% chance this attack's ATK +60%."
+     }
+    ],
+    "module": {
+     "name": "Nameless Identity Tag"
+    },
+    "traitBase": {
+     "desc": "Deals area physical damage.",
+     "descRaw": "Deals area physical damage."
+    },
+    "talentsBase": [
+     {
+      "name": "Blast Attachment Retrofit",
+      "desc": "On normal attacks and skill activation, 30% chance this attack's ATK +60%.",
+      "descRaw": "On normal attacks and skill activation, 30% chance this attack's ATK +60%."
+     }
+    ],
+    "modules": [
+     {
+      "name": "Nameless Identity Tag",
+      "traitOverride": {
+       "desc": "Deals area physical damage.",
+       "descRaw": "Deals area physical damage.",
+       "moduleDesc": "Attacks ignore 100 enemy DEF.",
+       "moduleDescRaw": "Attacks ignore 100 enemy DEF."
+      }
+     }
+    ]
+   },
+   "chess_kazdel_paprika_a": {
+    "name": "Paprika",
+    "subProfessionName": "Chain Medic",
+    "trait": {
+     "desc": "Restores ally HP, bouncing between 3 allies; each bounce heals 25% less.",
+     "descRaw": "Restores ally HP, bouncing between 3 allies; each bounce heals 25% less."
+    },
+    "skill": {
+     "name": "Companion Consciousness",
+     "desc": "ATK +30%, +1 healing bounce, talent trigger becomes 60% HP.",
+     "descRaw": "ATK +30%, +1 healing bounce, talent trigger becomes 60% HP."
+    },
+    "skills": [
+     {
+      "name": "Cover Operation γ",
+      "desc": "Attack speed +40.",
+      "descRaw": "Attack speed +40."
+     },
+     {
+      "name": "Companion Consciousness",
+      "desc": "ATK +30%, +1 healing bounce, talent trigger becomes 60% HP.",
+      "descRaw": "ATK +30%, +1 healing bounce, talent trigger becomes 60% HP."
+     }
+    ],
+    "talents": [
+     {
+      "name": "Special Attention",
+      "desc": "When healing, targets below 40% HP restore an extra 150 (+10) HP.",
+      "descRaw": "When healing, targets below 40% HP restore an extra 150 (+10) HP.",
+      "potBelow": {
+       "desc": "When healing, targets below 40% HP restore an extra 140 HP.",
+       "descRaw": "When healing, targets below 40% HP restore an extra 140 HP."
+      }
+     }
+    ]
+   },
+   "chess_kazdel_paprika_b": {
+    "name": "Paprika",
+    "subProfessionName": "Chain Medic",
+    "trait": {
+     "desc": "Restores ally HP, bouncing between 3 allies; each bounce heals 15% less.",
+     "descRaw": "Restores ally HP, bouncing between 3 allies; each bounce heals 15% less."
+    },
+    "skill": {
+     "name": "Companion Consciousness",
+     "desc": "ATK +50%, +1 healing bounce, talent trigger becomes 70% HP.",
+     "descRaw": "ATK +50%, +1 healing bounce, talent trigger becomes 70% HP."
+    },
+    "skills": [
+     {
+      "name": "Cover Operation γ",
+      "desc": "Attack speed +55.",
+      "descRaw": "Attack speed +55."
+     },
+     {
+      "name": "Companion Consciousness",
+      "desc": "ATK +50%, +1 healing bounce, talent trigger becomes 70% HP.",
+      "descRaw": "ATK +50%, +1 healing bounce, talent trigger becomes 70% HP."
+     }
+    ],
+    "talents": [
+     {
+      "name": "Special Attention",
+      "desc": "When healing, targets below 40% HP restore an extra 150 (+10) HP.",
+      "descRaw": "When healing, targets below 40% HP restore an extra 150 (+10) HP.",
+      "potBelow": {
+       "desc": "When healing, targets below 40% HP restore an extra 140 HP.",
+       "descRaw": "When healing, targets below 40% HP restore an extra 140 HP."
+      }
+     }
+    ],
+    "module": {
+     "name": "\"Colorful Life\""
+    },
+    "traitBase": {
+     "desc": "Restores ally HP, bouncing between 3 allies; each bounce heals 25% less.",
+     "descRaw": "Restores ally HP, bouncing between 3 allies; each bounce heals 25% less."
+    },
+    "talentsBase": [
+     {
+      "name": "Special Attention",
+      "desc": "When healing, targets below 40% HP restore an extra 150 (+10) HP.",
+      "descRaw": "When healing, targets below 40% HP restore an extra 150 (+10) HP.",
+      "potBelow": {
+       "desc": "When healing, targets below 40% HP restore an extra 140 HP.",
+       "descRaw": "When healing, targets below 40% HP restore an extra 140 HP."
+      }
+     }
+    ],
+    "modules": [
+     {
+      "name": "\"Colorful Life\"",
+      "traitOverride": {
+       "desc": "Restores ally HP, bouncing between 3 allies; each bounce heals 15% less.",
+       "descRaw": "Restores ally HP, bouncing between 3 allies; each bounce heals 15% less."
+      }
+     }
+    ]
+   },
+   "chess_kazdel_hoederer_a": {
+    "name": "Hoederer",
+    "subProfessionName": "Heavy Swordsman",
+    "trait": {
+     "desc": "Attacks all blocked enemies at once.",
+     "descRaw": "Attacks all blocked enemies at once."
+    },
+    "skill": {
+     "name": "Deadland Gunsmoke",
+     "desc": "Loses 100 HP per second; enemies she has attacked and enemies attacking her take 200 true damage per second; attack range +1, max HP +30%, ATK +60%; each attack restores 5% of her HP and has a 25% chance to stun the target 3s.",
+     "descRaw": "Loses 100 HP per second; enemies she has attacked and enemies attacking her take 200 true damage per second; attack range +1, max HP +30%, ATK +60%; each attack restores 5% of her HP and has a 25% chance to stun the target 3s."
+    },
+    "skills": [
+     {
+      "name": "Heavy Edge Undying",
+      "desc": "Next attack deals physical damage equal to 180% ATK and restores 15% of her HP.",
+      "descRaw": "Next attack deals physical damage equal to 180% ATK and restores 15% of her HP."
+     },
+     {
+      "name": "Ember Burden",
+      "desc": "Passive: ATK +16%.\nActive toggle switches between this state and the initial state:\nAttack interval slightly increased, block count +1, attacks stun targets 1s.",
+      "descRaw": "Passive: ATK +16%.\nActive toggle switches between this state and the initial state:\nAttack interval slightly increased, block count +1, attacks stun targets 1s."
+     },
+     {
+      "name": "Deadland Gunsmoke",
+      "desc": "Loses 100 HP per second; enemies she has attacked and enemies attacking her take 200 true damage per second; attack range +1, max HP +30%, ATK +60%; each attack restores 5% of her HP and has a 25% chance to stun the target 3s.",
+      "descRaw": "Loses 100 HP per second; enemies she has attacked and enemies attacking her take 200 true damage per second; attack range +1, max HP +30%, ATK +60%; each attack restores 5% of her HP and has a 25% chance to stun the target 3s."
+     }
+    ],
+    "talents": [
+     {
+      "name": "Test the Edge",
+      "desc": "ATK rises to 110% against enemies, or 140% against stunned or bound targets.",
+      "descRaw": "ATK rises to 110% against enemies, or 140% against stunned or bound targets."
+     },
+     {
+      "name": "Ember Cloak",
+      "desc": "Grants herself and the ally one tile behind 21% (+3%) Shelter.",
+      "descRaw": "Grants herself and the ally one tile behind 21% (+3%) Shelter.",
+      "potBelow": {
+       "desc": "Grants herself and the ally one tile behind 18% Shelter.",
+       "descRaw": "Grants herself and the ally one tile behind 18% Shelter."
+      }
+     }
+    ]
+   },
+   "chess_kazdel_hoederer_b": {
+    "name": "Hoederer",
+    "subProfessionName": "Heavy Swordsman",
+    "trait": {
+     "desc": "Attacks all blocked enemies at once.",
+     "descRaw": "Attacks all blocked enemies at once.",
+     "moduleDesc": "Healing received +20%.",
+     "moduleDescRaw": "Healing received +20%."
+    },
+    "skill": {
+     "name": "Deadland Gunsmoke",
+     "desc": "Loses 100 HP per second; enemies she has attacked and enemies attacking her take 200 true damage per second; attack range +1, max HP +45%, ATK +90%; each attack restores 5% of her HP and has a 25% chance to stun the target 4s.",
+     "descRaw": "Loses 100 HP per second; enemies she has attacked and enemies attacking her take 200 true damage per second; attack range +1, max HP +45%, ATK +90%; each attack restores 5% of her HP and has a 25% chance to stun the target 4s."
+    },
+    "skills": [
+     {
+      "name": "Heavy Edge Undying",
+      "desc": "Next attack deals physical damage equal to 200% ATK and restores 20% of her HP.",
+      "descRaw": "Next attack deals physical damage equal to 200% ATK and restores 20% of her HP."
+     },
+     {
+      "name": "Ember Burden",
+      "desc": "Passive: ATK +28%.\nActive toggle switches between this state and the initial state:\nAttack interval slightly increased, block count +1, attacks stun targets 1s.",
+      "descRaw": "Passive: ATK +28%.\nActive toggle switches between this state and the initial state:\nAttack interval slightly increased, block count +1, attacks stun targets 1s."
+     },
+     {
+      "name": "Deadland Gunsmoke",
+      "desc": "Loses 100 HP per second; enemies she has attacked and enemies attacking her take 200 true damage per second; attack range +1, max HP +45%, ATK +90%; each attack restores 5% of her HP and has a 25% chance to stun the target 4s.",
+      "descRaw": "Loses 100 HP per second; enemies she has attacked and enemies attacking her take 200 true damage per second; attack range +1, max HP +45%, ATK +90%; each attack restores 5% of her HP and has a 25% chance to stun the target 4s."
+     }
+    ],
+    "talents": [
+     {
+      "name": "Test the Edge",
+      "desc": "ATK rises to 110% against enemies, or 140% against stunned or bound targets.",
+      "descRaw": "ATK rises to 110% against enemies, or 140% against stunned or bound targets."
+     },
+     {
+      "name": "Ember Cloak",
+      "desc": "Grants herself and the ally one tile behind 21% (+3%) Shelter.",
+      "descRaw": "Grants herself and the ally one tile behind 21% (+3%) Shelter.",
+      "potBelow": {
+       "desc": "Grants herself and the ally one tile behind 18% Shelter.",
+       "descRaw": "Grants herself and the ally one tile behind 18% Shelter."
+      }
+     }
+    ],
+    "module": {
+     "name": "New Life"
+    },
+    "traitBase": {
+     "desc": "Attacks all blocked enemies at once.",
+     "descRaw": "Attacks all blocked enemies at once."
+    },
+    "talentsBase": [
+     {
+      "name": "Test the Edge",
+      "desc": "ATK rises to 110% against enemies, or 140% against stunned or bound targets.",
+      "descRaw": "ATK rises to 110% against enemies, or 140% against stunned or bound targets."
+     },
+     {
+      "name": "Ember Cloak",
+      "desc": "Grants herself and the ally one tile behind 21% (+3%) Shelter.",
+      "descRaw": "Grants herself and the ally one tile behind 21% (+3%) Shelter.",
+      "potBelow": {
+       "desc": "Grants herself and the ally one tile behind 18% Shelter.",
+       "descRaw": "Grants herself and the ally one tile behind 18% Shelter."
+      }
+     }
+    ],
+    "modules": [
+     {
+      "name": "New Life",
+      "traitOverride": {
+       "desc": "Attacks all blocked enemies at once.",
+       "descRaw": "Attacks all blocked enemies at once.",
+       "moduleDesc": "Healing received +20%.",
+       "moduleDescRaw": "Healing received +20%."
+      }
+     },
+     {
+      "name": "Handwriting",
+      "traitOverride": {
+       "desc": "Attacks all blocked enemies at once.",
+       "descRaw": "Attacks all blocked enemies at once.",
+       "moduleDesc": "Damage against blocked enemies rises to 110%.",
+       "moduleDescRaw": "Damage against blocked enemies rises to 110%."
+      }
+     }
+    ]
+   },
+   "chess_kazdel_logos_a": {
+    "name": "Logos",
+    "subProfessionName": "Core Caster",
+    "trait": {
+     "desc": "Attacks deal Arts damage.",
+     "descRaw": "Attacks deal Arts damage."
+    },
+    "skill": {
+     "name": "Deviation Sight",
+     "desc": "Attack range expanded, ATK +160%, attacks 3 targets at once; greatly slows enemy projectiles in attack range and clears them all when the skill ends.",
+     "descRaw": "Attack range expanded, ATK +160%, attacks 3 targets at once; greatly slows enemy projectiles in attack range and clears them all when the skill ends."
+    },
+    "skills": [
+     {
+      "name": "Perishing",
+      "desc": "Attack range expanded, ATK +40%; enemies in range below 90% of Logos' ATK collapse immediately, and another random target takes Arts damage equal to the fallen unit's HP.\nUnlimited duration.",
+      "descRaw": "Attack range expanded, ATK +40%; enemies in range below 90% of Logos' ATK collapse immediately, and another random target takes Arts damage equal to the fallen unit's HP.\nUnlimited duration."
+     },
+     {
+      "name": "Metaphor",
+      "desc": "Arts resistance +40; attacks lock onto one target, striking every 0.5s for Arts damage equal to 35% ATK, damage ramping to 3x and slowing the target to 40% move speed (caps after 5s locked); re-acquires and resets when interrupted or the target falls.",
+      "descRaw": "Arts resistance +40; attacks lock onto one target, striking every 0.5s for Arts damage equal to 35% ATK, damage ramping to 3x and slowing the target to 40% move speed (caps after 5s locked); re-acquires and resets when interrupted or the target falls."
+     },
+     {
+      "name": "Deviation Sight",
+      "desc": "Attack range expanded, ATK +160%, attacks 3 targets at once; greatly slows enemy projectiles in attack range and clears them all when the skill ends.",
+      "descRaw": "Attack range expanded, ATK +160%, attacks 3 targets at once; greatly slows enemy projectiles in attack range and clears them all when the skill ends."
+     }
+    ],
+    "talents": [
+     {
+      "name": "Lexicon Evolution",
+      "desc": "When attacking a target, 40% chance to additionally deal Arts damage equal to 65% (+5%) ATK to a random enemy in attack range and stall it 0.8s.",
+      "descRaw": "When attacking a target, 40% chance to additionally deal Arts damage equal to 65% (+5%) ATK to a random enemy in attack range and stall it 0.8s.",
+      "potBelow": {
+       "desc": "When attacking a target, 40% chance to additionally deal Arts damage equal to 60% ATK to a random enemy in attack range and stall it 0.8s.",
+       "descRaw": "When attacking a target, 40% chance to additionally deal Arts damage equal to 60% ATK to a random enemy in attack range and stall it 0.8s."
+      }
+     },
+     {
+      "name": "Soul-Carving Verdict",
+      "desc": "Attacks reduce the target's Arts resistance by 10 for 5s and increase Arts damage taken by 165 (+15).",
+      "descRaw": "Attacks reduce the target's Arts resistance by 10 for 5s and increase Arts damage taken by 165 (+15).",
+      "potBelow": {
+       "desc": "Attacks reduce the target's Arts resistance by 10 for 5s and increase Arts damage taken by 150.",
+       "descRaw": "Attacks reduce the target's Arts resistance by 10 for 5s and increase Arts damage taken by 150."
+      }
+     }
+    ]
+   },
+   "chess_kazdel_logos_b": {
+    "name": "Logos",
+    "subProfessionName": "Core Caster",
+    "trait": {
+     "desc": "Attacks deal Arts damage.",
+     "descRaw": "Attacks deal Arts damage.",
+     "moduleDesc": "Arts damage dealt comes with apoptosis damage equal to 8% of the damage.",
+     "moduleDescRaw": "Arts damage dealt comes with apoptosis damage equal to 8% of the damage."
+    },
+    "skill": {
+     "name": "Deviation Sight",
+     "desc": "Attack range expanded, ATK +220%, attacks 3 targets at once; greatly slows enemy projectiles in attack range and clears them all when the skill ends.",
+     "descRaw": "Attack range expanded, ATK +220%, attacks 3 targets at once; greatly slows enemy projectiles in attack range and clears them all when the skill ends."
+    },
+    "skills": [
+     {
+      "name": "Perishing",
+      "desc": "Attack range expanded, ATK +70%; enemies in range below 120% of Logos' ATK collapse immediately, and another random target takes Arts damage equal to the fallen unit's HP.\nUnlimited duration.",
+      "descRaw": "Attack range expanded, ATK +70%; enemies in range below 120% of Logos' ATK collapse immediately, and another random target takes Arts damage equal to the fallen unit's HP.\nUnlimited duration."
+     },
+     {
+      "name": "Metaphor",
+      "desc": "Arts resistance +50; attacks lock onto one target, striking every 0.5s for Arts damage equal to 50% ATK, damage ramping to 3x and slowing the target to 40% move speed (caps after 5s locked); re-acquires and resets when interrupted or the target falls.",
+      "descRaw": "Arts resistance +50; attacks lock onto one target, striking every 0.5s for Arts damage equal to 50% ATK, damage ramping to 3x and slowing the target to 40% move speed (caps after 5s locked); re-acquires and resets when interrupted or the target falls."
+     },
+     {
+      "name": "Deviation Sight",
+      "desc": "Attack range expanded, ATK +220%, attacks 3 targets at once; greatly slows enemy projectiles in attack range and clears them all when the skill ends.",
+      "descRaw": "Attack range expanded, ATK +220%, attacks 3 targets at once; greatly slows enemy projectiles in attack range and clears them all when the skill ends."
+     }
+    ],
+    "talents": [
+     {
+      "name": "Lexicon Evolution",
+      "desc": "When attacking a target, 40% chance to additionally deal Arts damage equal to 65% (+5%) ATK to a random enemy in attack range and stall it 0.8s.",
+      "descRaw": "When attacking a target, 40% chance to additionally deal Arts damage equal to 65% (+5%) ATK to a random enemy in attack range and stall it 0.8s.",
+      "potBelow": {
+       "desc": "When attacking a target, 40% chance to additionally deal Arts damage equal to 60% ATK to a random enemy in attack range and stall it 0.8s.",
+       "descRaw": "When attacking a target, 40% chance to additionally deal Arts damage equal to 60% ATK to a random enemy in attack range and stall it 0.8s."
+      }
+     },
+     {
+      "name": "Soul-Carving Verdict",
+      "desc": "Attacks reduce the target's Arts resistance by 10 for 5s and increase Arts damage taken by 165 (+15).",
+      "descRaw": "Attacks reduce the target's Arts resistance by 10 for 5s and increase Arts damage taken by 165 (+15).",
+      "potBelow": {
+       "desc": "Attacks reduce the target's Arts resistance by 10 for 5s and increase Arts damage taken by 150.",
+       "descRaw": "Attacks reduce the target's Arts resistance by 10 for 5s and increase Arts damage taken by 150."
+      }
+     }
+    ],
+    "module": {
+     "name": "Pencil Case from the Valley"
+    },
+    "traitBase": {
+     "desc": "Attacks deal Arts damage.",
+     "descRaw": "Attacks deal Arts damage."
+    },
+    "talentsBase": [
+     {
+      "name": "Lexicon Evolution",
+      "desc": "When attacking a target, 40% chance to additionally deal Arts damage equal to 65% (+5%) ATK to a random enemy in attack range and stall it 0.8s.",
+      "descRaw": "When attacking a target, 40% chance to additionally deal Arts damage equal to 65% (+5%) ATK to a random enemy in attack range and stall it 0.8s.",
+      "potBelow": {
+       "desc": "When attacking a target, 40% chance to additionally deal Arts damage equal to 60% ATK to a random enemy in attack range and stall it 0.8s.",
+       "descRaw": "When attacking a target, 40% chance to additionally deal Arts damage equal to 60% ATK to a random enemy in attack range and stall it 0.8s."
+      }
+     },
+     {
+      "name": "Soul-Carving Verdict",
+      "desc": "Attacks reduce the target's Arts resistance by 10 for 5s and increase Arts damage taken by 165 (+15).",
+      "descRaw": "Attacks reduce the target's Arts resistance by 10 for 5s and increase Arts damage taken by 165 (+15).",
+      "potBelow": {
+       "desc": "Attacks reduce the target's Arts resistance by 10 for 5s and increase Arts damage taken by 150.",
+       "descRaw": "Attacks reduce the target's Arts resistance by 10 for 5s and increase Arts damage taken by 150."
+      }
+     }
+    ],
+    "modules": [
+     {
+      "name": "Pencil Case from the Valley",
+      "traitOverride": {
+       "desc": "Attacks deal Arts damage.",
+       "descRaw": "Attacks deal Arts damage.",
+       "moduleDesc": "Arts damage dealt comes with apoptosis damage equal to 8% of the damage.",
+       "moduleDescRaw": "Arts damage dealt comes with apoptosis damage equal to 8% of the damage."
+      }
+     },
+     {
+      "name": "\"Semantic Paradigm Encyclopedia\"",
+      "traitOverride": {
+       "desc": "Attacks deal Arts damage.",
+       "descRaw": "Attacks deal Arts damage.",
+       "moduleDesc": "Normal attacks hitting Elite or Leader enemies grant 1 SP.",
+       "moduleDescRaw": "Normal attacks hitting Elite or Leader enemies grant 1 SP."
+      }
+     }
+    ]
+   },
+   "chess_kazdel_wisdel_a": {
+    "name": "Wis'adel",
+    "subProfessionName": "Thrower",
+    "trait": {
+     "desc": "Attacks deal physical damage twice to ground enemies in a small area (the second is an aftershock at half ATK).",
+     "descRaw": "Attacks deal physical damage twice to ground enemies in a small area (the second is an aftershock at half ATK)."
+    },
+    "skill": {
+     "name": "Explosive Dawn",
+     "desc": "Immediately summons 1 Soul Shadow in attack range (max 3, kept after skill ends); ATK +120%, attack interval greatly increased, ATK rises to 175% while attacking, splash range greatly expanded, first talent proc chance 100%.\n6 ammo; ends when spent (can be stopped any time).",
+     "descRaw": "Immediately summons 1 Soul Shadow in attack range (max 3, kept after skill ends); ATK +120%, attack interval greatly increased, ATK rises to 175% while attacking, splash range greatly expanded, first talent proc chance 100%.\n6 ammo; ends when spent (can be stopped any time)."
+    },
+    "skills": [
+     {
+      "name": "Pointblank Settlement",
+      "desc": "Next attack adds 2 aftershocks and stuns all targets 0.5s; this attack's splash range slightly expands and aftershock damage becomes 75% ATK.",
+      "descRaw": "Next attack adds 2 aftershocks and stuns all targets 0.5s; this attack's splash range slightly expands and aftershock damage becomes 75% ATK."
+     },
+     {
+      "name": "Saturating Vengeance",
+      "desc": "ATK +16%, attack interval slightly shortened, attacks 3 enemies at once.\nOverload: attacks become a 4-hit burst at 65% ATK against random targets in range.\nThis skill can be turned off manually any time.",
+      "descRaw": "ATK +16%, attack interval slightly shortened, attacks 3 enemies at once.\nOverload: attacks become a 4-hit burst at 65% ATK against random targets in range.\nThis skill can be turned off manually any time."
+     },
+     {
+      "name": "Explosive Dawn",
+      "desc": "Immediately summons 1 Soul Shadow in attack range (max 3, kept after skill ends); ATK +120%, attack interval greatly increased, ATK rises to 175% while attacking, splash range greatly expanded, first talent proc chance 100%.\n6 ammo; ends when spent (can be stopped any time).",
+      "descRaw": "Immediately summons 1 Soul Shadow in attack range (max 3, kept after skill ends); ATK +120%, attack interval greatly increased, ATK rises to 175% while attacking, splash range greatly expanded, first talent proc chance 100%.\n6 ammo; ends when spent (can be stopped any time)."
+     }
+    ],
+    "talents": [
+     {
+      "name": "A Gift",
+      "desc": "ATK against the primary target rises to 115% and attaches a Riftshadow; when the Riftshadow is hit by Wis'adel's aftershocks it has a 15% chance to explode, dealing physical damage equal to 160% (+10%) ATK to all surrounding enemies and stunning them 1s.",
+      "descRaw": "ATK against the primary target rises to 115% and attaches a Riftshadow; when the Riftshadow is hit by Wis'adel's aftershocks it has a 15% chance to explode, dealing physical damage equal to 160% (+10%) ATK to all surrounding enemies and stunning them 1s.",
+      "potBelow": {
+       "desc": "ATK against the primary target rises to 115% and attaches a Riftshadow; when the Riftshadow is hit by Wis'adel's aftershocks it has a 15% chance to explode, dealing physical damage equal to 150% ATK to all surrounding enemies and stunning them 1s.",
+       "descRaw": "ATK against the primary target rises to 115% and attaches a Riftshadow; when the Riftshadow is hit by Wis'adel's aftershocks it has a 15% chance to explode, dealing physical damage equal to 150% ATK to all surrounding enemies and stunning them 1s."
+      }
+     },
+     {
+      "name": "Breath of the Dead Soul",
+      "desc": "On deployment, immediately summons a Soul Shadow in attack range; gains Camouflage while around a Soul Shadow.",
+      "descRaw": "On deployment, immediately summons a Soul Shadow in attack range; gains Camouflage while around a Soul Shadow."
+     }
+    ]
+   },
+   "chess_kazdel_wisdel_b": {
+    "name": "Wis'adel",
+    "subProfessionName": "Thrower",
+    "trait": {
+     "desc": "Attacks deal physical damage three times to ground enemies in a small area (the last two are aftershocks at 50% ATK).",
+     "descRaw": "Attacks deal physical damage three times to ground enemies in a small area (the last two are aftershocks at 50% ATK)."
+    },
+    "skill": {
+     "name": "Explosive Dawn",
+     "desc": "Immediately summons 2 Soul Shadows in attack range (max 3, kept after skill ends); ATK +150%, attack interval greatly increased, ATK rises to 190% while attacking, splash range greatly expanded, first talent proc chance 100%.\n6 ammo; ends when spent (can be stopped any time).",
+     "descRaw": "Immediately summons 2 Soul Shadows in attack range (max 3, kept after skill ends); ATK +150%, attack interval greatly increased, ATK rises to 190% while attacking, splash range greatly expanded, first talent proc chance 100%.\n6 ammo; ends when spent (can be stopped any time)."
+    },
+    "skills": [
+     {
+      "name": "Pointblank Settlement",
+      "desc": "Next attack adds 2 aftershocks and stuns all targets 1s; this attack's splash range slightly expands and aftershock damage becomes 90% ATK.",
+      "descRaw": "Next attack adds 2 aftershocks and stuns all targets 1s; this attack's splash range slightly expands and aftershock damage becomes 90% ATK."
+     },
+     {
+      "name": "Saturating Vengeance",
+      "desc": "ATK +25%, attack interval shortened, attacks 3 enemies at once.\nOverload: attacks become a 4-hit burst at 70% ATK against random targets in range.\nThis skill can be turned off manually any time.",
+      "descRaw": "ATK +25%, attack interval shortened, attacks 3 enemies at once.\nOverload: attacks become a 4-hit burst at 70% ATK against random targets in range.\nThis skill can be turned off manually any time."
+     },
+     {
+      "name": "Explosive Dawn",
+      "desc": "Immediately summons 2 Soul Shadows in attack range (max 3, kept after skill ends); ATK +150%, attack interval greatly increased, ATK rises to 190% while attacking, splash range greatly expanded, first talent proc chance 100%.\n6 ammo; ends when spent (can be stopped any time).",
+      "descRaw": "Immediately summons 2 Soul Shadows in attack range (max 3, kept after skill ends); ATK +150%, attack interval greatly increased, ATK rises to 190% while attacking, splash range greatly expanded, first talent proc chance 100%.\n6 ammo; ends when spent (can be stopped any time)."
+     }
+    ],
+    "talents": [
+     {
+      "name": "A Gift",
+      "desc": "ATK against the primary target rises to 125% and attaches a Riftshadow; when the Riftshadow is hit by Wis'adel's aftershocks it has a 15% chance to explode, dealing physical damage equal to 185% (+10%) ATK to all surrounding enemies and stunning them 1s.",
+      "descRaw": "ATK against the primary target rises to 125% and attaches a Riftshadow; when the Riftshadow is hit by Wis'adel's aftershocks it has a 15% chance to explode, dealing physical damage equal to 185% (+10%) ATK to all surrounding enemies and stunning them 1s.",
+      "potBelow": {
+       "desc": "ATK against the primary target rises to 125% and attaches a Riftshadow; when the Riftshadow is hit by Wis'adel's aftershocks it has a 15% chance to explode, dealing physical damage equal to 175% ATK to all surrounding enemies and stunning them 1s.",
+       "descRaw": "ATK against the primary target rises to 125% and attaches a Riftshadow; when the Riftshadow is hit by Wis'adel's aftershocks it has a 15% chance to explode, dealing physical damage equal to 175% ATK to all surrounding enemies and stunning them 1s."
+      }
+     },
+     {
+      "name": "Breath of the Dead Soul",
+      "desc": "On deployment, immediately summons a Soul Shadow in attack range; gains Camouflage while around a Soul Shadow.",
+      "descRaw": "On deployment, immediately summons a Soul Shadow in attack range; gains Camouflage while around a Soul Shadow."
+     }
+    ],
+    "module": {
+     "name": "\"Ancestor Launcher\""
+    },
+    "traitBase": {
+     "desc": "Attacks deal physical damage twice to ground enemies in a small area (the second is an aftershock at half ATK).",
+     "descRaw": "Attacks deal physical damage twice to ground enemies in a small area (the second is an aftershock at half ATK)."
+    },
+    "talentsBase": [
+     {
+      "name": "A Gift",
+      "desc": "ATK against the primary target rises to 115% and attaches a Riftshadow; when the Riftshadow is hit by Wis'adel's aftershocks it has a 15% chance to explode, dealing physical damage equal to 160% (+10%) ATK to all surrounding enemies and stunning them 1s.",
+      "descRaw": "ATK against the primary target rises to 115% and attaches a Riftshadow; when the Riftshadow is hit by Wis'adel's aftershocks it has a 15% chance to explode, dealing physical damage equal to 160% (+10%) ATK to all surrounding enemies and stunning them 1s.",
+      "potBelow": {
+       "desc": "ATK against the primary target rises to 115% and attaches a Riftshadow; when the Riftshadow is hit by Wis'adel's aftershocks it has a 15% chance to explode, dealing physical damage equal to 150% ATK to all surrounding enemies and stunning them 1s.",
+       "descRaw": "ATK against the primary target rises to 115% and attaches a Riftshadow; when the Riftshadow is hit by Wis'adel's aftershocks it has a 15% chance to explode, dealing physical damage equal to 150% ATK to all surrounding enemies and stunning them 1s."
+      }
+     },
+     {
+      "name": "Breath of the Dead Soul",
+      "desc": "On deployment, immediately summons a Soul Shadow in attack range; gains Camouflage while around a Soul Shadow.",
+      "descRaw": "On deployment, immediately summons a Soul Shadow in attack range; gains Camouflage while around a Soul Shadow."
+     }
+    ],
+    "modules": [
+     {
+      "name": "\"Ancestor Launcher\"",
+      "traitOverride": {
+       "desc": "Attacks deal physical damage three times to ground enemies in a small area (the last two are aftershocks at 50% ATK).",
+       "descRaw": "Attacks deal physical damage three times to ground enemies in a small area (the last two are aftershocks at 50% ATK)."
+      },
+      "talentChanges": [
+       {
+        "name": "A Gift",
+        "desc": "ATK against the primary target rises to 125% and attaches a Riftshadow; when the Riftshadow is hit by Wis'adel's aftershocks it has a 15% chance to explode, dealing physical damage equal to 185% (+10%) ATK to all surrounding enemies and stunning them 1s.",
+        "descRaw": "ATK against the primary target rises to 125% and attaches a Riftshadow; when the Riftshadow is hit by Wis'adel's aftershocks it has a 15% chance to explode, dealing physical damage equal to 185% (+10%) ATK to all surrounding enemies and stunning them 1s.",
+        "potBelow": {
+         "desc": "ATK against the primary target rises to 125% and attaches a Riftshadow; when the Riftshadow is hit by Wis'adel's aftershocks it has a 15% chance to explode, dealing physical damage equal to 175% ATK to all surrounding enemies and stunning them 1s.",
+         "descRaw": "ATK against the primary target rises to 125% and attaches a Riftshadow; when the Riftshadow is hit by Wis'adel's aftershocks it has a 15% chance to explode, dealing physical damage equal to 175% ATK to all surrounding enemies and stunning them 1s."
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "chess_rhine_aphris_a": {
+    "name": "Muyn",
+    "subProfessionName": "Blast Caster",
+    "trait": {
+     "desc": "Deals long-range area Arts damage.",
+     "descRaw": "Deals long-range area Arts damage."
+    },
+    "skill": {
+     "name": "Critical Detonation",
+     "desc": "Fires an infinitely long straight beam forward, dealing Arts damage equal to 90% ATK every 0.5s; allies can redirect the beam.",
+     "descRaw": "Fires an infinitely long straight beam forward, dealing Arts damage equal to 90% ATK every 0.5s; allies can redirect the beam."
+    },
+    "talents": [
+     {
+      "name": "Link Protocol",
+      "desc": "Can deploy a 25s \"Repeater\" that redirects her attacks and adds +2 range to that attack; while a Repeater is present, her ATK +25%.",
+      "descRaw": "Can deploy a 25s \"Repeater\" that redirects her attacks and adds +2 range to that attack; while a Repeater is present, her ATK +25%."
+     },
+     {
+      "name": "Sampling Optimization",
+      "desc": "Allies in attack range ignore 10 enemy Arts resistance when attacking.",
+      "descRaw": "Allies in attack range ignore 10 enemy Arts resistance when attacking."
+     }
+    ],
+    "module": {
+     "name": "Third Phase State"
+    },
+    "skills": [
+     {
+      "name": "Critical Detonation",
+      "desc": "Fires an infinitely long straight beam forward, dealing Arts damage equal to 90% ATK every 0.5s; allies can redirect the beam.",
+      "descRaw": "Fires an infinitely long straight beam forward, dealing Arts damage equal to 90% ATK every 0.5s; allies can redirect the beam."
+     }
+    ]
+   },
+   "chess_rhine_aphris_b": {
+    "name": "Muyn",
+    "subProfessionName": "Blast Caster",
+    "trait": {
+     "desc": "Deals long-range area Arts damage.",
+     "descRaw": "Deals long-range area Arts damage.",
+     "moduleDesc": "Deployment cost reduced.",
+     "moduleDescRaw": "Deployment cost reduced."
+    },
+    "skill": {
+     "name": "Critical Detonation",
+     "desc": "Fires an infinitely long straight beam forward, dealing Arts damage equal to 120% ATK every 0.5s; allies can redirect the beam.",
+     "descRaw": "Fires an infinitely long straight beam forward, dealing Arts damage equal to 120% ATK every 0.5s; allies can redirect the beam."
+    },
+    "talents": [
+     {
+      "name": "Link Protocol",
+      "desc": "Can deploy a 25s \"Repeater\" that redirects her attacks and adds +2 range to that attack; while a Repeater is present, her ATK +25%.",
+      "descRaw": "Can deploy a 25s \"Repeater\" that redirects her attacks and adds +2 range to that attack; while a Repeater is present, her ATK +25%."
+     },
+     {
+      "name": "Sampling Optimization",
+      "desc": "Allies in attack range ignore 10 enemy Arts resistance when attacking.",
+      "descRaw": "Allies in attack range ignore 10 enemy Arts resistance when attacking."
+     }
+    ],
+    "module": {
+     "name": "Third Phase State"
+    },
+    "skills": [
+     {
+      "name": "Critical Detonation",
+      "desc": "Fires an infinitely long straight beam forward, dealing Arts damage equal to 120% ATK every 0.5s; allies can redirect the beam.",
+      "descRaw": "Fires an infinitely long straight beam forward, dealing Arts damage equal to 120% ATK every 0.5s; allies can redirect the beam."
+     }
+    ],
+    "traitBase": {
+     "desc": "Deals long-range area Arts damage.",
+     "descRaw": "Deals long-range area Arts damage."
+    },
+    "talentsBase": [
+     {
+      "name": "Link Protocol",
+      "desc": "Can deploy a 25s \"Repeater\" that redirects her attacks and adds +2 range to that attack; while a Repeater is present, her ATK +25%.",
+      "descRaw": "Can deploy a 25s \"Repeater\" that redirects her attacks and adds +2 range to that attack; while a Repeater is present, her ATK +25%."
+     },
+     {
+      "name": "Sampling Optimization",
+      "desc": "Allies in attack range ignore 10 enemy Arts resistance when attacking.",
+      "descRaw": "Allies in attack range ignore 10 enemy Arts resistance when attacking."
+     }
+    ],
+    "modules": [
+     {
+      "name": "Third Phase State",
+      "traitOverride": {
+       "desc": "Deals long-range area Arts damage.",
+       "descRaw": "Deals long-range area Arts damage.",
+       "moduleDesc": "Deployment cost reduced.",
+       "moduleDescRaw": "Deployment cost reduced."
+      }
+     }
+    ]
+   }
+  },
+  "tokens": {
+   "token_10004_otter_motter": {
+    "name": "Robo-Otter",
+    "desc": "Can block 1 enemy; Robo-Otters cannot receive operator healing (including Saria and healing summons), but can be healed by the Ecology Sustainer.",
+    "descRaw": "Can block 1 enemy; Robo-Otters cannot receive operator healing (including Saria and healing summons), but can be healed by the Ecology Sustainer.",
+    "variants": {
+     "chess_rhine_mayer_a": {
+      "trait": {
+       "desc": "Can block 1 enemy.",
+       "descRaw": "Can block 1 enemy."
+      },
+      "skill": {
+       "name": "Confusing Device",
+       "desc": "All Robo-Otters gain 18% physical and Arts evasion.",
+       "descRaw": "All Robo-Otters gain 18% physical and Arts evasion."
+      },
+      "talents": [
+       {
+        "name": "Robo-Otter",
+        "desc": "Enemies blocked lose 25 attack speed.",
+        "descRaw": "Enemies blocked lose 25 attack speed."
+       }
+      ],
+      "bySkill": {
+       "1": {
+        "skill": {
+         "name": "Explosive Retrieval",
+         "desc": "Detonates all deployed Robo-Otters, dealing Arts damage equal to 380% ATK to surrounding enemies and stunning them 1s.\nDetonated Robo-Otters are retrieved.",
+         "descRaw": "Detonates all deployed Robo-Otters, dealing Arts damage equal to 380% ATK to surrounding enemies and stunning them 1s.\nDetonated Robo-Otters are retrieved."
+        }
+       }
+      }
+     },
+     "chess_rhine_mayer_b": {
+      "trait": {
+       "desc": "Can block 1 enemy.",
+       "descRaw": "Can block 1 enemy."
+      },
+      "skill": {
+       "name": "Confusing Device",
+       "desc": "All Robo-Otters gain 25% physical and Arts evasion.",
+       "descRaw": "All Robo-Otters gain 25% physical and Arts evasion."
+      },
+      "talents": [
+       {
+        "name": "Robo-Otter",
+        "desc": "Enemies blocked lose 25 attack speed.",
+        "descRaw": "Enemies blocked lose 25 attack speed."
+       }
+      ],
+      "bySkill": {
+       "1": {
+        "skill": {
+         "name": "Explosive Retrieval",
+         "desc": "Detonates all deployed Robo-Otters, dealing Arts damage equal to 450% ATK to surrounding enemies and stunning them 1s.\nDetonated Robo-Otters are retrieved.",
+         "descRaw": "Detonates all deployed Robo-Otters, dealing Arts damage equal to 450% ATK to surrounding enemies and stunning them 1s.\nDetonated Robo-Otters are retrieved."
+        }
+       }
+      },
+      "byModule": {
+       "none": {
+        "trait": {
+         "desc": "Can block 1 enemy.",
+         "descRaw": "Can block 1 enemy."
+        },
+        "talents": [
+         {
+          "name": "Robo-Otter",
+          "desc": "Enemies blocked lose 25 attack speed.",
+          "descRaw": "Enemies blocked lose 25 attack speed."
+         }
+        ]
+       }
+      }
+     }
+    }
+   },
+   "token_10025_doroth_recttp": {
+    "name": "Resonance Device",
+    "desc": "Cannot be attacked; cannot be placed on tiles already occupied by enemies; stock and simultaneous deployment cap is 4 (Normal) / 5 (Elite), including opening auto-deployment. Recalling, moving or untriggered destruction grants no research stacks.",
+    "descRaw": "Cannot be attacked; cannot be placed on tiles already occupied by enemies; stock and simultaneous deployment cap is 4 (Normal) / 5 (Elite), including opening auto-deployment. Recalling, moving or untriggered destruction grants no research stacks.",
+    "variants": {
+     "char_4048_doroth@2/1/4/0": {
+      "trait": {
+       "desc": "Cannot be attacked; cannot be placed on tiles already occupied by enemies.",
+       "descRaw": "Cannot be attacked; cannot be placed on tiles already occupied by enemies."
+      },
+      "skill": {
+       "name": "Hazard Target Clearance",
+       "desc": "On trigger, deals physical damage equal to 330% ATK to the target and -25% DEF for 5s.",
+       "descRaw": "On trigger, deals physical damage equal to 330% ATK to the target and -25% DEF for 5s."
+      },
+      "bySkill": {
+       "1": {
+        "skill": {
+         "name": "Quicksand Zone Generation",
+         "desc": "On trigger, deals physical damage equal to 230% ATK to surrounding targets and binds them 2s; if it hits only 1 enemy, binds 3.5s.",
+         "descRaw": "On trigger, deals physical damage equal to 230% ATK to surrounding targets and binds them 2s; if it hits only 1 enemy, binds 3.5s."
+        }
+       },
+       "2": {
+        "skill": {
+         "name": "High-Speed Resonance Troubleshooting",
+         "desc": "On trigger, deals Arts damage equal to 250% ATK to all targets in range, stalls them 3s, and delays other resonance devices in range.",
+         "descRaw": "On trigger, deals Arts damage equal to 250% ATK to all targets in range, stalls them 3s, and delays other resonance devices in range."
+        }
+       }
+      }
+     },
+     "char_4048_doroth@2/60/7/1": {
+      "trait": {
+       "desc": "Cannot be attacked; cannot be placed on tiles already occupied by enemies.",
+       "descRaw": "Cannot be attacked; cannot be placed on tiles already occupied by enemies."
+      },
+      "skill": {
+       "name": "Hazard Target Clearance",
+       "desc": "On trigger, deals physical damage equal to 370% ATK to the target and -30% DEF for 5s.",
+       "descRaw": "On trigger, deals physical damage equal to 370% ATK to the target and -30% DEF for 5s."
+      },
+      "bySkill": {
+       "1": {
+        "skill": {
+         "name": "Quicksand Zone Generation",
+         "desc": "On trigger, deals physical damage equal to 260% ATK to surrounding targets and binds them 2.5s; if it hits only 1 enemy, binds 5s.",
+         "descRaw": "On trigger, deals physical damage equal to 260% ATK to surrounding targets and binds them 2.5s; if it hits only 1 enemy, binds 5s."
+        }
+       },
+       "2": {
+        "skill": {
+         "name": "High-Speed Resonance Troubleshooting",
+         "desc": "On trigger, deals Arts damage equal to 280% ATK to all targets in range, stalls them 3.5s, and delays other resonance devices in range.",
+         "descRaw": "On trigger, deals Arts damage equal to 280% ATK to all targets in range, stalls them 3.5s, and delays other resonance devices in range."
+        }
+       }
+      },
+      "byModule": {
+       "uniequip_002_doroth": {
+        "trait": {
+         "desc": "Cannot be attacked; cannot be placed on tiles already occupied by enemies.",
+         "descRaw": "Cannot be attacked; cannot be placed on tiles already occupied by enemies."
+        }
+       },
+       "uniequip_003_doroth": {
+        "trait": {
+         "desc": "Cannot be attacked; cannot be placed on tiles already occupied by enemies.",
+         "descRaw": "Cannot be attacked; cannot be placed on tiles already occupied by enemies."
+        }
+       }
+      }
+     },
+     "char_4048_doroth@2/60/7/3": {
+      "trait": {
+       "desc": "Cannot be attacked; cannot be placed on tiles already occupied by enemies.",
+       "descRaw": "Cannot be attacked; cannot be placed on tiles already occupied by enemies."
+      },
+      "skill": {
+       "name": "Hazard Target Clearance",
+       "desc": "On trigger, deals physical damage equal to 370% ATK to the target and -30% DEF for 5s.",
+       "descRaw": "On trigger, deals physical damage equal to 370% ATK to the target and -30% DEF for 5s."
+      },
+      "bySkill": {
+       "1": {
+        "skill": {
+         "name": "Quicksand Zone Generation",
+         "desc": "On trigger, deals physical damage equal to 260% ATK to surrounding targets and binds them 2.5s; if it hits only 1 enemy, binds 5s.",
+         "descRaw": "On trigger, deals physical damage equal to 260% ATK to surrounding targets and binds them 2.5s; if it hits only 1 enemy, binds 5s."
+        }
+       },
+       "2": {
+        "skill": {
+         "name": "High-Speed Resonance Troubleshooting",
+         "desc": "On trigger, deals Arts damage equal to 280% ATK to all targets in range, stalls them 3.5s, and delays other resonance devices in range.",
+         "descRaw": "On trigger, deals Arts damage equal to 280% ATK to all targets in range, stalls them 3.5s, and delays other resonance devices in range."
+        }
+       }
+      },
+      "byModule": {
+       "uniequip_002_doroth": {
+        "trait": {
+         "desc": "Cannot be attacked; cannot be placed on tiles already occupied by enemies.",
+         "descRaw": "Cannot be attacked; cannot be placed on tiles already occupied by enemies."
+        }
+       },
+       "uniequip_003_doroth": {
+        "trait": {
+         "desc": "Cannot be attacked; cannot be placed on tiles already occupied by enemies.",
+         "descRaw": "Cannot be attacked; cannot be placed on tiles already occupied by enemies."
+        }
+       }
+      }
+     },
+     "chess_rhine_dorothy_a": {
+      "trait": {
+       "desc": "Cannot be attacked; cannot be placed on tiles already occupied by enemies.",
+       "descRaw": "Cannot be attacked; cannot be placed on tiles already occupied by enemies."
+      },
+      "skill": {
+       "name": "High-Speed Resonance Troubleshooting",
+       "desc": "On trigger, deals Arts damage equal to 250% ATK to all targets in range, stalls them 3s, and delays other resonance devices in range.",
+       "descRaw": "On trigger, deals Arts damage equal to 250% ATK to all targets in range, stalls them 3s, and delays other resonance devices in range."
+      },
+      "bySkill": {
+       "0": {
+        "skill": {
+         "name": "Hazard Target Clearance",
+         "desc": "On trigger, deals physical damage equal to 330% ATK to the target and -25% DEF for 5s.",
+         "descRaw": "On trigger, deals physical damage equal to 330% ATK to the target and -25% DEF for 5s."
+        }
+       },
+       "1": {
+        "skill": {
+         "name": "Quicksand Zone Generation",
+         "desc": "On trigger, deals physical damage equal to 230% ATK to surrounding targets and binds them 2s; if it hits only 1 enemy, binds 3.5s.",
+         "descRaw": "On trigger, deals physical damage equal to 230% ATK to surrounding targets and binds them 2s; if it hits only 1 enemy, binds 3.5s."
+        }
+       }
+      }
+     },
+     "chess_rhine_dorothy_b": {
+      "trait": {
+       "desc": "Cannot be attacked; cannot be placed on tiles already occupied by enemies.",
+       "descRaw": "Cannot be attacked; cannot be placed on tiles already occupied by enemies."
+      },
+      "skill": {
+       "name": "High-Speed Resonance Troubleshooting",
+       "desc": "On trigger, deals Arts damage equal to 280% ATK to all targets in range, stalls them 3.5s, and delays other resonance devices in range.",
+       "descRaw": "On trigger, deals Arts damage equal to 280% ATK to all targets in range, stalls them 3.5s, and delays other resonance devices in range."
+      },
+      "bySkill": {
+       "0": {
+        "skill": {
+         "name": "Hazard Target Clearance",
+         "desc": "On trigger, deals physical damage equal to 370% ATK to the target and -30% DEF for 5s.",
+         "descRaw": "On trigger, deals physical damage equal to 370% ATK to the target and -30% DEF for 5s."
+        }
+       },
+       "1": {
+        "skill": {
+         "name": "Quicksand Zone Generation",
+         "desc": "On trigger, deals physical damage equal to 260% ATK to surrounding targets and binds them 2.5s; if it hits only 1 enemy, binds 5s.",
+         "descRaw": "On trigger, deals physical damage equal to 260% ATK to surrounding targets and binds them 2.5s; if it hits only 1 enemy, binds 5s."
+        }
+       }
+      },
+      "byModule": {
+       "none": {
+        "trait": {
+         "desc": "Cannot be attacked; cannot be placed on tiles already occupied by enemies.",
+         "descRaw": "Cannot be attacked; cannot be placed on tiles already occupied by enemies."
+        }
+       }
+      }
+     }
+    }
+   },
+   "token_rhine_medical": {
+    "name": "Ecology Sustainer",
+    "appellation": "Ecology Sustainer",
+    "desc": "Stage 1: enemies within radius 2 are slowed 50%; every 3s heals the ally with the lowest HP ratio for 75% of base ATK. Stage 2: heals 2 allies; allies in range gain a shield equal to 25% of final healing plus 50% of overhealing from any source for 6s, capped at 40% of max HP per device. Stage 3: radius 3, heals 3 allies for 100% base ATK each; every 8s binds enemies in range for 1s. Natural regen does not trigger shields.",
+    "descRaw": "Stage 1: enemies within radius 2 are slowed 50%; every 3s heals the ally with the lowest HP ratio for 75% of base ATK. Stage 2: heals 2 allies; allies in range gain a shield equal to 25% of final healing plus 50% of overhealing from any source for 6s, capped at 40% of max HP per device. Stage 3: radius 3, heals 3 allies for 100% base ATK each; every 8s binds enemies in range for 1s. Natural regen does not trigger shields."
+   },
+   "token_rhine_energy": {
+    "name": "Energy Resonator",
+    "appellation": "Energy Resonator",
+    "desc": "Stage 1: your operators' skill casts within radius 2 charge it; at 3 charges it pulses all enemies in range for 180% base ATK Arts damage. Stage 2: skill casts anywhere charge it, targeting radius 3, pulse deals 240% base ATK area Arts damage with splash radius 1. Stage 3: damage rises to 300% and splash expands to Saria's 25-tile Calcification diamond around the primary target. Each operator contributes at most once per 3s; pulses fire at least 1.5s apart; full charge is kept with no target.",
+    "descRaw": "Stage 1: your operators' skill casts within radius 2 charge it; at 3 charges it pulses all enemies in range for 180% base ATK Arts damage. Stage 2: skill casts anywhere charge it, targeting radius 3, pulse deals 240% base ATK area Arts damage with splash radius 1. Stage 3: damage rises to 300% and splash expands to Saria's 25-tile Calcification diamond around the primary target. Each operator contributes at most once per 3s; pulses fire at least 1.5s apart; full charge is kept with no target."
+   },
+   "token_rhine_laser": {
+    "name": "Laser Drill",
+    "appellation": "Laser Drill",
+    "desc": "Deployable only at Rhine Lab 9, single stage, no breakthroughs. Globally targets the enemy with the highest panel max HP, switching only when it dies or leaves for good; output pauses while it cannot attack. Base Arts damage is 150% of device base ATK per second, rising 5% of initial damage per second to 300% at 20s; switching targets clears the bonus. After 20s, additionally deals true damage per second equal to max HP × (0.05% + 0.0005 percentage points per research stack); Leaders use their full shared max HP.",
+    "descRaw": "Deployable only at Rhine Lab 9, single stage, no breakthroughs. Globally targets the enemy with the highest panel max HP, switching only when it dies or leaves for good; output pauses while it cannot attack. Base Arts damage is 150% of device base ATK per second, rising 5% of initial damage per second to 300% at 20s; switching targets clears the bonus. After 20s, additionally deals true damage per second equal to max HP × (0.05% + 0.0005 percentage points per research stack); Leaders use their full shared max HP."
+   },
+   "token_10035_wisdel_wward": {
+    "name": "Soul Shadow",
+    "desc": "Can attack enemies in Wis'adel's attack range.",
+    "descRaw": "Can attack enemies in Wis'adel's attack range.",
+    "variants": {
+     "char_1035_wisdel@2/1/4/0": {
+      "trait": {
+       "desc": "Can attack enemies in Wis'adel's attack range.",
+       "descRaw": "Can attack enemies in Wis'adel's attack range."
+      },
+      "skill": {
+       "name": "Soul Shadow",
+       "desc": "Deals Arts damage to an enemy in Wis'adel's attack range, stalls it 1s and attaches a Riftshadow, then gains 0-2 SP.",
+       "descRaw": "Deals Arts damage to an enemy in Wis'adel's attack range, stalls it 1s and attaches a Riftshadow, then gains 0-2 SP."
+      },
+      "bySkill": {
+       "1": {
+        "skill": {
+         "name": "Soul Shadow",
+         "desc": "Deals Arts damage to an enemy in Wis'adel's attack range, stalls it 1s and attaches a Riftshadow, then gains 0-2 SP.",
+         "descRaw": "Deals Arts damage to an enemy in Wis'adel's attack range, stalls it 1s and attaches a Riftshadow, then gains 0-2 SP."
+        }
+       },
+       "2": {
+        "skill": {
+         "name": "Soul Shadow",
+         "desc": "Deals Arts damage to an enemy in Wis'adel's attack range, stalls it 1s and attaches a Riftshadow, then gains 0-2 SP.",
+         "descRaw": "Deals Arts damage to an enemy in Wis'adel's attack range, stalls it 1s and attaches a Riftshadow, then gains 0-2 SP."
+        }
+       }
+      }
+     },
+     "char_1035_wisdel@2/60/7/1": {
+      "trait": {
+       "desc": "Can attack enemies in Wis'adel's attack range.",
+       "descRaw": "Can attack enemies in Wis'adel's attack range."
+      },
+      "skill": {
+       "name": "Soul Shadow",
+       "desc": "Deals Arts damage to an enemy in Wis'adel's attack range, stalls it 1s and attaches a Riftshadow, then gains 0-2 SP.",
+       "descRaw": "Deals Arts damage to an enemy in Wis'adel's attack range, stalls it 1s and attaches a Riftshadow, then gains 0-2 SP."
+      },
+      "bySkill": {
+       "1": {
+        "skill": {
+         "name": "Soul Shadow",
+         "desc": "Deals Arts damage to an enemy in Wis'adel's attack range, stalls it 1s and attaches a Riftshadow, then gains 0-2 SP.",
+         "descRaw": "Deals Arts damage to an enemy in Wis'adel's attack range, stalls it 1s and attaches a Riftshadow, then gains 0-2 SP."
+        }
+       },
+       "2": {
+        "skill": {
+         "name": "Soul Shadow",
+         "desc": "Deals Arts damage to an enemy in Wis'adel's attack range, stalls it 1s and attaches a Riftshadow, then gains 0-2 SP.",
+         "descRaw": "Deals Arts damage to an enemy in Wis'adel's attack range, stalls it 1s and attaches a Riftshadow, then gains 0-2 SP."
+        }
+       }
+      },
+      "byModule": {
+       "uniequip_002_wisdel": {
+        "trait": {
+         "desc": "Can attack enemies in Wis'adel's attack range.",
+         "descRaw": "Can attack enemies in Wis'adel's attack range."
+        }
+       }
+      }
+     },
+     "char_1035_wisdel@2/60/7/3": {
+      "trait": {
+       "desc": "Can attack enemies in Wis'adel's attack range.",
+       "descRaw": "Can attack enemies in Wis'adel's attack range."
+      },
+      "skill": {
+       "name": "Soul Shadow",
+       "desc": "Deals Arts damage to an enemy in Wis'adel's attack range, stalls it 1s and attaches a Riftshadow, then gains 0-2 SP.",
+       "descRaw": "Deals Arts damage to an enemy in Wis'adel's attack range, stalls it 1s and attaches a Riftshadow, then gains 0-2 SP."
+      },
+      "bySkill": {
+       "1": {
+        "skill": {
+         "name": "Soul Shadow",
+         "desc": "Deals Arts damage to an enemy in Wis'adel's attack range, stalls it 1s and attaches a Riftshadow, then gains 0-2 SP.",
+         "descRaw": "Deals Arts damage to an enemy in Wis'adel's attack range, stalls it 1s and attaches a Riftshadow, then gains 0-2 SP."
+        }
+       },
+       "2": {
+        "skill": {
+         "name": "Soul Shadow",
+         "desc": "Deals Arts damage to an enemy in Wis'adel's attack range, stalls it 1s and attaches a Riftshadow, then gains 0-2 SP.",
+         "descRaw": "Deals Arts damage to an enemy in Wis'adel's attack range, stalls it 1s and attaches a Riftshadow, then gains 0-2 SP."
+        }
+       }
+      },
+      "byModule": {
+       "uniequip_002_wisdel": {
+        "trait": {
+         "desc": "Can attack enemies in Wis'adel's attack range.",
+         "descRaw": "Can attack enemies in Wis'adel's attack range."
+        }
+       }
+      }
+     },
+     "chess_kazdel_wisdel_a": {
+      "trait": {
+       "desc": "Can attack enemies in Wis'adel's attack range.",
+       "descRaw": "Can attack enemies in Wis'adel's attack range."
+      },
+      "skill": {
+       "name": "Soul Shadow",
+       "desc": "Deals Arts damage to an enemy in Wis'adel's attack range, stalls it 1s and attaches a Riftshadow, then gains 0-2 SP.",
+       "descRaw": "Deals Arts damage to an enemy in Wis'adel's attack range, stalls it 1s and attaches a Riftshadow, then gains 0-2 SP."
+      },
+      "bySkill": {
+       "0": {
+        "skill": {
+         "name": "Soul Shadow",
+         "desc": "Deals Arts damage to an enemy in Wis'adel's attack range, stalls it 1s and attaches a Riftshadow, then gains 0-2 SP.",
+         "descRaw": "Deals Arts damage to an enemy in Wis'adel's attack range, stalls it 1s and attaches a Riftshadow, then gains 0-2 SP."
+        }
+       },
+       "1": {
+        "skill": {
+         "name": "Soul Shadow",
+         "desc": "Deals Arts damage to an enemy in Wis'adel's attack range, stalls it 1s and attaches a Riftshadow, then gains 0-2 SP.",
+         "descRaw": "Deals Arts damage to an enemy in Wis'adel's attack range, stalls it 1s and attaches a Riftshadow, then gains 0-2 SP."
+        }
+       }
+      }
+     },
+     "chess_kazdel_wisdel_b": {
+      "trait": {
+       "desc": "Can attack enemies in Wis'adel's attack range.",
+       "descRaw": "Can attack enemies in Wis'adel's attack range."
+      },
+      "skill": {
+       "name": "Soul Shadow",
+       "desc": "Deals Arts damage to an enemy in Wis'adel's attack range, stalls it 1s and attaches a Riftshadow, then gains 0-2 SP.",
+       "descRaw": "Deals Arts damage to an enemy in Wis'adel's attack range, stalls it 1s and attaches a Riftshadow, then gains 0-2 SP."
+      },
+      "bySkill": {
+       "0": {
+        "skill": {
+         "name": "Soul Shadow",
+         "desc": "Deals Arts damage to an enemy in Wis'adel's attack range, stalls it 1s and attaches a Riftshadow, then gains 0-2 SP.",
+         "descRaw": "Deals Arts damage to an enemy in Wis'adel's attack range, stalls it 1s and attaches a Riftshadow, then gains 0-2 SP."
+        }
+       },
+       "1": {
+        "skill": {
+         "name": "Soul Shadow",
+         "desc": "Deals Arts damage to an enemy in Wis'adel's attack range, stalls it 1s and attaches a Riftshadow, then gains 0-2 SP.",
+         "descRaw": "Deals Arts damage to an enemy in Wis'adel's attack range, stalls it 1s and attaches a Riftshadow, then gains 0-2 SP."
+        }
+       }
+      },
+      "byModule": {
+       "none": {
+        "trait": {
+         "desc": "Can attack enemies in Wis'adel's attack range.",
+         "descRaw": "Can attack enemies in Wis'adel's attack range."
+        }
+       }
+      }
+     }
+    }
+   },
+   "token_10070_aphris_pc": {
+    "name": "Repeater",
+    "desc": "Cannot be attacked; can be deployed on ground or high-ground tiles.",
+    "descRaw": "Cannot be attacked; can be deployed on ground or high-ground tiles.",
+    "variants": {
+     "char_4229_aphris@2/1/4/0": {
+      "trait": {
+       "desc": "Cannot be attacked; can be deployed on ground or high-ground tiles.",
+       "descRaw": "Cannot be attacked; can be deployed on ground or high-ground tiles."
+      },
+      "talents": [
+       {
+        "name": "Redirect",
+        "desc": "Redirects Muyn's attacks and adds +2 range to that attack.",
+        "descRaw": "Redirects Muyn's attacks and adds +2 range to that attack."
+       }
+      ]
+     },
+     "char_4229_aphris@2/60/7/1": {
+      "trait": {
+       "desc": "Cannot be attacked; can be deployed on ground or high-ground tiles.",
+       "descRaw": "Cannot be attacked; can be deployed on ground or high-ground tiles."
+      },
+      "talents": [
+       {
+        "name": "Redirect",
+        "desc": "Redirects Muyn's attacks and adds +2 range to that attack.",
+        "descRaw": "Redirects Muyn's attacks and adds +2 range to that attack."
+       }
+      ],
+      "byModule": {
+       "uniequip_002_aphris": {
+        "trait": {
+         "desc": "Cannot be attacked; can be deployed on ground or high-ground tiles.",
+         "descRaw": "Cannot be attacked; can be deployed on ground or high-ground tiles."
+        },
+        "talents": [
+         {
+          "name": "Redirect",
+          "desc": "Redirects Muyn's attacks and adds +2 range to that attack.",
+          "descRaw": "Redirects Muyn's attacks and adds +2 range to that attack."
+         }
+        ]
+       }
+      }
+     },
+     "char_4229_aphris@2/60/7/3": {
+      "trait": {
+       "desc": "Cannot be attacked; can be deployed on ground or high-ground tiles.",
+       "descRaw": "Cannot be attacked; can be deployed on ground or high-ground tiles."
+      },
+      "talents": [
+       {
+        "name": "Redirect",
+        "desc": "Redirects Muyn's attacks and adds +2 range to that attack.",
+        "descRaw": "Redirects Muyn's attacks and adds +2 range to that attack."
+       }
+      ],
+      "byModule": {
+       "uniequip_002_aphris": {
+        "trait": {
+         "desc": "Cannot be attacked; can be deployed on ground or high-ground tiles.",
+         "descRaw": "Cannot be attacked; can be deployed on ground or high-ground tiles."
+        },
+        "talents": [
+         {
+          "name": "Redirect",
+          "desc": "Redirects Muyn's attacks and adds +2 range to that attack.",
+          "descRaw": "Redirects Muyn's attacks and adds +2 range to that attack."
+         }
+        ]
+       }
+      }
+     },
+     "chess_rhine_aphris_a": {
+      "trait": {
+       "desc": "Cannot be attacked; can be deployed on ground or high-ground tiles.",
+       "descRaw": "Cannot be attacked; can be deployed on ground or high-ground tiles."
+      },
+      "talents": [
+       {
+        "name": "Redirect",
+        "desc": "Redirects Muyn's attacks and adds +2 range to that attack.",
+        "descRaw": "Redirects Muyn's attacks and adds +2 range to that attack."
+       }
+      ]
+     },
+     "chess_rhine_aphris_b": {
+      "trait": {
+       "desc": "Cannot be attacked; can be deployed on ground or high-ground tiles.",
+       "descRaw": "Cannot be attacked; can be deployed on ground or high-ground tiles."
+      },
+      "talents": [
+       {
+        "name": "Redirect",
+        "desc": "Redirects Muyn's attacks and adds +2 range to that attack.",
+        "descRaw": "Redirects Muyn's attacks and adds +2 range to that attack."
+       }
+      ],
+      "byModule": {
+       "none": {
+        "trait": {
+         "desc": "Cannot be attacked; can be deployed on ground or high-ground tiles.",
+         "descRaw": "Cannot be attacked; can be deployed on ground or high-ground tiles."
+        },
+        "talents": [
+         {
+          "name": "Redirect",
+          "desc": "Redirects Muyn's attacks and adds +2 range to that attack.",
+          "descRaw": "Redirects Muyn's attacks and adds +2 range to that attack."
+         }
+        ]
+       }
+      }
+     }
+    }
+   }
+  },
+  "bonds": {
+   "rhineShip": {
+    "name": "Rhine Lab",
+    "desc": "With 3/6/9 different [Rhine Lab] operators on the field, one/two/all three research devices activate. At 6, Rhine attackers other than Ifrit and Medics gain 15% (25% Elite) of the highest deployed device's base ATK as extra ATK; multiple devices do not stack-share. At 3 gain the Ecology Sustainer and Energy Resonator; at 9 unlock the single-stage global Laser Drill. Device base ATK 300, +4 per research stack. Ecology/Energy devices earn 2 research points on victory, 1 on defeat; breakthroughs need 5 points each. Points reset on breakthrough, overflow lost; stacks unaffected, and the Laser Drill neither earns points nor breaks through.",
+    "descRaw": "With 3/6/9 different [Rhine Lab] operators on the field, one/two/all three research devices activate. At 6, Rhine attackers other than Ifrit and Medics gain 15% (25% Elite) of the highest deployed device's base ATK as extra ATK; multiple devices do not stack-share. At 3 gain the Ecology Sustainer and Energy Resonator; at 9 unlock the single-stage global Laser Drill. Device base ATK 300, +4 per research stack. Ecology/Energy devices earn 2 research points on victory, 1 on defeat; breakthroughs need 5 points each. Points reset on breakthrough, overflow lost; stacks unaffected, and the Laser Drill neither earns points nor breaks through.",
+    "effectName": "Rhine Lab",
+    "effectDesc": "With 3/6/9 different [Rhine Lab] operators on the field, one/two/all three research devices activate. At 6, Rhine attackers other than Ifrit and Medics gain 15% (25% Elite) of the highest deployed device's base ATK as extra ATK; multiple devices do not stack-share. At 3 gain the Ecology Sustainer and Energy Resonator; at 9 unlock the single-stage global Laser Drill. Device base ATK 300, +4 per research stack. Ecology/Energy devices earn 2 research points on victory, 1 on defeat; breakthroughs need 5 points each. Points reset on breakthrough, overflow lost; stacks unaffected, and the Laser Drill neither earns points nor breaks through.",
+    "effectDescRaw": "With 3/6/9 different [Rhine Lab] operators on the field, one/two/all three research devices activate. At 6, Rhine attackers other than Ifrit and Medics gain 15% (25% Elite) of the highest deployed device's base ATK as extra ATK; multiple devices do not stack-share. At 3 gain the Ecology Sustainer and Energy Resonator; at 9 unlock the single-stage global Laser Drill. Device base ATK 300, +4 per research stack. Ecology/Energy devices earn 2 research points on victory, 1 on defeat; breakthroughs need 5 points each. Points reset on breakthrough, overflow lost; stacks unaffected, and the Laser Drill neither earns points nor breaks through."
+   },
+   "kazdelShip": {
+    "name": "Kazdel",
+    "desc": "Tiers lock at battle start by 3/6 different [Kazdel] operators; falling does not lower the tier. Each Many-Souls stack gives Kazdel bodies +10 max HP. At 3, each allied Kazdel piece spawns a soul on true death; souls inherit the body's profession attack type, range, DEF and Arts resistance, chosen native skill and all native talents; equipment triggers are not inherited, Kazdel traits aimed at souls still work. Soul max HP = 60% of body base +10 per stack, ATK = 80% +3 per stack (base excludes Many-Souls and temporary skill bonuses). Souls take no population or Alliance count, have no time limit, and vanish on death, body revival or battle end. Medic souls only heal souls; Tinman's second skill can also heal souls, other operators/devices cannot. At 6, gain the Many-Souls Cannon: capacity 15, charges 1/s +0.005 per stack, +3 per allied Kazdel body's first effective death; fires 800 +15/stack true damage at the densest 5x5-minus-corners enemy area (21 tiles, clipped to battlefield), at least 3s between shots with 2s warning counted in the interval. At the 6 tier, cannon fire only friendly-fires the firing player's living allies at 100% (800+15/stack); other players' allies are immune to cannon and derivative damage, souls always immune; 9+ still uses the 6 tier. Ally deaths from cannon damage still spawn souls but grant no death stacks or charge; summon/soul deaths and voluntary retreats grant no stacks. Same-name garrison auras take only the highest value.",
+    "descRaw": "Tiers lock at battle start by 3/6 different [Kazdel] operators; falling does not lower the tier. Each Many-Souls stack gives Kazdel bodies +10 max HP. At 3, each allied Kazdel piece spawns a soul on true death; souls inherit the body's profession attack type, range, DEF and Arts resistance, chosen native skill and all native talents; equipment triggers are not inherited, Kazdel traits aimed at souls still work. Soul max HP = 60% of body base +10 per stack, ATK = 80% +3 per stack (base excludes Many-Souls and temporary skill bonuses). Souls take no population or Alliance count, have no time limit, and vanish on death, body revival or battle end. Medic souls only heal souls; Tinman's second skill can also heal souls, other operators/devices cannot. At 6, gain the Many-Souls Cannon: capacity 15, charges 1/s +0.005 per stack, +3 per allied Kazdel body's first effective death; fires 800 +15/stack true damage at the densest 5x5-minus-corners enemy area (21 tiles, clipped to battlefield), at least 3s between shots with 2s warning counted in the interval. At the 6 tier, cannon fire only friendly-fires the firing player's living allies at 100% (800+15/stack); other players' allies are immune to cannon and derivative damage, souls always immune; 9+ still uses the 6 tier. Ally deaths from cannon damage still spawn souls but grant no death stacks or charge; summon/soul deaths and voluntary retreats grant no stacks. Same-name garrison auras take only the highest value.",
+    "effectName": "Kazdel",
+    "effectDesc": "Tiers lock at battle start by 3/6 different [Kazdel] operators; falling does not lower the tier. Each Many-Souls stack gives Kazdel bodies +10 max HP. At 3, each allied Kazdel piece spawns a soul on true death; souls inherit the body's profession attack type, range, DEF and Arts resistance, chosen native skill and all native talents; equipment triggers are not inherited, Kazdel traits aimed at souls still work. Soul max HP = 60% of body base +10 per stack, ATK = 80% +3 per stack (base excludes Many-Souls and temporary skill bonuses). Souls take no population or Alliance count, have no time limit, and vanish on death, body revival or battle end. Medic souls only heal souls; Tinman's second skill can also heal souls, other operators/devices cannot. At 6, gain the Many-Souls Cannon: capacity 15, charges 1/s +0.005 per stack, +3 per allied Kazdel body's first effective death; fires 800 +15/stack true damage at the densest 5x5-minus-corners enemy area (21 tiles, clipped to battlefield), at least 3s between shots with 2s warning counted in the interval. At the 6 tier, cannon fire only friendly-fires the firing player's living allies at 100% (800+15/stack); other players' allies are immune to cannon and derivative damage, souls always immune; 9+ still uses the 6 tier. Ally deaths from cannon damage still spawn souls but grant no death stacks or charge; summon/soul deaths and voluntary retreats grant no stacks. Same-name garrison auras take only the highest value.",
+    "effectDescRaw": "Tiers lock at battle start by 3/6 different [Kazdel] operators; falling does not lower the tier. Each Many-Souls stack gives Kazdel bodies +10 max HP. At 3, each allied Kazdel piece spawns a soul on true death; souls inherit the body's profession attack type, range, DEF and Arts resistance, chosen native skill and all native talents; equipment triggers are not inherited, Kazdel traits aimed at souls still work. Soul max HP = 60% of body base +10 per stack, ATK = 80% +3 per stack (base excludes Many-Souls and temporary skill bonuses). Souls take no population or Alliance count, have no time limit, and vanish on death, body revival or battle end. Medic souls only heal souls; Tinman's second skill can also heal souls, other operators/devices cannot. At 6, gain the Many-Souls Cannon: capacity 15, charges 1/s +0.005 per stack, +3 per allied Kazdel body's first effective death; fires 800 +15/stack true damage at the densest 5x5-minus-corners enemy area (21 tiles, clipped to battlefield), at least 3s between shots with 2s warning counted in the interval. At the 6 tier, cannon fire only friendly-fires the firing player's living allies at 100% (800+15/stack); other players' allies are immune to cannon and derivative damage, souls always immune; 9+ still uses the 6 tier. Ally deaths from cannon damage still spawn souls but grant no death stacks or charge; summon/soul deaths and voluntary retreats grant no stacks. Same-name garrison auras take only the highest value."
+   }
+  },
+  "garrisons": {
+   "garrison_rhine_mayer_a": {
+    "desc": "In battle, each effective work cycle of the research device one tile ahead of her adds 1 stack to activated [Rhine Lab]. Energy device: each actual pulse counts once; Ecology: actual healing, net shield gain, or 3s cumulative slow counts once (max once per 3s per device, multiple targets/sources not double-counted); Laser: 3s cumulative effective output counts once, per-hit damage never double-counts. Pauses with no target. Only the strongest Mayer per device counts; all Mayers of one player share a 24-stack budget per normal main battle (48 with Normal+Elite coexisting), not reset by leaving or device swaps.",
+    "descRaw": "In battle, each effective work cycle of the research device one tile ahead of her adds 1 stack to activated [Rhine Lab]. Energy device: each actual pulse counts once; Ecology: actual healing, net shield gain, or 3s cumulative slow counts once (max once per 3s per device, multiple targets/sources not double-counted); Laser: 3s cumulative effective output counts once, per-hit damage never double-counts. Pauses with no target. Only the strongest Mayer per device counts; all Mayers of one player share a 24-stack budget per normal main battle (48 with Normal+Elite coexisting), not reset by leaving or device swaps.",
+    "eventTypeDesc": "Specialization"
+   },
+   "garrison_rhine_mayer_b": {
+    "desc": "In battle, each effective work cycle of the research device one tile ahead of her adds 2 stacks to activated [Rhine Lab]. Energy device: each actual pulse counts once; Ecology: actual healing, net shield gain, or 3s cumulative slow counts once (max once per 3s per device, multiple targets/sources not double-counted); Laser: 3s cumulative effective output counts once, per-hit damage never double-counts. Pauses with no target. Only the strongest Mayer per device counts; all Mayers of one player share a 48-stack budget per normal main battle, not reset by leaving or device swaps.",
+    "descRaw": "In battle, each effective work cycle of the research device one tile ahead of her adds 2 stacks to activated [Rhine Lab]. Energy device: each actual pulse counts once; Ecology: actual healing, net shield gain, or 3s cumulative slow counts once (max once per 3s per device, multiple targets/sources not double-counted); Laser: 3s cumulative effective output counts once, per-hit damage never double-counts. Pauses with no target. Only the strongest Mayer per device counts; all Mayers of one player share a 48-stack budget per normal main battle, not reset by leaving or device swaps.",
+    "eventTypeDesc": "Specialization"
+   },
+   "garrison_rhine_copy_start_a": {
+    "desc": "If the operator one tile ahead has an \"on entering Rest Phase\" trait, this operator's trait matches it.",
+    "descRaw": "If the operator one tile ahead has an \"on entering Rest Phase\" trait, this operator's trait matches it.",
+    "eventTypeDesc": "Specialization"
+   },
+   "garrison_rhine_copy_start_b": {
+    "desc": "If the operator one tile ahead has an \"on entering Rest Phase\" trait, this operator's trait matches it.",
+    "descRaw": "If the operator one tile ahead has an \"on entering Rest Phase\" trait, this operator's trait matches it.",
+    "eventTypeDesc": "Specialization"
+   },
+   "garrison_rhine_copy_end_a": {
+    "desc": "If the operator one tile ahead has an \"on Rest Phase end\" trait, this operator's trait matches it.",
+    "descRaw": "If the operator one tile ahead has an \"on Rest Phase end\" trait, this operator's trait matches it.",
+    "eventTypeDesc": "Specialization"
+   },
+   "garrison_rhine_copy_end_b": {
+    "desc": "If the operator one tile ahead has an \"on Rest Phase end\" trait, this operator's trait matches it.",
+    "descRaw": "If the operator one tile ahead has an \"on Rest Phase end\" trait, this operator's trait matches it.",
+    "eventTypeDesc": "Specialization"
+   },
+   "garrison_rhine_ifrit_a": {
+    "desc": "In battle, gains extra ATK equal to 100% of the highest base ATK among deployed, effective single research devices; multiple devices do not add, no separate inheritance cap.",
+    "descRaw": "In battle, gains extra ATK equal to 100% of the highest base ATK among deployed, effective single research devices; multiple devices do not add, no separate inheritance cap.",
+    "eventTypeDesc": "Specialization"
+   },
+   "garrison_rhine_ifrit_b": {
+    "desc": "In battle, gains extra ATK equal to 150% of the highest base ATK among deployed, effective single research devices; multiple devices do not add, no separate inheritance cap.",
+    "descRaw": "In battle, gains extra ATK equal to 150% of the highest base ATK among deployed, effective single research devices; multiple devices do not add, no separate inheritance cap.",
+    "eventTypeDesc": "Specialization"
+   },
+   "garrison_rhine_astgenne_a": {
+    "desc": "In battle, the first skill activation adds +3 stacks to activated [Rhine Lab] and [Precision] each.",
+    "descRaw": "In battle, the first skill activation adds +3 stacks to activated [Rhine Lab] and [Precision] each.",
+    "eventTypeDesc": "Specialization"
+   },
+   "garrison_rhine_astgenne_b": {
+    "desc": "In battle, the first skill activation adds +6 stacks to activated [Rhine Lab] and [Precision] each.",
+    "descRaw": "In battle, the first skill activation adds +6 stacks to activated [Rhine Lab] and [Precision] each.",
+    "eventTypeDesc": "Specialization"
+   },
+   "garrison_rhine_dorothy_a": {
+    "desc": "Each [Rhine Lab] research stack grants her 1 flat ATK without consuming research; added flat to the 6-tier Alliance sharing. Traps no longer provide research; native skill and Dreamer unchanged.",
+    "descRaw": "Each [Rhine Lab] research stack grants her 1 flat ATK without consuming research; added flat to the 6-tier Alliance sharing. Traps no longer provide research; native skill and Dreamer unchanged.",
+    "eventTypeDesc": "Specialization"
+   },
+   "garrison_rhine_dorothy_b": {
+    "desc": "Each [Rhine Lab] research stack grants her 2 flat ATK without consuming research; added flat to the 6-tier Alliance sharing. Traps no longer provide research; native skill and Dreamer unchanged.",
+    "descRaw": "Each [Rhine Lab] research stack grants her 2 flat ATK without consuming research; added flat to the 6-tier Alliance sharing. Traps no longer provide research; native skill and Dreamer unchanged.",
+    "eventTypeDesc": "Specialization"
+   },
+   "garrison_rhine_ptilopsis_a": {
+    "desc": "At Rest Phase end, each Rhine Lab operator actually on the field adds 2 research stacks to Rhine Lab; same-name operators count separately, Harmonized virtual counts excluded.",
+    "descRaw": "At Rest Phase end, each Rhine Lab operator actually on the field adds 2 research stacks to Rhine Lab; same-name operators count separately, Harmonized virtual counts excluded.",
+    "eventTypeDesc": "Specialization"
+   },
+   "garrison_rhine_ptilopsis_b": {
+    "desc": "At Rest Phase end, each Rhine Lab operator actually on the field adds 4 research stacks to Rhine Lab; same-name operators count separately, Harmonized virtual counts excluded.",
+    "descRaw": "At Rest Phase end, each Rhine Lab operator actually on the field adds 4 research stacks to Rhine Lab; same-name operators count separately, Harmonized virtual counts excluded.",
+    "eventTypeDesc": "Specialization"
+   },
+   "garrison_rhine_saria_a": {
+    "desc": "In battle, healing +1% per 3 research stacks.",
+    "descRaw": "In battle, healing +1% per 3 research stacks.",
+    "eventTypeDesc": "Specialization"
+   },
+   "garrison_rhine_saria_b": {
+    "desc": "In battle, healing +2% per 3 research stacks.",
+    "descRaw": "In battle, healing +2% per 3 research stacks.",
+    "eventTypeDesc": "Specialization"
+   },
+   "garrison_kazdel_odda_a": {
+    "desc": "In battle, for each enemy the body helped kill, activated [Kazdel] and [Standfast] gain +1 stack each; each effective body death adds +1 more per prior participated kill this battle, with no trait stack cap; soul kills do not count, cannon-caused ally deaths grant no stacks.",
+    "descRaw": "In battle, for each enemy the body helped kill, activated [Kazdel] and [Standfast] gain +1 stack each; each effective body death adds +1 more per prior participated kill this battle, with no trait stack cap; soul kills do not count, cannon-caused ally deaths grant no stacks.",
+    "eventTypeDesc": "Specialization"
+   },
+   "garrison_kazdel_odda_b": {
+    "desc": "In battle, for each enemy the body helped kill, activated [Kazdel] and [Standfast] gain +2 stacks each; each effective body death adds +2 more per prior participated kill this battle, with no trait stack cap; soul kills do not count, cannon-caused ally deaths grant no stacks.",
+    "descRaw": "In battle, for each enemy the body helped kill, activated [Kazdel] and [Standfast] gain +2 stacks each; each effective body death adds +2 more per prior participated kill this battle, with no trait stack cap; soul kills do not count, cannon-caused ally deaths grant no stacks.",
+    "eventTypeDesc": "Specialization"
+   },
+   "garrison_kazdel_meteorite_a": {
+    "desc": "In battle, body and soul damage to enemies blocked by allied souls +20%.",
+    "descRaw": "In battle, body and soul damage to enemies blocked by allied souls +20%.",
+    "eventTypeDesc": "Specialization"
+   },
+   "garrison_kazdel_meteorite_b": {
+    "desc": "In battle, body and soul damage to enemies blocked by allied souls +40%.",
+    "descRaw": "In battle, body and soul damage to enemies blocked by allied souls +40%.",
+    "eventTypeDesc": "Specialization"
+   },
+   "garrison_kazdel_paprika_a": {
+    "desc": "In battle, her soul healing +25%; Medic souls can heal other souls.",
+    "descRaw": "In battle, her soul healing +25%; Medic souls can heal other souls.",
+    "eventTypeDesc": "Specialization"
+   },
+   "garrison_kazdel_paprika_b": {
+    "desc": "In battle, her soul healing +50%; Medic souls can heal other souls.",
+    "descRaw": "In battle, her soul healing +50%; Medic souls can heal other souls.",
+    "eventTypeDesc": "Specialization"
+   },
+   "garrison_kazdel_hoederer_a": {
+    "desc": "In battle, while body or soul is present, each allied Kazdel body's first effective death adds +6 stacks to activated [Kazdel] (including herself), no trait cap; same-name Hoederers take only the highest; soul deaths and cannon ally deaths grant none.",
+    "descRaw": "In battle, while body or soul is present, each allied Kazdel body's first effective death adds +6 stacks to activated [Kazdel] (including herself), no trait cap; same-name Hoederers take only the highest; soul deaths and cannon ally deaths grant none.",
+    "eventTypeDesc": "Specialization"
+   },
+   "garrison_kazdel_hoederer_b": {
+    "desc": "In battle, while body or soul is present, each allied Kazdel body's first effective death adds +10 stacks to activated [Kazdel] (including herself), no trait cap; same-name Hoederers take only the highest; soul deaths and cannon ally deaths grant none.",
+    "descRaw": "In battle, while body or soul is present, each allied Kazdel body's first effective death adds +10 stacks to activated [Kazdel] (including herself), no trait cap; same-name Hoederers take only the highest; soul deaths and cannon ally deaths grant none.",
+    "eventTypeDesc": "Specialization"
+   },
+   "garrison_kazdel_logos_a": {
+    "desc": "In battle, per Many-Souls stack her soul gains +1 ATK, and her soul's normal attacks hit 2 targets.",
+    "descRaw": "In battle, per Many-Souls stack her soul gains +1 ATK, and her soul's normal attacks hit 2 targets.",
+    "eventTypeDesc": "Specialization"
+   },
+   "garrison_kazdel_logos_b": {
+    "desc": "In battle, per Many-Souls stack her soul gains +2 ATK, and her soul's normal attacks hit 3 targets.",
+    "descRaw": "In battle, per Many-Souls stack her soul gains +2 ATK, and her soul's normal attacks hit 3 targets.",
+    "eventTypeDesc": "Specialization"
+   },
+   "garrison_kazdel_wisdel_a": {
+    "desc": "In battle, while body or soul is present, all allied soul damage +20%; after each Many-Souls Cannon shot, each soul's next normal attack deals +50% damage (refreshed, never stored); same-name auras take only the highest; while her body is present, gain a base ATK bonus equal to 50% of current cannon damage, updating with stacks, for normal attacks and skills.",
+    "descRaw": "In battle, while body or soul is present, all allied soul damage +20%; after each Many-Souls Cannon shot, each soul's next normal attack deals +50% damage (refreshed, never stored); same-name auras take only the highest; while her body is present, gain a base ATK bonus equal to 50% of current cannon damage, updating with stacks, for normal attacks and skills.",
+    "eventTypeDesc": "Specialization"
+   },
+   "garrison_kazdel_wisdel_b": {
+    "desc": "In battle, while body or soul is present, all allied soul damage +40%; after each Many-Souls Cannon shot, each soul's next normal attack deals +100% damage (refreshed, never stored); same-name auras take only the highest; while her body is present, gain a base ATK bonus equal to 50% of current cannon damage, updating with stacks, for normal attacks and skills.",
+    "descRaw": "In battle, while body or soul is present, all allied soul damage +40%; after each Many-Souls Cannon shot, each soul's next normal attack deals +100% damage (refreshed, never stored); same-name auras take only the highest; while her body is present, gain a base ATK bonus equal to 50% of current cannon damage, updating with stacks, for normal attacks and skills.",
+    "eventTypeDesc": "Specialization"
+   },
+   "garrison_kazdel_vigna_a": {
+    "desc": "In battle, the body's first effective death adds +2 stacks to activated [Kazdel] and [Agile] each; cannon ally deaths grant none.",
+    "descRaw": "In battle, the body's first effective death adds +2 stacks to activated [Kazdel] and [Agile] each; cannon ally deaths grant none.",
+    "eventTypeDesc": "Specialization"
+   },
+   "garrison_kazdel_vigna_b": {
+    "desc": "In battle, the body's first effective death adds +4 stacks to activated [Kazdel] and [Agile] each; cannon ally deaths grant none.",
+    "descRaw": "In battle, the body's first effective death adds +4 stacks to activated [Kazdel] and [Agile] each; cannon ally deaths grant none.",
+    "eventTypeDesc": "Specialization"
+   },
+   "garrison_kazdel_tinman_a": {
+    "desc": "In battle, while body or soul is present, other allied souls within 8 tiles gain +15 attack speed; same-name auras take only the highest.",
+    "descRaw": "In battle, while body or soul is present, other allied souls within 8 tiles gain +15 attack speed; same-name auras take only the highest.",
+    "eventTypeDesc": "Specialization"
+   },
+   "garrison_kazdel_tinman_b": {
+    "desc": "In battle, while body or soul is present, other allied souls within 8 tiles gain +30 attack speed; same-name auras take only the highest.",
+    "descRaw": "In battle, while body or soul is present, other allied souls within 8 tiles gain +30 attack speed; same-name auras take only the highest.",
+    "eventTypeDesc": "Specialization"
+   },
+   "garrison_kazdel_mudrock_a": {
+    "desc": "In battle, her soul's block count is 3; per Many-Souls stack her soul gains +5 max HP.",
+    "descRaw": "In battle, her soul's block count is 3; per Many-Souls stack her soul gains +5 max HP.",
+    "eventTypeDesc": "Specialization"
+   },
+   "garrison_kazdel_mudrock_b": {
+    "desc": "In battle, her soul's block count is 3; per Many-Souls stack her soul gains +10 max HP.",
+    "descRaw": "In battle, her soul's block count is 3; per Many-Souls stack her soul gains +10 max HP.",
+    "eventTypeDesc": "Specialization"
+   }
+  },
+  "items": {
+   "chess_item_rhine_terminal_a": {
+    "name": "Rhine Lab Experimental Terminal",
+    "effectName": "Rhine Lab Experimental Terminal",
+    "desc": "ATK +15%; while your [Rhine Lab] Alliance is active, the holder gains 2 attack speed per 10 research stacks, up to 20.",
+    "descRaw": "ATK +15%; while your [Rhine Lab] Alliance is active, the holder gains 2 attack speed per 10 research stacks, up to 20."
+   },
+   "chess_item_rhine_terminal_b": {
+    "name": "Rhine Lab Experimental Terminal",
+    "effectName": "Rhine Lab Experimental Terminal",
+    "desc": "ATK +25%; while your [Rhine Lab] Alliance is active, the holder gains 3 attack speed per 10 research stacks, up to 30.",
+    "descRaw": "ATK +25%; while your [Rhine Lab] Alliance is active, the holder gains 3 attack speed per 10 research stacks, up to 30."
+   },
+   "chess_item_rhine_mainframe_a": {
+    "name": "Joint Research Mainframe",
+    "effectName": "Joint Research Mainframe",
+    "desc": "Max HP +45%; while the holder is a [Rhine Lab] operator on the field, each deployed research device gains +1 base ATK per research stack. If the holder also equips a Rhine Lab Experimental Terminal, this becomes 2 per stack. No numeric cap on this bonus; multiple mainframes take only the strongest, no stacking. Counts toward Ifrit's inheritance and research sharing.",
+    "descRaw": "Max HP +45%; while the holder is a [Rhine Lab] operator on the field, each deployed research device gains +1 base ATK per research stack. If the holder also equips a Rhine Lab Experimental Terminal, this becomes 2 per stack. No numeric cap on this bonus; multiple mainframes take only the strongest, no stacking. Counts toward Ifrit's inheritance and research sharing."
+   },
+   "chess_item_rhine_mainframe_b": {
+    "name": "Joint Research Mainframe",
+    "effectName": "Joint Research Mainframe",
+    "desc": "Max HP +70%; while the holder is a [Rhine Lab] operator on the field, each deployed research device gains +1 base ATK per research stack. If the holder also equips a Rhine Lab Experimental Terminal, this becomes 2 per stack. No numeric cap on this bonus; multiple mainframes take only the strongest, no stacking. Counts toward Ifrit's inheritance and research sharing.",
+    "descRaw": "Max HP +70%; while the holder is a [Rhine Lab] operator on the field, each deployed research device gains +1 base ATK per research stack. If the holder also equips a Rhine Lab Experimental Terminal, this becomes 2 per stack. No numeric cap on this bonus; multiple mainframes take only the strongest, no stacking. Counts toward Ifrit's inheritance and research sharing."
+   },
+   "chess_item_kazdel_sigil_a": {
+    "name": "Self-Sacrifice Brand",
+    "effectName": "Self-Sacrifice Brand",
+    "desc": "Max HP -15%, ATK +25%; pairs with \"Soul Blade\". While also holding a \"Morph\", gain the [Kazdel] Alliance.",
+    "descRaw": "Max HP -15%, ATK +25%; pairs with \"Soul Blade\". While also holding a \"Morph\", gain the [Kazdel] Alliance."
+   },
+   "chess_item_kazdel_sigil_b": {
+    "name": "Self-Sacrifice Brand",
+    "effectName": "Self-Sacrifice Brand",
+    "desc": "Max HP -20%, ATK +40%; pairs with \"Soul Blade\". While also holding a \"Morph\", gain the [Kazdel] Alliance.",
+    "descRaw": "Max HP -20%, ATK +40%; pairs with \"Soul Blade\". While also holding a \"Morph\", gain the [Kazdel] Alliance."
+   },
+   "chess_item_kazdel_blade_a": {
+    "name": "Soul Blade",
+    "effectName": "Soul Blade",
+    "desc": "Max HP -20%, ATK +40%; while the holder is [Kazdel] and the Alliance is active, their corresponding soul deals +20% damage to enemies; if the same holder also equips a Self-Sacrifice Brand, this becomes +35%. Same-name exclusives take only the highest and do not affect other souls or the cannon.",
+    "descRaw": "Max HP -20%, ATK +40%; while the holder is [Kazdel] and the Alliance is active, their corresponding soul deals +20% damage to enemies; if the same holder also equips a Self-Sacrifice Brand, this becomes +35%. Same-name exclusives take only the highest and do not affect other souls or the cannon."
+   },
+   "chess_item_kazdel_blade_b": {
+    "name": "Soul Blade",
+    "effectName": "Soul Blade",
+    "desc": "Max HP -25%, ATK +60%; while the holder is [Kazdel] and the Alliance is active, their corresponding soul deals +20% damage to enemies; if the same holder also equips a Self-Sacrifice Brand, this becomes +35%. Same-name exclusives take only the highest and do not affect other souls or the cannon.",
+    "descRaw": "Max HP -25%, ATK +60%; while the holder is [Kazdel] and the Alliance is active, their corresponding soul deals +20% damage to enemies; if the same holder also equips a Self-Sacrifice Brand, this becomes +35%. Same-name exclusives take only the highest and do not affect other souls or the cannon."
+   }
+  },
+  "effects": {
+   "bondeffect_rhine": {
+    "name": "Rhine Lab",
+    "desc": "With 3/6/9 different [Rhine Lab] operators on the field, one/two/all three research devices activate. At 6, Rhine attackers other than Ifrit and Medics gain 15% (25% Elite) of the highest deployed device's base ATK as extra ATK; multiple devices do not stack-share. At 3 gain the Ecology Sustainer and Energy Resonator; at 9 unlock the single-stage global Laser Drill. Device base ATK 300, +4 per research stack. Ecology/Energy devices earn 2 research points on victory, 1 on defeat; breakthroughs need 5 points each. Points reset on breakthrough, overflow lost; stacks unaffected, and the Laser Drill neither earns points nor breaks through.",
+    "descRaw": "With 3/6/9 different [Rhine Lab] operators on the field, one/two/all three research devices activate. At 6, Rhine attackers other than Ifrit and Medics gain 15% (25% Elite) of the highest deployed device's base ATK as extra ATK; multiple devices do not stack-share. At 3 gain the Ecology Sustainer and Energy Resonator; at 9 unlock the single-stage global Laser Drill. Device base ATK 300, +4 per research stack. Ecology/Energy devices earn 2 research points on victory, 1 on defeat; breakthroughs need 5 points each. Points reset on breakthrough, overflow lost; stacks unaffected, and the Laser Drill neither earns points nor breaks through."
+   },
+   "eff_rhine_terminal_a": {
+    "name": "Rhine Lab Experimental Terminal",
+    "desc": "ATK +15%; while your [Rhine Lab] Alliance is active, the holder gains 2 attack speed per 10 research stacks, up to 20.",
+    "descRaw": "ATK +15%; while your [Rhine Lab] Alliance is active, the holder gains 2 attack speed per 10 research stacks, up to 20."
+   },
+   "eff_rhine_terminal_b": {
+    "name": "Rhine Lab Experimental Terminal",
+    "desc": "ATK +25%; while your [Rhine Lab] Alliance is active, the holder gains 3 attack speed per 10 research stacks, up to 30.",
+    "descRaw": "ATK +25%; while your [Rhine Lab] Alliance is active, the holder gains 3 attack speed per 10 research stacks, up to 30."
+   },
+   "eff_rhine_mainframe_a": {
+    "name": "Joint Research Mainframe",
+    "desc": "Max HP +45%; while the holder is a [Rhine Lab] operator on the field, each deployed research device gains +1 base ATK per research stack. If the holder also equips a Rhine Lab Experimental Terminal, this becomes 2 per stack. No numeric cap on this bonus; multiple mainframes take only the strongest, no stacking. Counts toward Ifrit's inheritance and research sharing.",
+    "descRaw": "Max HP +45%; while the holder is a [Rhine Lab] operator on the field, each deployed research device gains +1 base ATK per research stack. If the holder also equips a Rhine Lab Experimental Terminal, this becomes 2 per stack. No numeric cap on this bonus; multiple mainframes take only the strongest, no stacking. Counts toward Ifrit's inheritance and research sharing."
+   },
+   "eff_rhine_mainframe_b": {
+    "name": "Joint Research Mainframe",
+    "desc": "Max HP +70%; while the holder is a [Rhine Lab] operator on the field, each deployed research device gains +1 base ATK per research stack. If the holder also equips a Rhine Lab Experimental Terminal, this becomes 2 per stack. No numeric cap on this bonus; multiple mainframes take only the strongest, no stacking. Counts toward Ifrit's inheritance and research sharing.",
+    "descRaw": "Max HP +70%; while the holder is a [Rhine Lab] operator on the field, each deployed research device gains +1 base ATK per research stack. If the holder also equips a Rhine Lab Experimental Terminal, this becomes 2 per stack. No numeric cap on this bonus; multiple mainframes take only the strongest, no stacking. Counts toward Ifrit's inheritance and research sharing."
+   },
+   "bondeffect_kazdel": {
+    "name": "Kazdel",
+    "desc": "Tiers lock at battle start by 3/6 different [Kazdel] operators; falling does not lower the tier. Each Many-Souls stack gives Kazdel bodies +10 max HP. At 3, each allied Kazdel piece spawns a soul on true death; souls inherit the body's profession attack type, range, DEF and Arts resistance, chosen native skill and all native talents; equipment triggers are not inherited, Kazdel traits aimed at souls still work. Soul max HP = 60% of body base +10 per stack, ATK = 80% +3 per stack (base excludes Many-Souls and temporary skill bonuses). Souls take no population or Alliance count, have no time limit, and vanish on death, body revival or battle end. Medic souls only heal souls; Tinman's second skill can also heal souls, other operators/devices cannot. At 6, gain the Many-Souls Cannon: capacity 15, charges 1/s +0.005 per stack, +3 per allied Kazdel body's first effective death; fires 800 +15/stack true damage at the densest 5x5-minus-corners enemy area (21 tiles, clipped to battlefield), at least 3s between shots with 2s warning counted in the interval. At the 6 tier, cannon fire only friendly-fires the firing player's living allies at 100% (800+15/stack); other players' allies are immune to cannon and derivative damage, souls always immune; 9+ still uses the 6 tier. Ally deaths from cannon damage still spawn souls but grant no death stacks or charge; summon/soul deaths and voluntary retreats grant no stacks. Same-name garrison auras take only the highest value.",
+    "descRaw": "Tiers lock at battle start by 3/6 different [Kazdel] operators; falling does not lower the tier. Each Many-Souls stack gives Kazdel bodies +10 max HP. At 3, each allied Kazdel piece spawns a soul on true death; souls inherit the body's profession attack type, range, DEF and Arts resistance, chosen native skill and all native talents; equipment triggers are not inherited, Kazdel traits aimed at souls still work. Soul max HP = 60% of body base +10 per stack, ATK = 80% +3 per stack (base excludes Many-Souls and temporary skill bonuses). Souls take no population or Alliance count, have no time limit, and vanish on death, body revival or battle end. Medic souls only heal souls; Tinman's second skill can also heal souls, other operators/devices cannot. At 6, gain the Many-Souls Cannon: capacity 15, charges 1/s +0.005 per stack, +3 per allied Kazdel body's first effective death; fires 800 +15/stack true damage at the densest 5x5-minus-corners enemy area (21 tiles, clipped to battlefield), at least 3s between shots with 2s warning counted in the interval. At the 6 tier, cannon fire only friendly-fires the firing player's living allies at 100% (800+15/stack); other players' allies are immune to cannon and derivative damage, souls always immune; 9+ still uses the 6 tier. Ally deaths from cannon damage still spawn souls but grant no death stacks or charge; summon/soul deaths and voluntary retreats grant no stacks. Same-name garrison auras take only the highest value."
+   },
+   "eff_kazdel_sigil_a": {
+    "name": "Self-Sacrifice Brand",
+    "desc": "Max HP -15%, ATK +25%; pairs with \"Soul Blade\". While also holding a \"Morph\", gain the [Kazdel] Alliance.",
+    "descRaw": "Max HP -15%, ATK +25%; pairs with \"Soul Blade\". While also holding a \"Morph\", gain the [Kazdel] Alliance."
+   },
+   "eff_kazdel_sigil_b": {
+    "name": "Self-Sacrifice Brand",
+    "desc": "Max HP -20%, ATK +40%; pairs with \"Soul Blade\". While also holding a \"Morph\", gain the [Kazdel] Alliance.",
+    "descRaw": "Max HP -20%, ATK +40%; pairs with \"Soul Blade\". While also holding a \"Morph\", gain the [Kazdel] Alliance."
+   },
+   "eff_kazdel_blade_a": {
+    "name": "Soul Blade",
+    "desc": "Max HP -20%, ATK +40%; while the holder is [Kazdel] and the Alliance is active, their corresponding soul deals +20% damage to enemies; if the same holder also equips a Self-Sacrifice Brand, this becomes +35%. Same-name exclusives take only the highest and do not affect other souls or the cannon.",
+    "descRaw": "Max HP -20%, ATK +40%; while the holder is [Kazdel] and the Alliance is active, their corresponding soul deals +20% damage to enemies; if the same holder also equips a Self-Sacrifice Brand, this becomes +35%. Same-name exclusives take only the highest and do not affect other souls or the cannon."
+   },
+   "eff_kazdel_blade_b": {
+    "name": "Soul Blade",
+    "desc": "Max HP -25%, ATK +60%; while the holder is [Kazdel] and the Alliance is active, their corresponding soul deals +20% damage to enemies; if the same holder also equips a Self-Sacrifice Brand, this becomes +35%. Same-name exclusives take only the highest and do not affect other souls or the cannon.",
+    "descRaw": "Max HP -25%, ATK +60%; while the holder is [Kazdel] and the Alliance is active, their corresponding soul deals +20% damage to enemies; if the same holder also equips a Self-Sacrifice Brand, this becomes +35%. Same-name exclusives take only the highest and do not affect other souls or the cannon."
+   }
+  }
+ }
+}

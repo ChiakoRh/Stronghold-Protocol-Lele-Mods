@@ -22,7 +22,7 @@
               "mode_single_funny",
               "desc"
             ],
-            "value": "时长较短的模拟训练 · 乐勒砳特供：额外4回合，共13回合，常规最终回合打 Boss，隐藏关按原版条件触发。"
+            "value": "Shorter simulation training · Lele custom: +4 rounds, 13 rounds total; Boss in the final round, Hidden Core on the original condition."
           },
           {
             "path": [
@@ -321,7 +321,7 @@
               "mode_single_normal",
               "desc"
             ],
-            "value": "敌方攻击强度较高的模拟训练 · 乐勒砳特供：额外4回合，共18回合，常规最终回合打 Boss，隐藏关按原版条件触发。"
+            "value": "Simulation training with stronger enemies · Lele custom: +4 rounds, 18 rounds total; Boss in the final round, Hidden Core on the original condition."
           },
           {
             "path": [
@@ -731,7 +731,7 @@
               "mode_single_hard",
               "desc"
             ],
-            "value": "敌方攻击强度极高的模拟训练 · 乐勒砳特供：额外4回合，共18回合，常规最终回合打 Boss，隐藏关按原版条件触发。"
+            "value": "Simulation training with extreme enemy attack · Lele custom: +4 rounds, 18 rounds total; Boss in the final round, Hidden Core on the original condition."
           },
           {
             "path": [
@@ -1141,7 +1141,7 @@
               "mode_single_abyss",
               "desc"
             ],
-            "value": "敌方攻击强度到达极限的模拟训练 · 乐勒砳特供：额外4回合，共18回合，常规最终回合打 Boss，隐藏关按原版条件触发。"
+            "value": "Simulation training at the enemy attack limit · Lele custom: +4 rounds, 18 rounds total; Boss in the final round, Hidden Core on the original condition."
           },
           {
             "path": [
@@ -1639,7 +1639,7 @@
               "mode_multi_funny",
               "desc"
             ],
-            "value": "敌方攻击强度较低的模拟训练 · 乐勒砳特供：额外4回合，共18回合，常规最终回合打 Boss，隐藏关按原版条件触发。"
+            "value": "Shorter simulation training · Lele custom: +4 rounds, 18 rounds total; Boss in the final round, Hidden Core on the original condition."
           },
           {
             "path": [
@@ -1971,7 +1971,7 @@
               "mode_multi_normal",
               "desc"
             ],
-            "value": "敌方攻击强度较高的模拟训练 · 乐勒砳特供：额外4回合，共18回合，常规最终回合打 Boss，隐藏关按原版条件触发。"
+            "value": "Simulation training with stronger enemies · Lele custom: +4 rounds, 18 rounds total; Boss in the final round, Hidden Core on the original condition."
           },
           {
             "path": [
@@ -2425,7 +2425,7 @@
               "mode_multi_hard",
               "desc"
             ],
-            "value": "敌方攻击强度极高的模拟训练 · 乐勒砳特供：额外4回合，共18回合，常规最终回合打 Boss，隐藏关按原版条件触发。"
+            "value": "Simulation training with extreme enemy attack · Lele custom: +4 rounds, 18 rounds total; Boss in the final round, Hidden Core on the original condition."
           },
           {
             "path": [
@@ -2967,7 +2967,7 @@
               "mode_multi_abyss",
               "desc"
             ],
-            "value": "敌方攻击强度到达极限的模拟训练 · 乐勒砳特供：额外4回合，共18回合，常规最终回合打 Boss，隐藏关按原版条件触发。"
+            "value": "Simulation training at the enemy attack limit · Lele custom: +4 rounds, 18 rounds total; Boss in the final round, Hidden Core on the original condition."
           },
           {
             "path": [

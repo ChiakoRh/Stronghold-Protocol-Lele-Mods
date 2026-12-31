@@ -1,3 +1,5 @@
+> **EN port (0.4.2-1):** Host baseline is now the YuriRestia English fork at `d60bd126e56c9fac6b9f74242b8b98ce88eacf94` (see `upstream.lock.json`). All source pins, authors and port boundaries below are unchanged; plugin manifests/UI/data texts are translated to English in this fork. See [../docs/EN-PORT.md](../docs/EN-PORT.md).
+
 > 插件0.3.1仅修正元数据署名：面板作者显示下表的拓展原作者，llleeeqi标为整合适配；额外4回合为本仓库实现。玩法与来源提交保持不变。
 
 > 2026-10-16：本体与官方插件加载器固定0.3.0（c24e17eec3af1e6dedfa9935a6d15245cf2f4586）。玩法来源沿用2026-10-14锁定的选择性移植，新增八个独立插件封装及Lele宿主API1兼容层；未声称同步所有fork的新HEAD。

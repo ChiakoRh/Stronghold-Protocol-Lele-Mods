@@ -2,7 +2,10 @@
   "$schema": "../../schemas/plugin.schema.json",
   "manifest": 2,
   "id": "lele-factions",
-  "name": "更多阵营",
+  "name": {
+    "zh": "更多阵营",
+    "en": "More Factions (Rhine Lab & Kazdel)"
+  },
   "version": "0.4.2",
   "app": ">=0.4.2 <0.5.0",
   "versions": [
@@ -22,11 +25,17 @@
   ],
   "license": "GPL-3.0-or-later",
   "homepage": "https://github.com/llleeeqi/Stronghold-Protocol-Lele-Mods",
-  "description": "整合适配：llleeeqi。莱茵生命科研与装置、卡兹戴尔魂灵与21格炮击、转职装备；含谬因二技能。 需要本仓库0.4.2宿主适配；原版宿主会拒绝加载，不会以残缺玩法开局。",
+  "description": {
+    "zh": "整合适配：llleeeqi。莱茵生命科研与装置、卡兹戴尔魂灵与21格炮击、转职装备；含谬因二技能。 需要本仓库0.4.2宿主适配；原版宿主会拒绝加载，不会以残缺玩法开局。",
+    "en": "Integration port: llleeeqi. Rhine Lab research and devices, Kazdel souls and the 21-tile cannon, class-change equipment; includes Muyn's second skill. Requires this repo's 0.4.2 host adaptation; a vanilla host refuses to load it rather than starting a broken game."
+  },
   "permissions": [
     "data.patch"
   ],
   "data": [
     "data/feature.json"
-  ]
+  ],
+  "i18n": {
+    "en": "i18n/en.json"
+  }
 }

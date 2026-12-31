@@ -2,7 +2,7 @@
   "$schema": "../../schemas/plugin.schema.json",
   "manifest": 2,
   "id": "lele-damage",
-  "name": "伤害统计",
+  "name": { "zh": "伤害统计", "en": "Damage Statistics" },
   "version": "0.4.2",
   "app": ">=0.4.2 <0.5.0",
   "versions": [
@@ -21,7 +21,7 @@
   ],
   "license": "GPL-3.0-or-later",
   "homepage": "https://github.com/llleeeqi/Stronghold-Protocol-Lele-Mods",
-  "description": "整合适配：llleeeqi。实际扣血排行，召唤物归属干员，仅保留本轮与上一轮。 需要本仓库0.4.2宿主适配；原版宿主会拒绝加载，不会以残缺玩法开局。",
+  "description": { "zh": "整合适配：llleeeqi。实际扣血排行，召唤物归属干员，仅保留本轮与上一轮。 需要本仓库0.4.2宿主适配；原版宿主会拒绝加载，不会以残缺玩法开局。", "en": "Integration port: llleeeqi. Real HP-removed damage ranking; summons count for their operator; keeps only the current and previous round. Requires this repo's 0.4.2 host adaptation; a vanilla host refuses to load it rather than starting a broken game." },
   "permissions": [
     "data.patch"
   ],

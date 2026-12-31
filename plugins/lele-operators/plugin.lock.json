@@ -12,9 +12,13 @@
       "sha256": "8380e015068e0cc9c4a5002f03d57f3478cae59a6e72088bc92733d478037fd4",
       "bytes": 199791
     },
+    "i18n/en.json": {
+      "sha256": "8e9631300294379e71c15495735e939324c0fccf3950a13432f0c100f5d995ce",
+      "bytes": 39946
+    },
     "plugin.json": {
-      "sha256": "309f64ac6fe51c494c64beffe9cc4a8f60223936872ebe58b5e2949e67da0d79",
-      "bytes": 787
+      "sha256": "3e3f3a807abf928a2e13292b3083fce06b846119627f6857459f5cd689fe19a7",
+      "bytes": 1142
     }
   },
   "spine": {}

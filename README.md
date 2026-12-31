@@ -1,60 +1,39 @@
-# 乐勒砳特供 · Stronghold Protocol Plugins
+# Stronghold Protocol Lele-Mods — EN port
 
-以[官方上游](https://github.com/sganggs/Stronghold-Protocol)为主线，本仓库维护轻量整合适配。同一项目下的八个独立玩法插件，适配官方 **0.4.2**。各项可以单独安装、选择和移除，也提供整套下载。默认全部关闭，使用上游自带的插件面板与内容校验。
+English port of [llleeeqi/Stronghold-Protocol-Lele-Mods](https://github.com/llleeeqi/Stronghold-Protocol-Lele-Mods) for the English fork [YuriRestia/Stronghold-Protocol-EN-translation](https://github.com/YuriRestia/Stronghold-Protocol-EN-translation) at version **0.4.2-1** (baseline `d60bd126e56c9fac6b9f74242b8b98ce88eacf94`). Eight independent gameplay plugins plus a shared host adaptation, all **off by default**, selected per room in the upstream plugin panel. Port notes, deviations and verification: [docs/EN-PORT.md](docs/EN-PORT.md).
 
-**目前需要本仓库的宿主适配 API 1，不能直接装到纯原版 0.4.2。** 科研装置、魂灵、收藏品复活等流程还没有完整的上游插件接口，因此仍保留版本固定的共享宿主补丁；八个插件负责各自数据和启用状态。缺少兼容层时明确拒绝加载。详见 [插件与兼容边界](docs/PLUGINS.md)。
+**This fork's branch needs the host patch in `patches/modpack-code.patch`.** The8 plugins cannot be installed on a vanilla host: a few flows (research panel, souls, collectible choice/revival, cross-field enemy transfer) have no complete upstream plugin API yet, so the shared host patch stays. Plugins fail loudly with `PLUGIN_PATCH_PATH` when the host adaptation is missing, rather than starting a broken game. See [docs/PLUGINS.md](docs/PLUGINS.md) (Chinese source docs) and [docs/EN-PORT.md](docs/EN-PORT.md).
 
-本轮同步官方 0.4.2，大厅默认第三期下半。使用玩法插件时，请在大厅选择「第二期下半」。所有插件默认关闭，陌生房间和新赛季沿用原版规则。
+In the lobby, choose **Season 2 · Part 2** (`act2autochess`) for gameplay plugins; other versions and unknown rooms keep vanilla rules.
 
-## 首次部署：建议交给 Agent
+## Install
 
-DSH、WorkBuddy、OpenCode 等能读仓库和执行命令的 Agent 均可使用。把仓库地址与下面这段话交给它：
-
-> 请部署这个仓库的0.4.2插件版。先读AGENTS.md、docs/PLUGINS.md、docs/DEPLOYMENT.md和upstream.lock.json。构建带Lele宿主兼容层的独立候选，安装八个插件，默认全部关闭。不要只把插件放进纯原版目录。云服务器使用Docker Compose，保留其他服务与正在进行的对局，空闲后切换并验证公网、房间内容校验和在线重连，最后给我可用链接。
+Use the ported host branch of the EN fork (built from `d60bd126e` + this repo's patch), then drop the plugin folders into its `plugins/` directory, or install single zips with the upstream tool:
 
 ```bash
-git clone https://github.com/llleeeqi/Stronghold-Protocol-Lele-Mods.git
-cd Stronghold-Protocol-Lele-Mods
-cp .env.example .env
-bash scripts/stage.sh --name plugins-042
-bash scripts/activate.sh plugins-042
+node tools/plugin.mjs install /path/to/lele-factions-0.4.2.zip
+node scripts/install-plugins.mjs /abs/game lele-factions lele-relics   # adapted-host only
 ```
 
-已有本仓库0.4.2适配宿主时，可单独安装：`node scripts/install-plugins.mjs /abs/game lele-factions lele-relics`。安装器不覆盖其他插件或服务器配置。游戏默认端口33000；本地开服见 [启动端接入](docs/LOCAL-LAUNCHER.md)。
+To rebuild the host from a clean EN fork checkout: apply `patches/modpack-code.patch` at the pinned revision in `upstream.lock.json`, seed `data/config.json`'s `economy.leleHost` (see `scripts/finalize-plugin-host.mjs`), then copy `plugins/lele-*` in. The full-set archive is just the eight folders together — unpack it into `plugins/`; do not import the whole set as a single plugin zip.
 
-插件面板的作者署名为各拓展来源作者；本仓库标注为整合适配。额外4回合由本仓库实现。
+## The eight plugins
 
-## 八个插件
-
-| 可选内容 | 开启后的效果 | 来源项目 / 作者 |
+| Plugin | Effect | Source / author |
 |---|---|---|
-| 额外 4 回合 | 常规 14 → 18，短单人 9 → 13，常规 Boss 在第18回合；保留原版隐藏 Boss 触发条件，满足后进入第19回合 | 本仓库新增规则与开关，基于上游回合系统 |
-| 更多阵营 | 莱茵生命：生态治疗/减速/护盾、能量充能、九人激光钻机；卡兹戴尔：10名成员、完整技能魂灵、21格众魂炮与转职装备；保留谬因 | [Stronghold-Protocol-Rhine / YUYUYUYUYUYUYUTOUA](https://github.com/YUYUYUYUYUYUYUTOUA/Stronghold-Protocol-Rhine)；谬因来自 [SrC2O4](https://github.com/SrC2O4/Stronghold-Protocol) |
-| 收藏品玩法 | 46 件收藏品，战后三选一；包含一次复活、敌人转移、治疗屏障与组合减伤，默认关闭 | [Stronghold-Protocol-dlc / UNDFFIO](https://github.com/UNDFFIO/Stronghold-Protocol-dlc) |
-| 新干员包 | 结城理、娜仁图亚、予愿安洁莉娜、丰川祥子，实际技能与模组 | [Stronghold-Protocol-Rem / remember-4](https://github.com/remember-4/Stronghold-Protocol-Rem) |
-| 伤害统计 | 实际扣血排行，召唤物归属干员，保存本轮/上一轮，不写战绩 | [Stronghold-Protocol / Stardust-minus](https://github.com/Stardust-minus/Stronghold-Protocol) |
-| 恭喜发财 | 每席位随机不同五阶开局，照常消耗共享卡池份数 | [RiZhiZhaoYi](https://github.com/RiZhiZhaoYi/Stronghold-Protocol) |
-| 额外干员包 | 望、赤刃明霄陈、凯尔希·思衡托、维什戴尔；不重复丰川祥子，同时开启更多阵营时采用卡兹戴尔维什戴尔 | [Lunac1a](https://github.com/Lunac1a/Stronghold-Protocol) |
-| 定向甄选 | 晋升奖励仅第一位向主要盟约加权 ×2.6，后两位随机；第6回合起转职装备加权 ×2.6 | [Strinova-xinghui](https://github.com/Strinova-xinghui/Stronghold-Protocol) |
+| Extra 4 Rounds | Normal 14→18 rounds, short solo 9→13; Boss in the final round, Hidden Boss on the original trigger (round 19) | This repo (on the upstream round system) |
+| More Factions (Rhine Lab & Kazdel) | Rhine Lab research/devices, Kazdel souls and the 21-tile Many-Souls Cannon, class-change equipment; includes Muyn | [Rhine / YUYUYUYUYUYUYUTOUA](https://github.com/YUYUYUYUYUYUYUTOUA/Stronghold-Protocol-Rhine); Muyn via [SrC2O4](https://github.com/SrC2O4/Stronghold-Protocol) |
+| Collectibles | 46 collectibles, pick 1 of 3 after battle; one revival, enemy-wave transfer, healing barriers and combined damage reduction | [dlc / UNDFFIO](https://github.com/UNDFFIO/Stronghold-Protocol-dlc) |
+| New Operators Pack | Yuki Makoto, Narantuya, Angelina Yu, Sakiko Toyokawa, with real skills and modules | [Rem / remember-4](https://github.com/remember-4/Stronghold-Protocol-Rem) |
+| Damage Statistics | Actual HP-removed ranking; summons count for their operator; current and previous round only, never written to records | [Stardust-minus](https://github.com/Stardust-minus/Stronghold-Protocol) |
+| Lucky Start | Each seat starts with a different random tier-5 operator, drawn from the shared pool at normal cost | [RiZhiZhaoYi](https://github.com/RiZhiZhaoYi/Stronghold-Protocol) |
+| Extra Operators Pack | Wang, Akira Chen, Kal'tsit, Wis'adel (Kazdel version wins when combined with More Factions) | [Lunac1a](https://github.com/Lunac1a/Stronghold-Protocol) |
+| Targeted Draft | Promotion reward slot 1 weighted x2.6 toward your main Alliance; class-change items weighted the same from round 6 | [Strinova-xinghui](https://github.com/Strinova-xinghui/Stronghold-Protocol) |
 
+Plugin folders: `plugins/lele-rounds`, `lele-factions`, `lele-relics`, `lele-operators`, `lele-damage`, `lele-lucky`, `lele-recruits`, `lele-targeted`. Each has its own README, manifest (bilingual name/description, English primary), lock file and — for the operator/faction packs — an English `i18n/en.json` data overlay. The room host stages selections in the waiting-room plugin panel and applies them once; every player downloads and validates the same content set, re-readies, and the set locks at match start and survives reconnects.
 
-插件目录为 `plugins/lele-rounds`、`lele-factions`、`lele-relics`、`lele-operators`、`lele-damage`、`lele-lucky`、`lele-recruits`、`lele-targeted`。每项均有说明与来源。房主在等待室插件面板连续勾选时只暂存选择，点击“加载所选插件”（或关闭面板）后统一应用一次，显示启动与内容校验进度；所有玩家校验并重新准备后开局。开局锁定，在线重连保留同一份内容。
+## Sources, licence, credits
 
-0.4.2没有把固定自定义干员所需的缺失补位形态变出来：缺失官方补位资料的新增干员按PRESET本人上场。更多阵营与额外干员同时开启时，只保留卡兹戴尔维什戴尔。鸭梨手机继续不加入；训练模式不延长。
+Game base: [sganggs/Stronghold-Protocol](https://github.com/sganggs/Stronghold-Protocol), English fork by YuriRestia. Exact source repos, authors, full pinned commits and port boundaries: [notices/SOURCES.md](notices/SOURCES.md). Code is GPL-3.0-or-later; keep `LICENSE`, `NOTICE.md`, `THIRD-PARTY-NOTICES.md` and `notices/*`. Arknights characters, art, audio and official data belong to their respective rights holders; the code licence does not extend to assets.
 
-## 来源与更新
-
-本体来自 [sganggs/Stronghold-Protocol](https://github.com/sganggs/Stronghold-Protocol)。除额外回合与本仓库整合外，多数玩法来自社区作者；感谢各来源贡献者，原有创意和实现不以本仓库名义宣称原创。
-
-准确仓库、作者、完整提交和选择性移植范围见 [notices/SOURCES.md](notices/SOURCES.md)。2026-12-05 已检查全部八个社区来源；这轮没有发现可直接安装的新版原生插件，既有玩法保持原有来源与署名。
-
-- [插件、安装与兼容边界](docs/PLUGINS.md)
-- [部署、更新与回退](docs/DEPLOYMENT.md)
-- [更多阵营玩法](docs/MORE-FACTIONS.md)
-- [46件收藏品](docs/COLLECTIBLES.md)
-- [更新记录](docs/MOD-UPDATES.md)
-- [0.4.2 更新与验证](docs/UPDATES-042.md)
-
-朋友服Compose默认640MiB物理内存、内存加swap总额1280MiB、主进程384MiB／对局子进程256MiB Node heap、1CPU、服务器演算、不写永久战绩。插件闲置缓存缩减；主机须已启用swap。限制不是满载保证；活跃内容集会使用上游独立对局宿主。重启不恢复进行中的对局。上游插件工作台沿用本机/LAN访问规则。
-
-本轮以官方主线为准，仅适配现有插件，不另建玩法分叉。来源新增玩法的检查结果见 [0.4.2 更新记录](docs/UPDATES-042.md)。
+This EN port (host-patch rebase onto the EN fork at 0.4.2-1, English translation of manifests, UI/server strings and operator data texts) is maintained in this fork. Original gameplay credit stays with the source authors above and with llleeeqi's integration work.

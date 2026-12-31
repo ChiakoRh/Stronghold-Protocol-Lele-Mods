@@ -1,14 +1,14 @@
-# 收藏品玩法
+# Collectibles
 
-46件收藏品、战后三选一、一次复活与敌人转移等；不包含鸭梨手机。
+46 collectibles, pick 1 of 3 after battle, one revival, enemy-wave transfer and more; the Pear Phone is not included.
 
-独立选择，默认关闭。放入本仓库构建的0.4.2宿主 plugins/lele-relics/，由房主在官方插件面板选择。
+Individually selectable, off by default. Put it in `plugins/lele-relics/` of a host built from this repo's 0.4.2 adaptation and select it in the official room plugin panel.
 
-需要 Lele 宿主适配 API 1，尚非纯原版即装即用插件。没有该适配时，官方检查器会以 PLUGIN_PATCH_PATH 拒绝启用。共享引擎在宿主适配层，功能数据随本插件锁定；不要把插件文件覆盖到游戏源码。
+Requires the Lele host adaptation API 1; not a vanilla drop-in plugin. Without it, the official checker refuses to enable it with `PLUGIN_PATCH_PATH`. The shared engine lives in the host adaptation layer and feature data locks with this plugin; never overwrite game source with plugin files.
 
-## 来源与署名
+## Source and credits
 
 - https://github.com/UNDFFIO/Stronghold-Protocol-dlc/tree/7edfb9662f26a7b8e829f378a069a847b341a583
-- 界面参考：https://github.com/UNDFFIO/Stronghold-Protocol-dlc/tree/5429757aa53d544cfffbfccd29cb92243401cd5a（三列图标预览、更多入口与文字缩放）
+- UI reference: https://github.com/UNDFFIO/Stronghold-Protocol-dlc/tree/5429757aa53d544cfffbfccd29cb92243401cd5a (3-column icon preview, more entry, text scaling)
 
-感谢 @UNDFFIO，本仓库负责兼容整合。完整引用提交与移植边界见仓库 notices/SOURCES.md。
+Thanks to @UNDFFIO; this repo handles compatibility integration. Full pinned commits and port boundaries: see `notices/SOURCES.md` in the repository root.

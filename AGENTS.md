@@ -23,3 +23,10 @@
 移植任何内容时更新README、notices/SOURCES.md、upstream.lock.json和对应插件README中的来源作者、仓库、完整SHA与边界。不放官方美术进插件包；素材下载/引用由宿主处理。
 
 不要做无关重复全量测试。围绕改动验证插件单开、主要组合、原版隔离、房主权限、内容校验、开局和重连；改动AI决策前另读docs/AI-STATUS.md。不得上传真实主机、令牌、私有配置或运行日志。
+
+## Project tracking files
+
+- `PLAN.md` holds the work plan and the only source of scope: project summary, fixed decisions, milestones (`M1` recon and patch dry-run, `M2` pilot port of `lele-rounds`, `M3` remaining 7 plugins, `M4` English translation, `M5` verify and public release) each with a `Pass:` acceptance check, and out-of-scope items. Do not add ad-hoc tasks here.
+- `TODO.md` lists every task handed to the agent during the project, one row per task with its state (open / in progress / done), plus open work and standing rules. Append new user requests here as they arrive.
+- `PROGRESS.md` is the living state: machine and toolchain, done items, status vs plan, blocked items, next steps, dated session log and stopping point. Read it first when resuming and update it at the end of every session.
+- All three must be kept updated after every session. They are local-only, listed in `.gitignore`, and never committed or pushed.

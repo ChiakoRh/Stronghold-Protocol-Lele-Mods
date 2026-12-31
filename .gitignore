@@ -4,3 +4,10 @@ state/
 *.tar.gz
 
 /dist/
+
+# local agent handoff notes
+HANDOFF-*.md
+# project tracking files (local only)
+PLAN.md
+TODO.md
+PROGRESS.md

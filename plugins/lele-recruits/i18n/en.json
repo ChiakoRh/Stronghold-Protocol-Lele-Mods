@@ -1,0 +1,768 @@
+{
+ "version": 1,
+ "lang": "en",
+ "files": {
+  "chess": {
+   "chess_custom_5_chen3_a": {
+    "name": "Akira Chen",
+    "subProfessionName": "Arts Fighter",
+    "trait": {
+     "desc": "Attacks deal Arts damage.",
+     "descRaw": "Attacks deal Arts damage."
+    },
+    "skill": {
+     "name": "Chixiao: Heaven's Sigh",
+     "desc": "On activation, releases a steerable sword aura forward, dealing Arts damage equal to 6% of current HP to enemies passed (at least 530% of ATK); attack range expanded; each attack hits up to 3 ground enemies 3 times for 165% ATK Arts damage.",
+     "descRaw": "On activation, releases a steerable sword aura forward, dealing Arts damage equal to 6% of current HP to enemies passed (at least 530% of ATK); attack range expanded; each attack hits up to 3 ground enemies 3 times for 165% ATK Arts damage."
+    },
+    "talents": [
+     {
+      "name": "Form-Intent Insight",
+      "desc": "ATK +16% (+3%), attack speed +16 (+3), attacks become weakness damage.",
+      "descRaw": "ATK +16% (+3%), attack speed +16 (+3), attacks become weakness damage."
+     },
+     {
+      "name": "Cold-Heat Awareness",
+      "desc": "While undamaged, every 7s randomly heals self for 35% (+5%) to 165% (+5%) of ATK and dodges the next physical and Arts attack.",
+      "descRaw": "While undamaged, every 7s randomly heals self for 35% (+5%) to 165% (+5%) of ATK and dodges the next physical and Arts attack."
+     }
+    ],
+    "module": {
+     "name": "Memory Fragment"
+    },
+    "skills": [
+     {
+      "name": "Chixiao: Heaven's Sigh",
+      "desc": "On activation, releases a steerable sword aura forward, dealing Arts damage equal to 6% of current HP to enemies passed (at least 530% of ATK); attack range expanded; each attack hits up to 3 ground enemies 3 times for 165% ATK Arts damage.",
+      "descRaw": "On activation, releases a steerable sword aura forward, dealing Arts damage equal to 6% of current HP to enemies passed (at least 530% of ATK); attack range expanded; each attack hits up to 3 ground enemies 3 times for 165% ATK Arts damage."
+     }
+    ]
+   },
+   "chess_custom_5_chen3_b": {
+    "name": "Akira Chen",
+    "subProfessionName": "Arts Fighter",
+    "trait": {
+     "desc": "Attacks deal Arts damage.",
+     "descRaw": "Attacks deal Arts damage.",
+     "moduleDesc": "Attack speed +8 while not blocking enemies.",
+     "moduleDescRaw": "Attack speed +8 while not blocking enemies."
+    },
+    "skill": {
+     "name": "Chixiao: Heaven's Sigh",
+     "desc": "On activation, releases a steerable sword aura forward, dealing Arts damage equal to 6% of current HP to enemies passed (at least 550% of ATK); attack range expanded; each attack hits up to 3 ground enemies 3 times for 180% ATK Arts damage.",
+     "descRaw": "On activation, releases a steerable sword aura forward, dealing Arts damage equal to 6% of current HP to enemies passed (at least 550% of ATK); attack range expanded; each attack hits up to 3 ground enemies 3 times for 180% ATK Arts damage."
+    },
+    "talents": [
+     {
+      "name": "Form-Intent Insight",
+      "desc": "ATK +16% (+3%), attack speed +16 (+3), attacks become weakness damage.",
+      "descRaw": "ATK +16% (+3%), attack speed +16 (+3), attacks become weakness damage."
+     },
+     {
+      "name": "Cold-Heat Awareness",
+      "desc": "While undamaged, every 7s randomly heals self for 35% (+5%) to 165% (+5%) of ATK and dodges the next physical and Arts attack.",
+      "descRaw": "While undamaged, every 7s randomly heals self for 35% (+5%) to 165% (+5%) of ATK and dodges the next physical and Arts attack."
+     }
+    ],
+    "module": {
+     "name": "Memory Fragment"
+    },
+    "skills": [
+     {
+      "name": "Chixiao: Heaven's Sigh",
+      "desc": "On activation, releases a steerable sword aura forward, dealing Arts damage equal to 6% of current HP to enemies passed (at least 550% of ATK); attack range expanded; each attack hits up to 3 ground enemies 3 times for 180% ATK Arts damage.",
+      "descRaw": "On activation, releases a steerable sword aura forward, dealing Arts damage equal to 6% of current HP to enemies passed (at least 550% of ATK); attack range expanded; each attack hits up to 3 ground enemies 3 times for 180% ATK Arts damage."
+     }
+    ],
+    "traitBase": {
+     "desc": "Attacks deal Arts damage.",
+     "descRaw": "Attacks deal Arts damage."
+    },
+    "talentsBase": [
+     {
+      "name": "Form-Intent Insight",
+      "desc": "ATK +16% (+3%), attack speed +16 (+3), attacks become weakness damage.",
+      "descRaw": "ATK +16% (+3%), attack speed +16 (+3), attacks become weakness damage."
+     },
+     {
+      "name": "Cold-Heat Awareness",
+      "desc": "While undamaged, every 7s randomly heals self for 35% (+5%) to 165% (+5%) of ATK and dodges the next physical and Arts attack.",
+      "descRaw": "While undamaged, every 7s randomly heals self for 35% (+5%) to 165% (+5%) of ATK and dodges the next physical and Arts attack."
+     }
+    ],
+    "modules": [
+     {
+      "name": "Memory Fragment",
+      "traitOverride": {
+       "desc": "Attacks deal Arts damage.",
+       "descRaw": "Attacks deal Arts damage.",
+       "moduleDesc": "Attack speed +8 while not blocking enemies.",
+       "moduleDescRaw": "Attack speed +8 while not blocking enemies."
+      }
+     }
+    ]
+   },
+   "chess_custom_5_kalts2_a": {
+    "name": "Kal'tsit",
+    "subProfessionName": "Watcher",
+    "trait": {
+     "desc": "Restores ally HP, and can take off.",
+     "descRaw": "Restores ally HP, and can take off."
+    },
+    "skill": {
+     "name": "Protective Denial",
+     "desc": "Attack range expanded, ATK +110%; attacks fire medical units (preferring enemies); on hit deals true damage equal to 310% ATK to all enemies around the target, stalls them 5s, heals all allies around the target for 135% ATK.\n10 ammo; skill ends when ammo is spent.",
+     "descRaw": "Attack range expanded, ATK +110%; attacks fire medical units (preferring enemies); on hit deals true damage equal to 310% ATK to all enemies around the target, stalls them 5s, heals all allies around the target for 135% ATK.\n10 ammo; skill ends when ammo is spent."
+    },
+    "talents": [
+     {
+      "name": "Dustfall Watch",
+      "desc": "Max HP and DEF +30% (+5%), block count +1, blocking range expanded; after deployment the life-support unit ascends and she takes off.",
+      "descRaw": "Max HP and DEF +30% (+5%), block count +1, blocking range expanded; after deployment the life-support unit ascends and she takes off."
+     },
+     {
+      "name": "Medic's Monument",
+      "desc": "Other allies entering her attack range immediately gain 1 shield stack and an extra buff heal of 60 (+10) HP/s for 30s (non-stacking); the buff heal is doubled on [Rhodes Island] operators.",
+      "descRaw": "Other allies entering her attack range immediately gain 1 shield stack and an extra buff heal of 60 (+10) HP/s for 30s (non-stacking); the buff heal is doubled on [Rhodes Island] operators."
+     }
+    ],
+    "skills": [
+     {
+      "name": "Protective Denial",
+      "desc": "Attack range expanded, ATK +110%; attacks fire medical units (preferring enemies); on hit deals true damage equal to 310% ATK to all enemies around the target, stalls them 5s, heals all allies around the target for 135% ATK.\n10 ammo; skill ends when ammo is spent.",
+      "descRaw": "Attack range expanded, ATK +110%; attacks fire medical units (preferring enemies); on hit deals true damage equal to 310% ATK to all enemies around the target, stalls them 5s, heals all allies around the target for 135% ATK.\n10 ammo; skill ends when ammo is spent."
+     }
+    ]
+   },
+   "chess_custom_5_kalts2_b": {
+    "name": "Kal'tsit",
+    "subProfessionName": "Watcher",
+    "trait": {
+     "desc": "Restores ally HP, and can take off.",
+     "descRaw": "Restores ally HP, and can take off."
+    },
+    "skill": {
+     "name": "Protective Denial",
+     "desc": "Attack range expanded, ATK +125%; attacks fire medical units (preferring enemies); on hit deals true damage equal to 350% ATK to all enemies around the target, stalls them 5s, heals all allies around the target for 170% ATK.\n10 ammo; skill ends when ammo is spent.",
+     "descRaw": "Attack range expanded, ATK +125%; attacks fire medical units (preferring enemies); on hit deals true damage equal to 350% ATK to all enemies around the target, stalls them 5s, heals all allies around the target for 170% ATK.\n10 ammo; skill ends when ammo is spent."
+    },
+    "talents": [
+     {
+      "name": "Dustfall Watch",
+      "desc": "Max HP and DEF +30% (+5%), block count +1, blocking range expanded; after deployment the life-support unit ascends and she takes off.",
+      "descRaw": "Max HP and DEF +30% (+5%), block count +1, blocking range expanded; after deployment the life-support unit ascends and she takes off."
+     },
+     {
+      "name": "Medic's Monument",
+      "desc": "Other allies entering her attack range immediately gain 1 shield stack and an extra buff heal of 60 (+10) HP/s for 30s (non-stacking); the buff heal is doubled on [Rhodes Island] operators.",
+      "descRaw": "Other allies entering her attack range immediately gain 1 shield stack and an extra buff heal of 60 (+10) HP/s for 30s (non-stacking); the buff heal is doubled on [Rhodes Island] operators."
+     }
+    ],
+    "skills": [
+     {
+      "name": "Protective Denial",
+      "desc": "Attack range expanded, ATK +125%; attacks fire medical units (preferring enemies); on hit deals true damage equal to 350% ATK to all enemies around the target, stalls them 5s, heals all allies around the target for 170% ATK.\n10 ammo; skill ends when ammo is spent.",
+      "descRaw": "Attack range expanded, ATK +125%; attacks fire medical units (preferring enemies); on hit deals true damage equal to 350% ATK to all enemies around the target, stalls them 5s, heals all allies around the target for 170% ATK.\n10 ammo; skill ends when ammo is spent."
+     }
+    ]
+   },
+   "chess_custom_5_wisdel_a": {
+    "name": "Wis'adel",
+    "subProfessionName": "Thrower",
+    "trait": {
+     "desc": "Attacks deal physical damage twice to ground enemies in a small area (the second is an aftershock at half ATK).",
+     "descRaw": "Attacks deal physical damage twice to ground enemies in a small area (the second is an aftershock at half ATK)."
+    },
+    "skill": {
+     "name": "Explosive Dawn",
+     "desc": "Immediately summons 1 Soul Shadow in attack range (max 3, kept after skill ends); ATK +120%, attack interval greatly increased, ATK rises to 175% while attacking, splash range greatly expanded, first talent proc chance 100%.\n6 ammo; ends when spent.\nSkill auto-ends when all ammo is spent.",
+     "descRaw": "Immediately summons 1 Soul Shadow in attack range (max 3, kept after skill ends); ATK +120%, attack interval greatly increased, ATK rises to 175% while attacking, splash range greatly expanded, first talent proc chance 100%.\n6 ammo; ends when spent.\nSkill auto-ends when all ammo is spent."
+    },
+    "talents": [
+     {
+      "name": "A Gift",
+      "desc": "ATK against the primary target rises to 115% and attaches a Riftshadow; when the Riftshadow is hit by Wis'adel's aftershocks it has a 15% chance to explode, dealing physical damage equal to 160% (+10%) ATK to all surrounding enemies and stunning them 1s.",
+      "descRaw": "ATK against the primary target rises to 115% and attaches a Riftshadow; when the Riftshadow is hit by Wis'adel's aftershocks it has a 15% chance to explode, dealing physical damage equal to 160% (+10%) ATK to all surrounding enemies and stunning them 1s."
+     },
+     {
+      "name": "Breath of the Dead Soul",
+      "desc": "On deployment, immediately summons a Soul Shadow in attack range; gains Camouflage while around a Soul Shadow.",
+      "descRaw": "On deployment, immediately summons a Soul Shadow in attack range; gains Camouflage while around a Soul Shadow."
+     }
+    ],
+    "module": {
+     "name": "\"Ancestor Launcher\""
+    },
+    "skills": [
+     {
+      "name": "Explosive Dawn",
+      "desc": "Immediately summons 1 Soul Shadow in attack range (max 3, kept after skill ends); ATK +120%, attack interval greatly increased, ATK rises to 175% while attacking, splash range greatly expanded, first talent proc chance 100%.\n6 ammo; ends when spent.\nSkill auto-ends when all ammo is spent.",
+      "descRaw": "Immediately summons 1 Soul Shadow in attack range (max 3, kept after skill ends); ATK +120%, attack interval greatly increased, ATK rises to 175% while attacking, splash range greatly expanded, first talent proc chance 100%.\n6 ammo; ends when spent.\nSkill auto-ends when all ammo is spent."
+     }
+    ]
+   },
+   "chess_custom_5_wisdel_b": {
+    "name": "Wis'adel",
+    "subProfessionName": "Thrower",
+    "trait": {
+     "desc": "Attacks deal physical damage three times to ground enemies in a small area (the last two are aftershocks at 50% ATK).",
+     "descRaw": "Attacks deal physical damage three times to ground enemies in a small area (the last two are aftershocks at 50% ATK)."
+    },
+    "skill": {
+     "name": "Explosive Dawn",
+     "desc": "Immediately summons 2 Soul Shadows in attack range (max 3, kept after skill ends); ATK +150%, attack interval greatly increased, ATK rises to 190% while attacking, splash range greatly expanded, first talent proc chance 100%.\n6 ammo; ends when spent.\nSkill auto-ends when all ammo is spent.",
+     "descRaw": "Immediately summons 2 Soul Shadows in attack range (max 3, kept after skill ends); ATK +150%, attack interval greatly increased, ATK rises to 190% while attacking, splash range greatly expanded, first talent proc chance 100%.\n6 ammo; ends when spent.\nSkill auto-ends when all ammo is spent."
+    },
+    "talents": [
+     {
+      "name": "A Gift",
+      "desc": "ATK against the primary target rises to 115% and attaches a Riftshadow; when the Riftshadow is hit by Wis'adel's aftershocks it has a 15% chance to explode, dealing physical damage equal to 160% (+10%) ATK to all surrounding enemies and stunning them 1s.",
+      "descRaw": "ATK against the primary target rises to 115% and attaches a Riftshadow; when the Riftshadow is hit by Wis'adel's aftershocks it has a 15% chance to explode, dealing physical damage equal to 160% (+10%) ATK to all surrounding enemies and stunning them 1s."
+     },
+     {
+      "name": "Breath of the Dead Soul",
+      "desc": "On deployment, immediately summons a Soul Shadow in attack range; gains Camouflage while around a Soul Shadow.",
+      "descRaw": "On deployment, immediately summons a Soul Shadow in attack range; gains Camouflage while around a Soul Shadow."
+     }
+    ],
+    "module": {
+     "name": "\"Ancestor Launcher\""
+    },
+    "skills": [
+     {
+      "name": "Explosive Dawn",
+      "desc": "Immediately summons 2 Soul Shadows in attack range (max 3, kept after skill ends); ATK +150%, attack interval greatly increased, ATK rises to 190% while attacking, splash range greatly expanded, first talent proc chance 100%.\n6 ammo; ends when spent.\nSkill auto-ends when all ammo is spent.",
+      "descRaw": "Immediately summons 2 Soul Shadows in attack range (max 3, kept after skill ends); ATK +150%, attack interval greatly increased, ATK rises to 190% while attacking, splash range greatly expanded, first talent proc chance 100%.\n6 ammo; ends when spent.\nSkill auto-ends when all ammo is spent."
+     }
+    ],
+    "traitBase": {
+     "desc": "Attacks deal physical damage twice to ground enemies in a small area (the second is an aftershock at half ATK).",
+     "descRaw": "Attacks deal physical damage twice to ground enemies in a small area (the second is an aftershock at half ATK)."
+    },
+    "talentsBase": [
+     {
+      "name": "A Gift",
+      "desc": "ATK against the primary target rises to 115% and attaches a Riftshadow; when the Riftshadow is hit by Wis'adel's aftershocks it has a 15% chance to explode, dealing physical damage equal to 160% (+10%) ATK to all surrounding enemies and stunning them 1s.",
+      "descRaw": "ATK against the primary target rises to 115% and attaches a Riftshadow; when the Riftshadow is hit by Wis'adel's aftershocks it has a 15% chance to explode, dealing physical damage equal to 160% (+10%) ATK to all surrounding enemies and stunning them 1s."
+     },
+     {
+      "name": "Breath of the Dead Soul",
+      "desc": "On deployment, immediately summons a Soul Shadow in attack range; gains Camouflage while around a Soul Shadow.",
+      "descRaw": "On deployment, immediately summons a Soul Shadow in attack range; gains Camouflage while around a Soul Shadow."
+     }
+    ],
+    "modules": [
+     {
+      "name": "\"Ancestor Launcher\"",
+      "traitOverride": {
+       "desc": "Attacks deal physical damage three times to ground enemies in a small area (the last two are aftershocks at 50% ATK).",
+       "descRaw": "Attacks deal physical damage three times to ground enemies in a small area (the last two are aftershocks at 50% ATK)."
+      }
+     }
+    ]
+   },
+   "chess_custom_6_wang_a": {
+    "name": "Wang",
+    "subProfessionName": "Trapper",
+    "trait": {
+     "desc": "Can use traps to assist in battle, but traps cannot be placed on tiles already occupied by enemies.",
+     "descRaw": "Can use traps to assist in battle, but traps cannot be placed on tiles already occupied by enemies."
+    },
+    "skill": {
+     "name": "Worldly Calamity",
+     "desc": "Passive: pieces' trigger and damage ranges expand, dealing Arts damage equal to 290% ATK.\nActive: stops attacking but attack range expands; immediately gain 8 pieces, then deploy overflow pieces first onto enemies in range; manual piece deployment in attack range can target enemy tiles, and the first talent additionally deploys up to 3 pieces consuming equal ammo.\n20 ammo; skill auto-ends when stored pieces run out, leftover ammo returns as pieces.",
+     "descRaw": "Passive: pieces' trigger and damage ranges expand, dealing Arts damage equal to 290% ATK.\nActive: stops attacking but attack range expands; immediately gain 8 pieces, then deploy overflow pieces first onto enemies in range; manual piece deployment in attack range can target enemy tiles, and the first talent additionally deploys up to 3 pieces consuming equal ammo.\n20 ammo; skill auto-ends when stored pieces run out, leftover ammo returns as pieces."
+    },
+    "talents": [
+     {
+      "name": "Piece Casting",
+      "desc": "Can use 7 (+1) pieces (hold up to 8 (+1)); connected pieces activate each other; enemies entering an activated piece's tile trigger it. When manually deploying a piece, Wang additionally deploys one piece on an adjacent tile (up to 10 (+1); can and will prioritize undeployable tiles with enemies).",
+      "descRaw": "Can use 7 (+1) pieces (hold up to 8 (+1)); connected pieces activate each other; enemies entering an activated piece's tile trigger it. When manually deploying a piece, Wang additionally deploys one piece on an adjacent tile (up to 10 (+1); can and will prioritize undeployable tiles with enemies)."
+     },
+     {
+      "name": "Foresight",
+      "desc": "For each piece on the activated piece's straight line, all pieces on the line deal +12% (+2%) damage and ignore 10 (+1) enemy Arts resistance (up to 3 stacks).",
+      "descRaw": "For each piece on the activated piece's straight line, all pieces on the line deal +12% (+2%) damage and ignore 10 (+1) enemy Arts resistance (up to 3 stacks)."
+     }
+    ],
+    "module": {
+     "name": "Beast-Form Piece Box"
+    },
+    "skills": [
+     {
+      "name": "Worldly Calamity",
+      "desc": "Passive: pieces' trigger and damage ranges expand, dealing Arts damage equal to 290% ATK.\nActive: stops attacking but attack range expands; immediately gain 8 pieces, then deploy overflow pieces first onto enemies in range; manual piece deployment in attack range can target enemy tiles, and the first talent additionally deploys up to 3 pieces consuming equal ammo.\n20 ammo; skill auto-ends when stored pieces run out, leftover ammo returns as pieces.",
+      "descRaw": "Passive: pieces' trigger and damage ranges expand, dealing Arts damage equal to 290% ATK.\nActive: stops attacking but attack range expands; immediately gain 8 pieces, then deploy overflow pieces first onto enemies in range; manual piece deployment in attack range can target enemy tiles, and the first talent additionally deploys up to 3 pieces consuming equal ammo.\n20 ammo; skill auto-ends when stored pieces run out, leftover ammo returns as pieces."
+     }
+    ]
+   },
+   "chess_custom_6_wang_b": {
+    "name": "Wang",
+    "subProfessionName": "Trapper",
+    "trait": {
+     "desc": "Can use cheaper traps to assist in battle, but traps cannot be placed on tiles already occupied by enemies; simultaneous trap capacity increased.",
+     "descRaw": "Can use cheaper traps to assist in battle, but traps cannot be placed on tiles already occupied by enemies; simultaneous trap capacity increased."
+    },
+    "skill": {
+     "name": "Worldly Calamity",
+     "desc": "Passive: pieces' trigger and damage ranges expand, dealing Arts damage equal to 320% ATK.\nActive: stops attacking but attack range expands; immediately gain 8 pieces, then deploy overflow pieces first onto enemies in range; manual piece deployment in attack range can target enemy tiles, and the first talent additionally deploys up to 3 pieces consuming equal ammo.\n20 ammo; skill auto-ends when stored pieces run out, leftover ammo returns as pieces.",
+     "descRaw": "Passive: pieces' trigger and damage ranges expand, dealing Arts damage equal to 320% ATK.\nActive: stops attacking but attack range expands; immediately gain 8 pieces, then deploy overflow pieces first onto enemies in range; manual piece deployment in attack range can target enemy tiles, and the first talent additionally deploys up to 3 pieces consuming equal ammo.\n20 ammo; skill auto-ends when stored pieces run out, leftover ammo returns as pieces."
+    },
+    "talents": [
+     {
+      "name": "Piece Casting",
+      "desc": "Can use 7 (+1) pieces (hold up to 8 (+1)); connected pieces activate each other; enemies entering an activated piece's tile trigger it. When manually deploying a piece, Wang additionally deploys one piece on an adjacent tile (up to 10 (+1); can and will prioritize undeployable tiles with enemies).",
+      "descRaw": "Can use 7 (+1) pieces (hold up to 8 (+1)); connected pieces activate each other; enemies entering an activated piece's tile trigger it. When manually deploying a piece, Wang additionally deploys one piece on an adjacent tile (up to 10 (+1); can and will prioritize undeployable tiles with enemies)."
+     },
+     {
+      "name": "Foresight",
+      "desc": "For each piece on the activated piece's straight line, all pieces on the line deal +15% (+2%) damage and ignore 13 (+1) enemy Arts resistance (up to 3 stacks).",
+      "descRaw": "For each piece on the activated piece's straight line, all pieces on the line deal +15% (+2%) damage and ignore 13 (+1) enemy Arts resistance (up to 3 stacks)."
+     }
+    ],
+    "module": {
+     "name": "Beast-Form Piece Box"
+    },
+    "skills": [
+     {
+      "name": "Worldly Calamity",
+      "desc": "Passive: pieces' trigger and damage ranges expand, dealing Arts damage equal to 320% ATK.\nActive: stops attacking but attack range expands; immediately gain 8 pieces, then deploy overflow pieces first onto enemies in range; manual piece deployment in attack range can target enemy tiles, and the first talent additionally deploys up to 3 pieces consuming equal ammo.\n20 ammo; skill auto-ends when stored pieces run out, leftover ammo returns as pieces.",
+      "descRaw": "Passive: pieces' trigger and damage ranges expand, dealing Arts damage equal to 320% ATK.\nActive: stops attacking but attack range expands; immediately gain 8 pieces, then deploy overflow pieces first onto enemies in range; manual piece deployment in attack range can target enemy tiles, and the first talent additionally deploys up to 3 pieces consuming equal ammo.\n20 ammo; skill auto-ends when stored pieces run out, leftover ammo returns as pieces."
+     }
+    ],
+    "traitBase": {
+     "desc": "Can use traps to assist in battle, but traps cannot be placed on tiles already occupied by enemies.",
+     "descRaw": "Can use traps to assist in battle, but traps cannot be placed on tiles already occupied by enemies."
+    },
+    "talentsBase": [
+     {
+      "name": "Piece Casting",
+      "desc": "Can use 7 (+1) pieces (hold up to 8 (+1)); connected pieces activate each other; enemies entering an activated piece's tile trigger it. When manually deploying a piece, Wang additionally deploys one piece on an adjacent tile (up to 10 (+1); can and will prioritize undeployable tiles with enemies).",
+      "descRaw": "Can use 7 (+1) pieces (hold up to 8 (+1)); connected pieces activate each other; enemies entering an activated piece's tile trigger it. When manually deploying a piece, Wang additionally deploys one piece on an adjacent tile (up to 10 (+1); can and will prioritize undeployable tiles with enemies)."
+     },
+     {
+      "name": "Foresight",
+      "desc": "For each piece on the activated piece's straight line, all pieces on the line deal +12% (+2%) damage and ignore 10 (+1) enemy Arts resistance (up to 3 stacks).",
+      "descRaw": "For each piece on the activated piece's straight line, all pieces on the line deal +12% (+2%) damage and ignore 10 (+1) enemy Arts resistance (up to 3 stacks)."
+     }
+    ],
+    "modules": [
+     {
+      "name": "Beast-Form Piece Box",
+      "traitOverride": {
+       "desc": "Can use cheaper traps to assist in battle, but traps cannot be placed on tiles already occupied by enemies; simultaneous trap capacity increased.",
+       "descRaw": "Can use cheaper traps to assist in battle, but traps cannot be placed on tiles already occupied by enemies; simultaneous trap capacity increased."
+      },
+      "talentChanges": [
+       {
+        "name": "Foresight",
+        "desc": "For each piece on the activated piece's straight line, all pieces on the line deal +15% (+2%) damage and ignore 13 (+1) enemy Arts resistance (up to 3 stacks).",
+        "descRaw": "For each piece on the activated piece's straight line, all pieces on the line deal +15% (+2%) damage and ignore 13 (+1) enemy Arts resistance (up to 3 stacks)."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "tokens": {
+   "token_10035_wisdel_wward": {
+    "name": "Soul Shadow",
+    "desc": "Can attack enemies in Wis'adel's attack range.",
+    "descRaw": "Can attack enemies in Wis'adel's attack range.",
+    "variants": {
+     "char_1035_wisdel@2/1/4/0": {
+      "trait": {
+       "desc": "Can attack enemies in Wis'adel's attack range.",
+       "descRaw": "Can attack enemies in Wis'adel's attack range."
+      },
+      "skill": {
+       "name": "Soul Shadow",
+       "desc": "Deals Arts damage to an enemy in Wis'adel's attack range, stalls it 1s and attaches a Riftshadow, then gains 0-2 SP.",
+       "descRaw": "Deals Arts damage to an enemy in Wis'adel's attack range, stalls it 1s and attaches a Riftshadow, then gains 0-2 SP."
+      },
+      "bySkill": {
+       "1": {
+        "skill": {
+         "name": "Soul Shadow",
+         "desc": "Deals Arts damage to an enemy in Wis'adel's attack range, stalls it 1s and attaches a Riftshadow, then gains 0-2 SP.",
+         "descRaw": "Deals Arts damage to an enemy in Wis'adel's attack range, stalls it 1s and attaches a Riftshadow, then gains 0-2 SP."
+        }
+       },
+       "2": {
+        "skill": {
+         "name": "Soul Shadow",
+         "desc": "Deals Arts damage to an enemy in Wis'adel's attack range, stalls it 1s and attaches a Riftshadow, then gains 0-2 SP.",
+         "descRaw": "Deals Arts damage to an enemy in Wis'adel's attack range, stalls it 1s and attaches a Riftshadow, then gains 0-2 SP."
+        }
+       }
+      }
+     },
+     "char_1035_wisdel@2/60/7/1": {
+      "trait": {
+       "desc": "Can attack enemies in Wis'adel's attack range.",
+       "descRaw": "Can attack enemies in Wis'adel's attack range."
+      },
+      "skill": {
+       "name": "Soul Shadow",
+       "desc": "Deals Arts damage to an enemy in Wis'adel's attack range, stalls it 1s and attaches a Riftshadow, then gains 0-2 SP.",
+       "descRaw": "Deals Arts damage to an enemy in Wis'adel's attack range, stalls it 1s and attaches a Riftshadow, then gains 0-2 SP."
+      },
+      "bySkill": {
+       "1": {
+        "skill": {
+         "name": "Soul Shadow",
+         "desc": "Deals Arts damage to an enemy in Wis'adel's attack range, stalls it 1s and attaches a Riftshadow, then gains 0-2 SP.",
+         "descRaw": "Deals Arts damage to an enemy in Wis'adel's attack range, stalls it 1s and attaches a Riftshadow, then gains 0-2 SP."
+        }
+       },
+       "2": {
+        "skill": {
+         "name": "Soul Shadow",
+         "desc": "Deals Arts damage to an enemy in Wis'adel's attack range, stalls it 1s and attaches a Riftshadow, then gains 0-2 SP.",
+         "descRaw": "Deals Arts damage to an enemy in Wis'adel's attack range, stalls it 1s and attaches a Riftshadow, then gains 0-2 SP."
+        }
+       }
+      },
+      "byModule": {
+       "uniequip_002_wisdel": {
+        "trait": {
+         "desc": "Can attack enemies in Wis'adel's attack range.",
+         "descRaw": "Can attack enemies in Wis'adel's attack range."
+        }
+       }
+      }
+     },
+     "char_1035_wisdel@2/60/7/3": {
+      "trait": {
+       "desc": "Can attack enemies in Wis'adel's attack range.",
+       "descRaw": "Can attack enemies in Wis'adel's attack range."
+      },
+      "skill": {
+       "name": "Soul Shadow",
+       "desc": "Deals Arts damage to an enemy in Wis'adel's attack range, stalls it 1s and attaches a Riftshadow, then gains 0-2 SP.",
+       "descRaw": "Deals Arts damage to an enemy in Wis'adel's attack range, stalls it 1s and attaches a Riftshadow, then gains 0-2 SP."
+      },
+      "bySkill": {
+       "1": {
+        "skill": {
+         "name": "Soul Shadow",
+         "desc": "Deals Arts damage to an enemy in Wis'adel's attack range, stalls it 1s and attaches a Riftshadow, then gains 0-2 SP.",
+         "descRaw": "Deals Arts damage to an enemy in Wis'adel's attack range, stalls it 1s and attaches a Riftshadow, then gains 0-2 SP."
+        }
+       },
+       "2": {
+        "skill": {
+         "name": "Soul Shadow",
+         "desc": "Deals Arts damage to an enemy in Wis'adel's attack range, stalls it 1s and attaches a Riftshadow, then gains 0-2 SP.",
+         "descRaw": "Deals Arts damage to an enemy in Wis'adel's attack range, stalls it 1s and attaches a Riftshadow, then gains 0-2 SP."
+        }
+       }
+      },
+      "byModule": {
+       "uniequip_002_wisdel": {
+        "trait": {
+         "desc": "Can attack enemies in Wis'adel's attack range.",
+         "descRaw": "Can attack enemies in Wis'adel's attack range."
+        }
+       }
+      }
+     },
+     "chess_custom_5_wisdel_a": {
+      "trait": {
+       "desc": "Can attack enemies in Wis'adel's attack range.",
+       "descRaw": "Can attack enemies in Wis'adel's attack range."
+      },
+      "skill": {
+       "name": "Soul Shadow",
+       "desc": "Deals Arts damage to an enemy in Wis'adel's attack range, stalls it 1s and attaches a Riftshadow, then gains 0-2 SP.",
+       "descRaw": "Deals Arts damage to an enemy in Wis'adel's attack range, stalls it 1s and attaches a Riftshadow, then gains 0-2 SP."
+      },
+      "bySkill": {
+       "0": {
+        "skill": {
+         "name": "Soul Shadow",
+         "desc": "Deals Arts damage to an enemy in Wis'adel's attack range, stalls it 1s and attaches a Riftshadow, then gains 0-2 SP.",
+         "descRaw": "Deals Arts damage to an enemy in Wis'adel's attack range, stalls it 1s and attaches a Riftshadow, then gains 0-2 SP."
+        }
+       },
+       "1": {
+        "skill": {
+         "name": "Soul Shadow",
+         "desc": "Deals Arts damage to an enemy in Wis'adel's attack range, stalls it 1s and attaches a Riftshadow, then gains 0-2 SP.",
+         "descRaw": "Deals Arts damage to an enemy in Wis'adel's attack range, stalls it 1s and attaches a Riftshadow, then gains 0-2 SP."
+        }
+       }
+      }
+     },
+     "chess_custom_5_wisdel_b": {
+      "trait": {
+       "desc": "Can attack enemies in Wis'adel's attack range.",
+       "descRaw": "Can attack enemies in Wis'adel's attack range."
+      },
+      "skill": {
+       "name": "Soul Shadow",
+       "desc": "Deals Arts damage to an enemy in Wis'adel's attack range, stalls it 1s and attaches a Riftshadow, then gains 0-2 SP.",
+       "descRaw": "Deals Arts damage to an enemy in Wis'adel's attack range, stalls it 1s and attaches a Riftshadow, then gains 0-2 SP."
+      },
+      "bySkill": {
+       "0": {
+        "skill": {
+         "name": "Soul Shadow",
+         "desc": "Deals Arts damage to an enemy in Wis'adel's attack range, stalls it 1s and attaches a Riftshadow, then gains 0-2 SP.",
+         "descRaw": "Deals Arts damage to an enemy in Wis'adel's attack range, stalls it 1s and attaches a Riftshadow, then gains 0-2 SP."
+        }
+       },
+       "1": {
+        "skill": {
+         "name": "Soul Shadow",
+         "desc": "Deals Arts damage to an enemy in Wis'adel's attack range, stalls it 1s and attaches a Riftshadow, then gains 0-2 SP.",
+         "descRaw": "Deals Arts damage to an enemy in Wis'adel's attack range, stalls it 1s and attaches a Riftshadow, then gains 0-2 SP."
+        }
+       }
+      },
+      "byModule": {
+       "none": {
+        "trait": {
+         "desc": "Can attack enemies in Wis'adel's attack range.",
+         "descRaw": "Can attack enemies in Wis'adel's attack range."
+        }
+       }
+      }
+     }
+    }
+   },
+   "token_10064_wang_stone1": {
+    "name": "Piece",
+    "variants": {
+     "char_2027_wang@2/1/4/0": {
+      "skill": {
+       "name": "Seizing Momentum",
+       "desc": "On trigger, stalls the target enemy and deals Arts damage equal to 105% of Wang's ATK per second for 6.5s.",
+       "descRaw": "On trigger, stalls the target enemy and deals Arts damage equal to 105% of Wang's ATK per second for 6.5s."
+      },
+      "bySkill": {
+       "1": {
+        "skill": {
+         "name": "Linked Stars",
+         "desc": "On trigger, deals Arts damage equal to 420% ATK to enemies within 3 tiles on both sides along the line direction, and slows them 35% for 6s.",
+         "descRaw": "On trigger, deals Arts damage equal to 420% ATK to enemies within 3 tiles on both sides along the line direction, and slows them 35% for 6s."
+        }
+       },
+       "2": {
+        "skill": {
+         "name": "Worldly Calamity",
+         "desc": "Piece trigger and damage ranges expand; on trigger deals Arts damage equal to 290% ATK.",
+         "descRaw": "Piece trigger and damage ranges expand; on trigger deals Arts damage equal to 290% ATK."
+        }
+       }
+      }
+     },
+     "char_2027_wang@2/60/7/1": {
+      "skill": {
+       "name": "Seizing Momentum",
+       "desc": "On trigger, stalls the target enemy and deals Arts damage equal to 120% of Wang's ATK per second for 6.5s.",
+       "descRaw": "On trigger, stalls the target enemy and deals Arts damage equal to 120% of Wang's ATK per second for 6.5s."
+      },
+      "bySkill": {
+       "1": {
+        "skill": {
+         "name": "Linked Stars",
+         "desc": "On trigger, deals Arts damage equal to 480% ATK to enemies within 3 tiles on both sides along the line direction, and slows them 40% for 6s.",
+         "descRaw": "On trigger, deals Arts damage equal to 480% ATK to enemies within 3 tiles on both sides along the line direction, and slows them 40% for 6s."
+        }
+       },
+       "2": {
+        "skill": {
+         "name": "Worldly Calamity",
+         "desc": "Piece trigger and damage ranges expand; on trigger deals Arts damage equal to 320% ATK.",
+         "descRaw": "Piece trigger and damage ranges expand; on trigger deals Arts damage equal to 320% ATK."
+        }
+       }
+      }
+     },
+     "char_2027_wang@2/60/7/3": {
+      "skill": {
+       "name": "Seizing Momentum",
+       "desc": "On trigger, stalls the target enemy and deals Arts damage equal to 120% of Wang's ATK per second for 6.5s.",
+       "descRaw": "On trigger, stalls the target enemy and deals Arts damage equal to 120% of Wang's ATK per second for 6.5s."
+      },
+      "bySkill": {
+       "1": {
+        "skill": {
+         "name": "Linked Stars",
+         "desc": "On trigger, deals Arts damage equal to 480% ATK to enemies within 3 tiles on both sides along the line direction, and slows them 40% for 6s.",
+         "descRaw": "On trigger, deals Arts damage equal to 480% ATK to enemies within 3 tiles on both sides along the line direction, and slows them 40% for 6s."
+        }
+       },
+       "2": {
+        "skill": {
+         "name": "Worldly Calamity",
+         "desc": "Piece trigger and damage ranges expand; on trigger deals Arts damage equal to 320% ATK.",
+         "descRaw": "Piece trigger and damage ranges expand; on trigger deals Arts damage equal to 320% ATK."
+        }
+       }
+      }
+     },
+     "chess_custom_6_wang_a": {
+      "skill": {
+       "name": "Worldly Calamity",
+       "desc": "Piece trigger and damage ranges expand; on trigger deals Arts damage equal to 290% ATK.",
+       "descRaw": "Piece trigger and damage ranges expand; on trigger deals Arts damage equal to 290% ATK."
+      },
+      "bySkill": {
+       "0": {
+        "skill": {
+         "name": "Seizing Momentum",
+         "desc": "On trigger, stalls the target enemy and deals Arts damage equal to 105% of Wang's ATK per second for 6.5s.",
+         "descRaw": "On trigger, stalls the target enemy and deals Arts damage equal to 105% of Wang's ATK per second for 6.5s."
+        }
+       },
+       "1": {
+        "skill": {
+         "name": "Linked Stars",
+         "desc": "On trigger, deals Arts damage equal to 420% ATK to enemies within 3 tiles on both sides along the line direction, and slows them 35% for 6s.",
+         "descRaw": "On trigger, deals Arts damage equal to 420% ATK to enemies within 3 tiles on both sides along the line direction, and slows them 35% for 6s."
+        }
+       }
+      }
+     },
+     "chess_custom_6_wang_b": {
+      "skill": {
+       "name": "Worldly Calamity",
+       "desc": "Piece trigger and damage ranges expand; on trigger deals Arts damage equal to 320% ATK.",
+       "descRaw": "Piece trigger and damage ranges expand; on trigger deals Arts damage equal to 320% ATK."
+      },
+      "bySkill": {
+       "0": {
+        "skill": {
+         "name": "Seizing Momentum",
+         "desc": "On trigger, stalls the target enemy and deals Arts damage equal to 120% of Wang's ATK per second for 6.5s.",
+         "descRaw": "On trigger, stalls the target enemy and deals Arts damage equal to 120% of Wang's ATK per second for 6.5s."
+        }
+       },
+       "1": {
+        "skill": {
+         "name": "Linked Stars",
+         "desc": "On trigger, deals Arts damage equal to 480% ATK to enemies within 3 tiles on both sides along the line direction, and slows them 40% for 6s.",
+         "descRaw": "On trigger, deals Arts damage equal to 480% ATK to enemies within 3 tiles on both sides along the line direction, and slows them 40% for 6s."
+        }
+       }
+      }
+     }
+    }
+   },
+   "token_10068_kalts2_mtship": {
+    "name": "Tactical Anchor",
+    "desc": "Cannot be attacked; can only be deployed on ranged tiles outside Kal'tsit's attack range.",
+    "descRaw": "Cannot be attacked; can only be deployed on ranged tiles outside Kal'tsit's attack range.",
+    "variants": {
+     "char_1052_kalts2@2/1/4/0": {
+      "trait": {
+       "desc": "Cannot be attacked; can only be deployed on ranged tiles outside Kal'tsit's attack range.",
+       "descRaw": "Cannot be attacked; can only be deployed on ranged tiles outside Kal'tsit's attack range."
+      },
+      "skill": {
+       "name": "Emergency Rectification Line"
+      },
+      "bySkill": {
+       "1": {
+        "skill": {
+         "name": "Protective Denial"
+        }
+       },
+       "2": {
+        "skill": {
+         "name": "Breaking Shackles, Reborn"
+        }
+       }
+      }
+     },
+     "char_1052_kalts2@2/60/7/1": {
+      "trait": {
+       "desc": "Cannot be attacked; can only be deployed on ranged tiles outside Kal'tsit's attack range.",
+       "descRaw": "Cannot be attacked; can only be deployed on ranged tiles outside Kal'tsit's attack range."
+      },
+      "skill": {
+       "name": "Emergency Rectification Line"
+      },
+      "bySkill": {
+       "1": {
+        "skill": {
+         "name": "Protective Denial"
+        }
+       },
+       "2": {
+        "skill": {
+         "name": "Breaking Shackles, Reborn"
+        }
+       }
+      }
+     },
+     "char_1052_kalts2@2/60/7/3": {
+      "trait": {
+       "desc": "Cannot be attacked; can only be deployed on ranged tiles outside Kal'tsit's attack range.",
+       "descRaw": "Cannot be attacked; can only be deployed on ranged tiles outside Kal'tsit's attack range."
+      },
+      "skill": {
+       "name": "Emergency Rectification Line"
+      },
+      "bySkill": {
+       "1": {
+        "skill": {
+         "name": "Protective Denial"
+        }
+       },
+       "2": {
+        "skill": {
+         "name": "Breaking Shackles, Reborn"
+        }
+       }
+      }
+     },
+     "chess_custom_5_kalts2_a": {
+      "trait": {
+       "desc": "Cannot be attacked; can only be deployed on ranged tiles outside Kal'tsit's attack range.",
+       "descRaw": "Cannot be attacked; can only be deployed on ranged tiles outside Kal'tsit's attack range."
+      },
+      "skill": {
+       "name": "Protective Denial"
+      },
+      "bySkill": {
+       "0": {
+        "skill": {
+         "name": "Emergency Rectification Line"
+        }
+       },
+       "2": {
+        "skill": {
+         "name": "Breaking Shackles, Reborn"
+        }
+       }
+      }
+     },
+     "chess_custom_5_kalts2_b": {
+      "trait": {
+       "desc": "Cannot be attacked; can only be deployed on ranged tiles outside Kal'tsit's attack range.",
+       "descRaw": "Cannot be attacked; can only be deployed on ranged tiles outside Kal'tsit's attack range."
+      },
+      "skill": {
+       "name": "Protective Denial"
+      },
+      "bySkill": {
+       "0": {
+        "skill": {
+         "name": "Emergency Rectification Line"
+        }
+       },
+       "2": {
+        "skill": {
+         "name": "Breaking Shackles, Reborn"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}
