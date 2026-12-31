@@ -14,7 +14,7 @@ Build the host from a clean EN fork checkout: apply `patches/modpack-code.patch`
 node scripts/install-plugins.mjs /abs/game lele-factions lele-relics   # adapted-host only
 ```
 
-Single-plugin zips can be packed locally with the upstream tool (`node tools/plugin.mjs pack lele-factions --zip` in the host checkout). The eight folders together are the full set — unpack them into `plugins/`; do not import the whole set as a single plugin zip.
+Prebuilt single-plugin zips and a full-set zip are attached to the [en-port-0.4.2-1 release](https://github.com/ChiakoRh/Stronghold-Protocol-Lele-Mods/releases/tag/en-port-0.4.2-1); install a single zip with `node tools/plugin.mjs install <zip>` on an adapted host. The eight folders together are the full set — unpack the full-set zip into `plugins/`; do not import it as a single plugin zip.
 
 ## The eight plugins
 
