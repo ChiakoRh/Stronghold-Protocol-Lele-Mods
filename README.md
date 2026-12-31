@@ -2,20 +2,19 @@
 
 English port of [llleeeqi/Stronghold-Protocol-Lele-Mods](https://github.com/llleeeqi/Stronghold-Protocol-Lele-Mods) for the English fork [YuriRestia/Stronghold-Protocol-EN-translation](https://github.com/YuriRestia/Stronghold-Protocol-EN-translation) at version **0.4.2-1** (baseline `d60bd126e56c9fac6b9f74242b8b98ce88eacf94`). Eight independent gameplay plugins plus a shared host adaptation, all **off by default**, selected per room in the upstream plugin panel. Port notes, deviations and verification: [docs/EN-PORT.md](docs/EN-PORT.md).
 
-**This fork's branch needs the host patch in `patches/modpack-code.patch`.** The8 plugins cannot be installed on a vanilla host: a few flows (research panel, souls, collectible choice/revival, cross-field enemy transfer) have no complete upstream plugin API yet, so the shared host patch stays. Plugins fail loudly with `PLUGIN_PATCH_PATH` when the host adaptation is missing, rather than starting a broken game. See [docs/PLUGINS.md](docs/PLUGINS.md) (Chinese source docs) and [docs/EN-PORT.md](docs/EN-PORT.md).
+**This branch needs the host patch in `patches/modpack-code.patch`.** The 8 plugins cannot be installed on a vanilla host: a few flows (research panel, souls, collectible choice/revival, cross-field enemy transfer) have no complete upstream plugin API yet, so the shared host patch stays. Plugins fail loudly with `PLUGIN_PATCH_PATH` when the host adaptation is missing, rather than starting a broken game. See [docs/PLUGINS.md](docs/PLUGINS.md) (Chinese source docs) and [docs/EN-PORT.md](docs/EN-PORT.md).
 
 In the lobby, choose **Season 2 · Part 2** (`act2autochess`) for gameplay plugins; other versions and unknown rooms keep vanilla rules.
 
 ## Install
 
-Use the ported host branch of the EN fork (built from `d60bd126e` + this repo's patch), then drop the plugin folders into its `plugins/` directory, or install single zips with the upstream tool:
+Build the host from a clean EN fork checkout: apply `patches/modpack-code.patch` at the pinned revision in `upstream.lock.json`, seed `data/config.json`'s `economy.leleHost` (see `scripts/finalize-plugin-host.mjs`), then copy the `plugins/lele-*` folders into the host's `plugins/` directory. On an already-adapted host, single plugins can be installed with this repo's installer:
 
 ```bash
-node tools/plugin.mjs install /path/to/lele-factions-0.4.2.zip
 node scripts/install-plugins.mjs /abs/game lele-factions lele-relics   # adapted-host only
 ```
 
-To rebuild the host from a clean EN fork checkout: apply `patches/modpack-code.patch` at the pinned revision in `upstream.lock.json`, seed `data/config.json`'s `economy.leleHost` (see `scripts/finalize-plugin-host.mjs`), then copy `plugins/lele-*` in. The full-set archive is just the eight folders together — unpack it into `plugins/`; do not import the whole set as a single plugin zip.
+Single-plugin zips can be packed locally with the upstream tool (`node tools/plugin.mjs pack lele-factions --zip` in the host checkout). The eight folders together are the full set — unpack them into `plugins/`; do not import the whole set as a single plugin zip.
 
 ## The eight plugins
 
@@ -30,7 +29,7 @@ To rebuild the host from a clean EN fork checkout: apply `patches/modpack-code.p
 | Extra Operators Pack | Wang, Akira Chen, Kal'tsit, Wis'adel (Kazdel version wins when combined with More Factions) | [Lunac1a](https://github.com/Lunac1a/Stronghold-Protocol) |
 | Targeted Draft | Promotion reward slot 1 weighted x2.6 toward your main Alliance; class-change items weighted the same from round 6 | [Strinova-xinghui](https://github.com/Strinova-xinghui/Stronghold-Protocol) |
 
-Plugin folders: `plugins/lele-rounds`, `lele-factions`, `lele-relics`, `lele-operators`, `lele-damage`, `lele-lucky`, `lele-recruits`, `lele-targeted`. Each has its own README, manifest (bilingual name/description, English primary), lock file and — for the operator/faction packs — an English `i18n/en.json` data overlay. The room host stages selections in the waiting-room plugin panel and applies them once; every player downloads and validates the same content set, re-readies, and the set locks at match start and survives reconnects.
+Plugin folders: `plugins/lele-rounds`, `lele-factions`, `lele-relics`, `lele-operators`, `lele-damage`, `lele-lucky`, `lele-recruits`, `lele-targeted`. Each has its own README, manifest (bilingual name/description, English primary) and lock file; the operator and faction packs also carry an English `i18n/en.json` data overlay for their skill/trait texts. The room host stages selections in the waiting-room plugin panel and applies them once; every player downloads and validates the same content set, re-readies, and the set locks at match start and survives reconnects.
 
 ## Sources, licence, credits
 
